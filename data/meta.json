@@ -1,8 +1,7 @@
 {
- "fetched_at_jst": "2026-12-02T04:50:06.952522+09:00",
+ "fetched_at_jst": "2026-12-02T12:30:39.594634+09:00",
  "sources": {
   "1306.T": "yfinance",
-  "1540.T": "yfinance",
   "1615.T": "yfinance",
   "2563.T": "yfinance",
   "4755.T": "yfinance",
@@ -57,7 +56,10 @@
   "SI=F": "yfinance",
   "^SOX": "yfinance"
  },
- "errors": [],
+ "errors": [
+  "fetch_daily_stooq('1540.T',): RuntimeError: stooq HTTP 404",
+  "no-daily: 1540.T"
+ ],
  "versions": {
   "python": "3.12.16",
   "pandas": "3.1.2",
@@ -103,16 +105,16 @@
    "n": 2
   }
  ],
- "n_ok": 55,
+ "n_ok": 54,
  "n_total": 55,
  "holdings_ok": 9,
- "news_ok": 45,
+ "news_ok": 39,
  "jgb": {
-  "date": "2026-11-30",
-  "age_days": 2,
-  "y2": 1.804,
-  "y10": 2.71,
-  "y30": 3.944
+  "date": "2026-12-01",
+  "age_days": 1,
+  "y2": 1.81,
+  "y10": 2.724,
+  "y30": 3.937
  },
  "events_ok": 8,
  "n_anomalies": 9,
@@ -125,263 +127,30 @@
   "skipped": "TDNET_ENABLED=False（JPXがスクレイピングの自動取得を控えるよう求めており、robots.txtも拒否しているため）"
  },
  "universe_source": "jpx_master",
- "screen_last_bar": "2026-11-30",
- "signals_settled": 0,
+ "screen_last_bar": "2026-12-02",
+ "koichi_settled": 18,
+ "signals_settled": 1,
  "koichi_live": {
   "rule": "k02366a",
-  "pre": 624,
-  "checked": 619,
-  "cands": 47,
-  "provisional": false,
+  "pre": 425,
+  "checked": 418,
+  "cands": 22,
+  "provisional": true,
   "ledger": 795
  },
  "screen": {
   "universe": 4244,
   "scanned": 4244,
-  "passed": 1804,
+  "passed": 1822,
   "named": true,
   "source": "jpx_master"
  },
- "splits": {
-  "events": 987,
-  "split_codes": 868,
-  "adjusted_rows": 2845,
-  "adjusted_codes": 482,
-  "examples": [
-   "1333",
-   "138A",
-   "1414",
-   "1436",
-   "1450",
-   "146A",
-   "1491",
-   "1515",
-   "1518",
-   "151A"
-  ]
- },
- "netcash": {
-  "pool": 1805,
-  "shortlist": 60,
-  "sure": 0
- },
- "edinet": {
-  "codes": 4064,
-  "with_ca": 3995,
-  "usable": 3956,
-  "bs_bad": 0,
-  "refetch_bad": 23,
-  "refetch_pl": 0,
-  "names": 4213,
-  "with_pl120": 163,
-  "with_inv": 2605,
-  "listed_days": 45,
-  "todo": 42,
-  "todo_priority": 0,
-  "priority_given": 133,
-  "downloaded": 42,
-  "parsed": 41,
-  "req": 87,
-  "n429": 0,
-  "blocked": null,
-  "enc": "utf-16",
-  "sep": "TAB",
-  "cols": [
-   "要素ID",
-   "項目名",
-   "コンテキストID",
-   "相対年度",
-   "連結・個別",
-   "期間・時点",
-   "ユニットID",
-   "単位",
-   "値"
-  ],
-  "dtypes": {
-   "120": 1097,
-   "160": 2967
-  },
-  "hist_rows": 4980,
-  "hist_codes": 3407,
-  "hist_multi": 1517,
-  "hist_from": "2022-03-23",
-  "hist_to": "2026-11-30",
-  "nomatch": {
-   "160:連結と個別が混在": 36,
-   "120:連結と個別が混在": 5
-  },
-  "probe": [
-   {
-    "dtype": "160",
-    "why": "連結と個別が混在",
-    "ctx": [
-     "InterimInstant",
-     "Prior1InterimInstant_CapitalSurplusIFRSMember",
-     "Prior1InterimInstant_RetainedEarningsIFRSMember",
-     "Prior1InterimInstant_ShareCapitalIFRSMember",
-     "Prior1InterimInstant_TreasurySharesIFRSMember",
-     "Prior1YearInstant",
-     "Prior2YearInstant_CapitalSurplusIFRSMember",
-     "Prior2YearInstant_RemeasurementsOfDefinedBenefitPlansIFRSMember"
-    ],
-    "v": {
-     "流動資産": 88453000000.0,
-     "負債合計": 22881580000000.0,
-     "資産合計": 29444979000000.0,
-     "純資産": 6563399000000.0
-    }
-   },
-   {
-    "dtype": "120",
-    "why": "連結と個別が混在",
-    "ctx": [
-     "CurrentYearDuration",
-     "CurrentYearInstant",
-     "Prior1YearDuration",
-     "Prior1YearInstant",
-     "Prior2YearInstant",
-     "Prior2YearInstant_CapitalSurplusIFRSMember",
-     "Prior2YearInstant_EquityAttributableToOwnersOfParentIFRSMember",
-     "Prior2YearInstant_NonControllingInterestsIFRSMember"
-    ],
-    "v": {
-     "流動資産": 34820000000.0,
-     "負債合計": 1136929000000.0,
-     "資産合計": 1319072000000.0,
-     "純資産": 182143000000.0
-    }
-   },
-   {
-    "dtype": "160",
-    "why": "連結と個別が混在",
-    "ctx": [
-     "InterimDuration",
-     "InterimInstant",
-     "Prior1InterimDuration",
-     "Prior1InterimInstant_ShareCapitalIFRSMember",
-     "Prior1YearInstant",
-     "Prior2YearInstant_CapitalSurplusIFRSMember",
-     "Prior2YearInstant_NetChangeInFairValueOfEquityInstrumentsDesignatedAsMeasuredAtFairValueThroughOtherComprehensiveIncomeIFRSMember",
-     "Prior2YearInstant_RemeasurementsOfDefinedBenefitPlansIFRSMember"
-    ],
-    "v": {
-     "流動資産": 136791000000.0,
-     "負債合計": 20774931000000.0,
-     "資産合計": 21618231000000.0,
-     "純資産": 843300000000.0
-    }
-   },
-   {
-    "dtype": "160",
-    "why": "連結と個別が混在",
-    "ctx": [
-     "InterimInstant",
-     "Prior1InterimInstant_CapitalStockMember",
-     "Prior1InterimInstant_CapitalSurplusMember",
-     "Prior1InterimInstant_RetainedEarningsMember",
-     "Prior1InterimInstant_ShareholdersEquityMember",
-     "Prior1InterimInstant_TreasuryStockMember",
-     "Prior1YearInstant",
-     "Prior2YearInstant_CapitalStockMember"
-    ],
-    "v": {
-     "流動資産": 32929000000.0,
-     "負債合計": 10577736000000.0,
-     "資産合計": 11243051000000.0,
-     "純資産": 665314000000.0
-    }
-   },
-   {
-    "dtype": "160",
-    "why": "連結と個別が混在",
-    "ctx": [
-     "InterimInstant",
-     "Prior1InterimInstant_CapitalStockMember",
-     "Prior1InterimInstant_CapitalSurplusMember",
-     "Prior1InterimInstant_RetainedEarningsMember",
-     "Prior1InterimInstant_ShareholdersEquityMember",
-     "Prior1InterimInstant_TreasuryStockMember",
-     "Prior1YearInstant",
-     "Prior2YearInstant_CapitalStockMember"
-    ],
-    "v": {
-     "流動資産": 1074000000.0,
-     "負債合計": 190564000000.0,
-     "資産合計": 239920000000.0,
-     "純資産": 49355000000.0
-    }
-   },
-   {
-    "dtype": "160",
-    "why": "連結と個別が混在",
-    "ctx": [
-     "InterimInstant",
-     "Prior1InterimInstant_CapitalStockMember",
-     "Prior1InterimInstant_CapitalSurplusMember",
-     "Prior1InterimInstant_RetainedEarningsMember",
-     "Prior1YearInstant",
-     "Prior2YearInstant_CapitalStockMember",
-     "Prior2YearInstant_CapitalSurplusMember",
-     "Prior2YearInstant_DeferredGainsOrLossesOnHedgesMember"
-    ],
-    "v": {
-     "流動資産": 213181000000.0,
-     "負債合計": 76203415000000.0,
-     "資産合計": 79206993000000.0,
-     "純資産": 3003578000000.0
-    }
-   }
-  ],
-  "err": {
-   "zip:BadZipFile": 1
-  }
- },
- "kiyohara": {
-  "universe": 4088,
-  "passed": 42,
-  "shown": 40,
-  "sure": 0,
-  "likely": 0,
-  "no_div": 2,
-  "with_real": 42,
-  "real_ge1": 31,
-  "real_near": 11,
-  "bands": {
-   "real_ge1": 30,
-   "real_near": 10,
-   "real_lo": 0,
-   "sure": 0,
-   "likely": 0,
-   "maybe": 0,
-   "thin": 0,
-   "unknown": 0
-  },
-  "dropped": {
-   "時価総額>500億円": 34,
-   "財務が引けない": 355,
-   "予想PERが出ない(赤字予想)": 229,
-   "売買代金が薄い": 625,
-   "PER>8倍": 2393,
-   "ネットキャッシュ比率<0.8(実測)": 38,
-   "本業が赤字": 19,
-   "PBR>0.8倍": 140,
-   "流動資産≤負債合計(実測)": 53,
-   "銀行・金融（式が成立しない）": 159,
-   "営業収益力がマイナス（本業の利益で金利を払えていない）": 1
-  }
- },
- "fund_raw": {
-  "n_bps": 4056,
-  "n_feps": 3869,
-  "n_eq": 4108,
-  "n_ta": 4108,
-  "n_cash": 4092,
-  "n_sh": 4106,
-  "n_op": 3996,
-  "n_div": 4036,
-  "n_codes": 4108
- },
  "fund": {
+  "reused": true,
+  "reason": "場中（12:30 JST）は取り直さない（大引け後の実行で更新）",
+  "age_days": 0,
+  "age_hours": 7.7,
+  "fetched_at_jst": "2026-12-02T04:50:06.952522+09:00",
   "asof_latest_disclosure": "2026-09-04",
   "pool": 1805,
   "n_codes": 1672,
@@ -400,19 +169,7 @@
    "ky_grow": 1672,
    "opprof": 1575
   },
-  "jq": {
-   "dates_asked": 521,
-   "dates_with_data": 484,
-   "rows": 37547,
-   "codes": 4110,
-   "req": 521,
-   "n429": 0,
-   "blocked": null,
-   "resp_key": "data",
-   "err": {
-    "HTTP 400": 1
-   }
-  },
+  "span_days": 730,
   "holdings_added": 1
  },
  "earnings_hist": {
@@ -443,9 +200,7 @@
    "予定日=今後40営業日": 0,
    "公表日=13週間前（範囲の内側）": 0
   },
-  "http_err": {
-   "HTTP 400": 1
-  },
+  "http_err": null,
   "result": "範囲の内側でも空。呼び方かプランを確認"
  },
  "cand_earnings": {
@@ -459,8 +214,8 @@
   "unknown": 15,
   "error": 0
  },
- "signals_appended": true,
- "signals_bar": "2026-11-30",
+ "signals_appended": false,
+ "skip_reason": "場中（12:30 JST）のため当日足が未確定",
  "backtest_status": {
   "file_exists": true,
   "age_days": 29,
@@ -470,20 +225,20 @@
   "t_threshold": 2.8,
   "prev_ran_without_jquants": false
  },
- "backtest_skipped": "前回から29日（30日ごと）・設定変更なし",
+ "backtest_skipped": "場中（12:30 JST）",
  "signals": {
-  "closed": 94,
-  "open": 14,
+  "closed": 95,
+  "open": 13,
   "days": 32,
   "value_trend": {
-   "n": 51,
-   "win_pct": 17.6,
-   "avg_r": -0.859,
-   "sum_r": -43.81,
+   "n": 52,
+   "win_pct": 19.2,
+   "avg_r": -0.829,
+   "sum_r": -43.13,
    "target": 0,
-   "stop": 51,
+   "stop": 52,
    "timeout": 0,
-   "avg_bars": 8.6
+   "avg_bars": 8.8
   },
   "value": {
    "n": 23,
@@ -516,14 +271,14 @@
    "avg_bars": 13.0
   },
   "all": {
-   "n": 94,
-   "win_pct": 35.1,
-   "avg_r": -0.468,
-   "sum_r": -43.96,
+   "n": 95,
+   "win_pct": 35.8,
+   "avg_r": -0.456,
+   "sum_r": -43.28,
    "target": 10,
-   "stop": 62,
+   "stop": 63,
    "timeout": 22,
-   "avg_bars": 10.3
+   "avg_bars": 10.4
   }
  },
  "holdings_sync": {
@@ -533,13 +288,13 @@
   ]
  },
  "regime": {
-  "px": 407.8999938964844,
-  "vs200": 0.93,
-  "vs25": -0.03,
+  "px": 414.3999938964844,
+  "vs200": 2.45,
+  "vs25": 1.65,
   "above200": true,
-  "breadth": "8/17",
-  "breadth_pct": 47.0,
-  "b_suggest": 0.7
+  "breadth": "11/17",
+  "breadth_pct": 65.0,
+  "b_suggest": 0.8
  },
  "swing_gate": {
   "open": false,
