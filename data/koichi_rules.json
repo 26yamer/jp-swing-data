@@ -65,6 +65,14 @@
    "passed": 1,
    "promoted": "k02366a",
    "cooldown_left": 0
+  },
+  {
+   "date": "2026-12-03",
+   "champion": "k02366a",
+   "tried": 20,
+   "passed": 0,
+   "promoted": null,
+   "cooldown_left": 0
   }
  ]
 }
