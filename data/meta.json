@@ -1,7 +1,8 @@
 {
- "fetched_at_jst": "2026-12-02T12:30:39.594634+09:00",
+ "fetched_at_jst": "2026-12-03T09:58:48.902632+09:00",
  "sources": {
   "1306.T": "yfinance",
+  "1540.T": "yfinance",
   "1615.T": "yfinance",
   "2563.T": "yfinance",
   "4755.T": "yfinance",
@@ -56,10 +57,7 @@
   "SI=F": "yfinance",
   "^SOX": "yfinance"
  },
- "errors": [
-  "fetch_daily_stooq('1540.T',): RuntimeError: stooq HTTP 404",
-  "no-daily: 1540.T"
- ],
+ "errors": [],
  "versions": {
   "python": "3.12.16",
   "pandas": "3.1.2",
@@ -105,16 +103,16 @@
    "n": 2
   }
  ],
- "n_ok": 54,
+ "n_ok": 55,
  "n_total": 55,
  "holdings_ok": 9,
- "news_ok": 39,
+ "news_ok": 46,
  "jgb": {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "age_days": 1,
-  "y2": 1.81,
-  "y10": 2.724,
-  "y30": 3.937
+  "y2": 1.851,
+  "y10": 2.783,
+  "y30": 3.996
  },
  "events_ok": 8,
  "n_anomalies": 9,
@@ -127,29 +125,29 @@
   "skipped": "TDNET_ENABLED=False（JPXがスクレイピングの自動取得を控えるよう求めており、robots.txtも拒否しているため）"
  },
  "universe_source": "jpx_master",
- "screen_last_bar": "2026-12-02",
- "koichi_settled": 18,
- "signals_settled": 1,
+ "screen_last_bar": "2026-12-03",
+ "koichi_settled": 4,
+ "signals_settled": 0,
  "koichi_live": {
   "rule": "k02366a",
-  "pre": 425,
-  "checked": 418,
-  "cands": 22,
+  "pre": 409,
+  "checked": 404,
+  "cands": 15,
   "provisional": true,
   "ledger": 795
  },
  "screen": {
   "universe": 4244,
   "scanned": 4244,
-  "passed": 1822,
+  "passed": 1800,
   "named": true,
   "source": "jpx_master"
  },
  "fund": {
   "reused": true,
-  "reason": "場中（12:30 JST）は取り直さない（大引け後の実行で更新）",
-  "age_days": 0,
-  "age_hours": 7.7,
+  "reason": "場中（09:58 JST）は取り直さない（大引け後の実行で更新）",
+  "age_days": 1,
+  "age_hours": 29.1,
   "fetched_at_jst": "2026-12-02T04:50:06.952522+09:00",
   "asof_latest_disclosure": "2026-09-04",
   "pool": 1805,
@@ -187,21 +185,33 @@
  "jq_earn": {
   "path": "/v2/fins/earnings-date",
   "tried": [
-   "予定日=今後40営業日",
-   "公表日=13週間前（範囲の内側）"
+   "予定日=今後40営業日"
   ],
-  "rows": 0,
+  "rows": 2,
   "ahead_bd": 40,
   "days_asked": 40,
-  "days_with_rows": 0,
-  "data_to": null,
-  "covered_to": "2027-01-26",
+  "days_with_rows": 1,
+  "data_to": "2026-12-09",
+  "covered_to": "2027-01-27",
   "rows_by_probe": {
-   "予定日=今後40営業日": 0,
-   "公表日=13週間前（範囲の内側）": 0
+   "予定日=今後40営業日": 2
   },
+  "used": "予定日=今後40営業日",
   "http_err": null,
-  "result": "範囲の内側でも空。呼び方かプランを確認"
+  "sample_keys": [
+   "CoName",
+   "CoNameEn",
+   "Code",
+   "FQName",
+   "FYE",
+   "PubDate",
+   "SchDate"
+  ],
+  "code_key": "Code",
+  "date_key": "SchDate",
+  "codes": 2,
+  "past_rows": 0,
+  "result": "ok"
  },
  "cand_earnings": {
   "asked": 20,
@@ -215,17 +225,17 @@
   "error": 0
  },
  "signals_appended": false,
- "skip_reason": "場中（12:30 JST）のため当日足が未確定",
+ "skip_reason": "場中（09:58 JST）のため当日足が未確定",
  "backtest_status": {
   "file_exists": true,
-  "age_days": 29,
+  "age_days": 30,
   "same_config": true,
   "max_age_d": 30,
   "min_indep": 20,
   "t_threshold": 2.8,
   "prev_ran_without_jquants": false
  },
- "backtest_skipped": "場中（12:30 JST）",
+ "backtest_skipped": "場中（09:58 JST）",
  "signals": {
   "closed": 95,
   "open": 13,
@@ -288,12 +298,12 @@
   ]
  },
  "regime": {
-  "px": 414.3999938964844,
-  "vs200": 2.45,
-  "vs25": 1.65,
+  "px": 416.1000061035156,
+  "vs200": 2.82,
+  "vs25": 2.14,
   "above200": true,
-  "breadth": "11/17",
-  "breadth_pct": 65.0,
+  "breadth": "13/17",
+  "breadth_pct": 76.0,
   "b_suggest": 0.8
  },
  "swing_gate": {
