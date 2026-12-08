@@ -1,5 +1,5 @@
 {
- "fetched_at_jst": "2026-12-08T05:11:05.236364+09:00",
+ "fetched_at_jst": "2026-12-08T22:38:05.394478+09:00",
  "sources": {
   "1306.T": "yfinance",
   "1540.T": "yfinance",
@@ -106,13 +106,13 @@
  "n_ok": 55,
  "n_total": 55,
  "holdings_ok": 9,
- "news_ok": 44,
+ "news_ok": 37,
  "jgb": {
-  "date": "2026-12-04",
-  "age_days": 4,
-  "y2": 1.852,
-  "y10": 2.783,
-  "y30": 4.043
+  "date": "2026-12-07",
+  "age_days": 1,
+  "y2": 1.858,
+  "y10": 2.771,
+  "y30": 4.019
  },
  "events_ok": 8,
  "n_anomalies": 9,
@@ -125,20 +125,21 @@
   "skipped": "TDNET_ENABLED=False（JPXがスクレイピングの自動取得を控えるよう求めており、robots.txtも拒否しているため）"
  },
  "universe_source": "jpx_master",
- "screen_last_bar": "2026-12-04",
+ "screen_last_bar": "2026-12-08",
+ "koichi_settled": 3,
  "signals_settled": 0,
  "koichi_live": {
   "rule": "k02366a",
-  "pre": 323,
-  "checked": 322,
-  "cands": 14,
+  "pre": 275,
+  "checked": 274,
+  "cands": 4,
   "provisional": false,
-  "ledger": 834
+  "ledger": 837
  },
  "screen": {
   "universe": 4244,
   "scanned": 4244,
-  "passed": 1765,
+  "passed": 1724,
   "named": true,
   "source": "jpx_master"
  },
@@ -161,7 +162,7 @@
   ]
  },
  "netcash": {
-  "pool": 1766,
+  "pool": 1725,
   "shortlist": 60,
   "sure": 0
  },
@@ -178,7 +179,7 @@
   "listed_days": 45,
   "todo": 43,
   "todo_priority": 0,
-  "priority_given": 130,
+  "priority_given": 122,
   "downloaded": 43,
   "parsed": 41,
   "req": 88,
@@ -337,18 +338,18 @@
   }
  },
  "kiyohara": {
-  "universe": 4088,
-  "passed": 43,
+  "universe": 4087,
+  "passed": 42,
   "shown": 40,
   "sure": 0,
   "likely": 0,
   "no_div": 2,
-  "with_real": 43,
-  "real_ge1": 29,
+  "with_real": 42,
+  "real_ge1": 28,
   "real_near": 14,
   "bands": {
-   "real_ge1": 29,
-   "real_near": 11,
+   "real_ge1": 28,
+   "real_near": 12,
    "real_lo": 0,
    "sure": 0,
    "likely": 0,
@@ -357,16 +358,16 @@
    "unknown": 0
   },
   "dropped": {
-   "時価総額>500億円": 36,
-   "財務が引けない": 353,
-   "売買代金が薄い": 638,
-   "予想PERが出ない(赤字予想)": 231,
-   "PER>8倍": 2385,
-   "ネットキャッシュ比率<0.8(実測)": 35,
-   "本業が赤字": 21,
-   "PBR>0.8倍": 135,
-   "流動資産≤負債合計(実測)": 52,
-   "銀行・金融（式が成立しない）": 158,
+   "時価総額>500億円": 34,
+   "財務が引けない": 349,
+   "売買代金が薄い": 702,
+   "予想PERが出ない(赤字予想)": 227,
+   "PER>8倍": 2342,
+   "ネットキャッシュ比率<0.8(実測)": 31,
+   "本業が赤字": 20,
+   "PBR>0.8倍": 134,
+   "流動資産≤負債合計(実測)": 49,
+   "銀行・金融（式が成立しない）": 156,
    "営業収益力がマイナス（本業の利益で金利を払えていない）": 1
   }
  },
@@ -383,22 +384,22 @@
  },
  "fund": {
   "asof_latest_disclosure": "2026-09-11",
-  "pool": 1766,
-  "n_codes": 1653,
+  "pool": 1725,
+  "n_codes": 1614,
   "coverage": {
-   "has": 1653,
-   "value": 1653,
-   "ep": 1556,
-   "bp": 1649,
-   "netcash": 1651,
-   "kiyohara": 1653,
-   "payout": 1643,
-   "quality": 1653,
-   "moat": 1558,
-   "revision": 470,
-   "growth": 1630,
-   "ky_grow": 1653,
-   "opprof": 1554
+   "has": 1614,
+   "value": 1614,
+   "ep": 1526,
+   "bp": 1609,
+   "netcash": 1612,
+   "kiyohara": 1614,
+   "payout": 1604,
+   "quality": 1614,
+   "moat": 1521,
+   "revision": 458,
+   "growth": 1592,
+   "ky_grow": 1614,
+   "opprof": 1515
   },
   "jq": {
    "dates_asked": 522,
@@ -462,27 +463,27 @@
  },
  "cand_earnings": {
   "asked": 20,
-  "ok": 5,
+  "ok": 7,
   "from_jquants": 0,
   "from_jpx": 2,
-  "from_yf": 3,
+  "from_yf": 5,
   "recent": 0,
   "estimate": 0,
-  "unknown": 15,
+  "unknown": 13,
   "error": 0
  },
  "signals_appended": true,
- "signals_bar": "2026-12-04",
+ "signals_bar": "2026-12-08",
  "backtest_status": {
   "file_exists": true,
-  "age_days": 4,
+  "age_days": 5,
   "same_config": true,
   "max_age_d": 30,
   "min_indep": 20,
   "t_threshold": 2.8,
   "prev_ran_without_jquants": false
  },
- "backtest_skipped": "前回から4日（30日ごと）・設定変更なし",
+ "backtest_skipped": "前回から5日（30日ごと）・設定変更なし",
  "signals": {
   "closed": 96,
   "open": 13,
@@ -545,12 +546,12 @@
   ]
  },
  "regime": {
-  "px": 409.20001220703125,
-  "vs200": 1.05,
-  "vs25": 0.63,
+  "px": 409.6000061035156,
+  "vs200": 1.14,
+  "vs25": 0.79,
   "above200": true,
-  "breadth": "10/17",
-  "breadth_pct": 59.0,
+  "breadth": "8/17",
+  "breadth_pct": 47.0,
   "b_suggest": 0.7
  },
  "swing_gate": {
