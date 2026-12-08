@@ -1,5 +1,5 @@
 {
- "fetched_at_jst": "2026-12-08T22:38:05.394478+09:00",
+ "fetched_at_jst": "2026-12-09T04:01:28.313910+09:00",
  "sources": {
   "1306.T": "yfinance",
   "1540.T": "yfinance",
@@ -106,10 +106,10 @@
  "n_ok": 55,
  "n_total": 55,
  "holdings_ok": 9,
- "news_ok": 37,
+ "news_ok": 36,
  "jgb": {
   "date": "2026-12-07",
-  "age_days": 1,
+  "age_days": 2,
   "y2": 1.858,
   "y10": 2.771,
   "y30": 4.019
@@ -125,21 +125,20 @@
   "skipped": "TDNET_ENABLED=False（JPXがスクレイピングの自動取得を控えるよう求めており、robots.txtも拒否しているため）"
  },
  "universe_source": "jpx_master",
- "screen_last_bar": "2026-12-08",
- "koichi_settled": 3,
+ "screen_last_bar": "2026-12-07",
  "signals_settled": 0,
  "koichi_live": {
   "rule": "k02366a",
-  "pre": 275,
-  "checked": 274,
-  "cands": 4,
+  "pre": 303,
+  "checked": 303,
+  "cands": 8,
   "provisional": false,
   "ledger": 837
  },
  "screen": {
   "universe": 4244,
   "scanned": 4244,
-  "passed": 1724,
+  "passed": 1737,
   "named": true,
   "source": "jpx_master"
  },
@@ -162,7 +161,7 @@
   ]
  },
  "netcash": {
-  "pool": 1725,
+  "pool": 1738,
   "shortlist": 60,
   "sure": 0
  },
@@ -174,15 +173,15 @@
   "refetch_bad": 38,
   "refetch_pl": 0,
   "names": 4214,
-  "with_pl120": 163,
+  "with_pl120": 164,
   "with_inv": 2604,
   "listed_days": 45,
-  "todo": 43,
+  "todo": 46,
   "todo_priority": 0,
   "priority_given": 122,
-  "downloaded": 43,
-  "parsed": 41,
-  "req": 88,
+  "downloaded": 46,
+  "parsed": 44,
+  "req": 91,
   "n429": 0,
   "blocked": null,
   "enc": "utf-16",
@@ -199,14 +198,14 @@
    "値"
   ],
   "dtypes": {
-   "120": 1096,
-   "160": 2968
+   "120": 1097,
+   "160": 2967
   },
-  "hist_rows": 4982,
-  "hist_codes": 3408,
+  "hist_rows": 4985,
+  "hist_codes": 3411,
   "hist_multi": 1518,
   "hist_from": "2022-03-23",
-  "hist_to": "2026-12-04",
+  "hist_to": "2026-12-08",
   "nomatch": {
    "160:連結と個別が混在": 36,
    "120:連結と個別が混在": 5
@@ -338,7 +337,7 @@
   }
  },
  "kiyohara": {
-  "universe": 4087,
+  "universe": 4086,
   "passed": 42,
   "shown": 40,
   "sure": 0,
@@ -358,16 +357,16 @@
    "unknown": 0
   },
   "dropped": {
-   "時価総額>500億円": 34,
-   "財務が引けない": 349,
-   "売買代金が薄い": 702,
+   "時価総額>500億円": 33,
+   "財務が引けない": 351,
+   "売買代金が薄い": 683,
    "予想PERが出ない(赤字予想)": 227,
-   "PER>8倍": 2342,
-   "ネットキャッシュ比率<0.8(実測)": 31,
+   "PER>8倍": 2353,
+   "ネットキャッシュ比率<0.8(実測)": 32,
    "本業が赤字": 20,
-   "PBR>0.8倍": 134,
-   "流動資産≤負債合計(実測)": 49,
-   "銀行・金融（式が成立しない）": 156,
+   "PBR>0.8倍": 139,
+   "流動資産≤負債合計(実測)": 48,
+   "銀行・金融（式が成立しない）": 157,
    "営業収益力がマイナス（本業の利益で金利を払えていない）": 1
   }
  },
@@ -384,34 +383,34 @@
  },
  "fund": {
   "asof_latest_disclosure": "2026-09-11",
-  "pool": 1725,
-  "n_codes": 1614,
+  "pool": 1738,
+  "n_codes": 1625,
   "coverage": {
-   "has": 1614,
-   "value": 1614,
-   "ep": 1526,
-   "bp": 1609,
-   "netcash": 1612,
-   "kiyohara": 1614,
-   "payout": 1604,
-   "quality": 1614,
-   "moat": 1521,
-   "revision": 458,
-   "growth": 1592,
-   "ky_grow": 1614,
-   "opprof": 1515
+   "has": 1625,
+   "value": 1625,
+   "ep": 1534,
+   "bp": 1621,
+   "netcash": 1623,
+   "kiyohara": 1625,
+   "payout": 1614,
+   "quality": 1625,
+   "moat": 1531,
+   "revision": 461,
+   "growth": 1604,
+   "ky_grow": 1625,
+   "opprof": 1526
   },
   "jq": {
-   "dates_asked": 522,
+   "dates_asked": 521,
    "dates_with_data": 484,
    "rows": 37485,
    "codes": 4109,
-   "req": 522,
+   "req": 521,
    "n429": 0,
    "blocked": null,
    "resp_key": "data",
    "err": {
-    "HTTP 400": 2
+    "HTTP 400": 1
    }
   },
   "holdings_added": 1
@@ -433,18 +432,18 @@
   "tried": [
    "予定日=今後40営業日"
   ],
-  "rows": 8,
+  "rows": 19,
   "ahead_bd": 40,
   "days_asked": 40,
-  "days_with_rows": 4,
-  "data_to": "2026-12-14",
-  "covered_to": "2027-02-01",
+  "days_with_rows": 5,
+  "data_to": "2026-12-15",
+  "covered_to": "2027-02-02",
   "rows_by_probe": {
-   "予定日=今後40営業日": 8
+   "予定日=今後40営業日": 19
   },
   "used": "予定日=今後40営業日",
   "http_err": {
-   "HTTP 400": 2
+   "HTTP 400": 1
   },
   "sample_keys": [
    "CoName",
@@ -457,23 +456,23 @@
   ],
   "code_key": "Code",
   "date_key": "SchDate",
-  "codes": 8,
+  "codes": 19,
   "past_rows": 0,
   "result": "ok"
  },
  "cand_earnings": {
   "asked": 20,
-  "ok": 7,
+  "ok": 6,
   "from_jquants": 0,
   "from_jpx": 2,
-  "from_yf": 5,
+  "from_yf": 4,
   "recent": 0,
   "estimate": 0,
-  "unknown": 13,
+  "unknown": 14,
   "error": 0
  },
  "signals_appended": true,
- "signals_bar": "2026-12-08",
+ "signals_bar": "2026-12-07",
  "backtest_status": {
   "file_exists": true,
   "age_days": 5,
