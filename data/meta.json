@@ -1,5 +1,5 @@
 {
- "fetched_at_jst": "2026-12-10T00:23:54.652335+09:00",
+ "fetched_at_jst": "2026-12-10T06:40:23.821392+09:00",
  "sources": {
   "1306.T": "yfinance",
   "1540.T": "yfinance",
@@ -47,7 +47,6 @@
   "1633.T": "yfinance",
   "^N225": "yfinance",
   "^GSPC": "yfinance",
-  "^IXIC": "yfinance",
   "^VIX": "yfinance",
   "^TNX": "yfinance",
   "^TYX": "yfinance",
@@ -57,7 +56,9 @@
   "SI=F": "yfinance",
   "^SOX": "yfinance"
  },
- "errors": [],
+ "errors": [
+  "no-daily: ^IXIC"
+ ],
  "versions": {
   "python": "3.12.16",
   "pandas": "3.1.2",
@@ -103,10 +104,10 @@
    "n": 2
   }
  ],
- "n_ok": 55,
+ "n_ok": 54,
  "n_total": 55,
  "holdings_ok": 9,
- "news_ok": 41,
+ "news_ok": 48,
  "jgb": {
   "date": "2026-12-08",
   "age_days": 2,
@@ -126,19 +127,20 @@
  },
  "universe_source": "jpx_master",
  "screen_last_bar": "2026-12-08",
- "signals_settled": 0,
+ "koichi_settled": 1,
+ "signals_settled": 1,
  "koichi_live": {
   "rule": "k02366a",
-  "pre": 275,
-  "checked": 274,
-  "cands": 4,
+  "pre": 261,
+  "checked": 260,
+  "cands": 6,
   "provisional": false,
-  "ledger": 837
+  "ledger": 843
  },
  "screen": {
   "universe": 4244,
   "scanned": 4244,
-  "passed": 1723,
+  "passed": 1711,
   "named": true,
   "source": "jpx_master"
  },
@@ -161,7 +163,7 @@
   ]
  },
  "netcash": {
-  "pool": 1724,
+  "pool": 1712,
   "shortlist": 60,
   "sure": 0
  },
@@ -176,12 +178,12 @@
   "with_pl120": 165,
   "with_inv": 2604,
   "listed_days": 45,
-  "todo": 44,
+  "todo": 42,
   "todo_priority": 0,
   "priority_given": 121,
-  "downloaded": 44,
-  "parsed": 43,
-  "req": 89,
+  "downloaded": 42,
+  "parsed": 41,
+  "req": 87,
   "n429": 0,
   "blocked": null,
   "enc": "utf-16",
@@ -337,7 +339,7 @@
   }
  },
  "kiyohara": {
-  "universe": 4087,
+  "universe": 4086,
   "passed": 42,
   "shown": 40,
   "sure": 0,
@@ -359,13 +361,13 @@
   "dropped": {
    "時価総額>500億円": 34,
    "財務が引けない": 348,
-   "売買代金が薄い": 703,
-   "予想PERが出ない(赤字予想)": 226,
-   "PER>8倍": 2344,
-   "ネットキャッシュ比率<0.8(実測)": 31,
+   "売買代金が薄い": 713,
+   "予想PERが出ない(赤字予想)": 227,
+   "PER>8倍": 2332,
+   "ネットキャッシュ比率<0.8(実測)": 32,
    "本業が赤字": 20,
    "PBR>0.8倍": 134,
-   "流動資産≤負債合計(実測)": 48,
+   "流動資産≤負債合計(実測)": 47,
    "銀行・金融（式が成立しない）": 156,
    "営業収益力がマイナス（本業の利益で金利を払えていない）": 1
   }
@@ -383,22 +385,22 @@
  },
  "fund": {
   "asof_latest_disclosure": "2026-09-14",
-  "pool": 1724,
-  "n_codes": 1615,
+  "pool": 1712,
+  "n_codes": 1602,
   "coverage": {
-   "has": 1615,
-   "value": 1615,
-   "ep": 1527,
-   "bp": 1610,
-   "netcash": 1613,
-   "kiyohara": 1615,
-   "payout": 1605,
-   "quality": 1615,
-   "moat": 1522,
-   "revision": 460,
-   "growth": 1592,
-   "ky_grow": 1615,
-   "opprof": 1516
+   "has": 1602,
+   "value": 1602,
+   "ep": 1514,
+   "bp": 1597,
+   "netcash": 1600,
+   "kiyohara": 1602,
+   "payout": 1592,
+   "quality": 1602,
+   "moat": 1510,
+   "revision": 455,
+   "growth": 1579,
+   "ky_grow": 1602,
+   "opprof": 1504
   },
   "jq": {
    "dates_asked": 521,
@@ -462,13 +464,13 @@
  },
  "cand_earnings": {
   "asked": 20,
-  "ok": 7,
+  "ok": 6,
   "from_jquants": 0,
   "from_jpx": 2,
-  "from_yf": 5,
+  "from_yf": 4,
   "recent": 0,
   "estimate": 0,
-  "unknown": 13,
+  "unknown": 14,
   "error": 0
  },
  "signals_appended": true,
@@ -484,18 +486,18 @@
  },
  "backtest_skipped": "前回から6日（30日ごと）・設定変更なし",
  "signals": {
-  "closed": 96,
-  "open": 13,
+  "closed": 97,
+  "open": 12,
   "days": 33,
   "value_trend": {
-   "n": 53,
-   "win_pct": 18.9,
-   "avg_r": -0.824,
-   "sum_r": -43.66,
+   "n": 54,
+   "win_pct": 18.5,
+   "avg_r": -0.827,
+   "sum_r": -44.66,
    "target": 0,
-   "stop": 53,
+   "stop": 54,
    "timeout": 0,
-   "avg_bars": 8.8
+   "avg_bars": 8.9
   },
   "value": {
    "n": 23,
@@ -528,12 +530,12 @@
    "avg_bars": 13.0
   },
   "all": {
-   "n": 96,
-   "win_pct": 35.4,
-   "avg_r": -0.456,
-   "sum_r": -43.81,
+   "n": 97,
+   "win_pct": 35.1,
+   "avg_r": -0.462,
+   "sum_r": -44.81,
    "target": 10,
-   "stop": 64,
+   "stop": 65,
    "timeout": 22,
    "avg_bars": 10.4
   }
