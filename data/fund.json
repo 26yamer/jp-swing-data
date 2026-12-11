@@ -1,7 +1,7 @@
 {
- "generated_at_jst": "2026-12-11T08:30:39.508288+09:00",
- "asof_latest_disclosure": "2026-09-15",
- "pool": 1699,
+ "generated_at_jst": "2026-12-12T03:36:29.554331+09:00",
+ "asof_latest_disclosure": "2026-09-16",
+ "pool": 1694,
  "n_codes": 1590,
  "span_days": 730,
  "note": "断面のパーセンタイル（0〜100、大きいほど上位）のみを収録する。母集団は当日スクリーニングを通過した銘柄。J-Quantsの生の財務数値は利用条件により公開できないため含まない。",
@@ -35,16 +35,16 @@
  },
  "used_in_score": false,
  "jq": {
-  "dates_asked": 522,
+  "dates_asked": 523,
   "dates_with_data": 485,
-  "rows": 37564,
+  "rows": 37566,
   "codes": 4110,
-  "req": 522,
+  "req": 523,
   "n429": 0,
   "blocked": null,
   "resp_key": "data",
   "err": {
-   "HTTP 400": 2
+   "HTTP 400": 3
   }
  },
  "pct": {
@@ -287,7 +287,7 @@
    "quality": 62,
    "moat": 37,
    "growth": 6,
-   "ky_grow": 39,
+   "ky_grow": 38,
    "opprof": 11
   },
   "1663": {
@@ -772,7 +772,7 @@
    "quality": 21,
    "moat": 34,
    "revision": 5,
-   "growth": 41,
+   "growth": 40,
    "ky_grow": 41,
    "opprof": 43
   },
@@ -1619,7 +1619,7 @@
    "payout": 54,
    "quality": 92,
    "moat": 67,
-   "growth": 52,
+   "growth": 51,
    "ky_grow": 50,
    "opprof": 97
   },
@@ -1965,7 +1965,7 @@
    "moat": 53,
    "revision": 41,
    "growth": 56,
-   "ky_grow": 55,
+   "ky_grow": 54,
    "opprof": 73
   },
   "2432": {
@@ -2366,7 +2366,7 @@
    "quality": 66,
    "moat": 68,
    "growth": 56,
-   "ky_grow": 63,
+   "ky_grow": 62,
    "opprof": 70
   },
   "2678": {
@@ -3005,7 +3005,7 @@
    "moat": 41,
    "revision": 41,
    "growth": 30,
-   "ky_grow": 46,
+   "ky_grow": 45,
    "opprof": 87
   },
   "2989": {
@@ -3191,7 +3191,7 @@
    "quality": 68,
    "moat": 57,
    "revision": 41,
-   "growth": 57,
+   "growth": 56,
    "ky_grow": 51,
    "opprof": 93
   },
@@ -3246,7 +3246,7 @@
    "quality": 79,
    "moat": 83,
    "revision": 41,
-   "growth": 78,
+   "growth": 77,
    "ky_grow": 61,
    "opprof": 97
   },
@@ -4664,7 +4664,7 @@
    "quality": 68,
    "moat": 71,
    "growth": 59,
-   "ky_grow": 61,
+   "ky_grow": 60,
    "opprof": 52
   },
   "3591": {
@@ -4767,7 +4767,7 @@
    "quality": 56,
    "moat": 57,
    "revision": 41,
-   "growth": 19,
+   "growth": 18,
    "ky_grow": 45,
    "opprof": 85
   },
@@ -4808,7 +4808,7 @@
    "quality": 28,
    "moat": 35,
    "revision": 41,
-   "growth": 5,
+   "growth": 4,
    "ky_grow": 21,
    "opprof": 32
   },
@@ -4861,7 +4861,7 @@
    "quality": 38,
    "moat": 40,
    "revision": 41,
-   "growth": 41,
+   "growth": 40,
    "ky_grow": 43,
    "opprof": 47
   },
@@ -5086,7 +5086,7 @@
    "quality": 66,
    "moat": 62,
    "revision": 41,
-   "growth": 73,
+   "growth": 72,
    "ky_grow": 56,
    "opprof": 89
   },
@@ -5232,7 +5232,7 @@
    "quality": 57,
    "moat": 79,
    "revision": 41,
-   "growth": 67,
+   "growth": 66,
    "ky_grow": 64,
    "opprof": 99
   },
@@ -5550,7 +5550,7 @@
    "quality": 88,
    "moat": 70,
    "revision": 41,
-   "growth": 59,
+   "growth": 58,
    "ky_grow": 69,
    "opprof": 89
   },
@@ -6056,7 +6056,7 @@
    "payout": 50,
    "quality": 45,
    "moat": 43,
-   "growth": 9,
+   "growth": 8,
    "ky_grow": 19,
    "opprof": 17
   },
@@ -7372,7 +7372,7 @@
    "quality": 35,
    "moat": 3,
    "growth": 3,
-   "ky_grow": 40,
+   "ky_grow": 39,
    "opprof": 2
   },
   "4549": {
@@ -7607,7 +7607,7 @@
    "payout": 73,
    "quality": 55,
    "moat": 64,
-   "growth": 13,
+   "growth": 12,
    "ky_grow": 43,
    "opprof": 16
   },
@@ -7728,7 +7728,7 @@
    "payout": 29,
    "quality": 74,
    "moat": 62,
-   "growth": 47,
+   "growth": 46,
    "ky_grow": 43,
    "opprof": 62
   },
@@ -7781,7 +7781,7 @@
    "payout": 85,
    "quality": 66,
    "moat": 48,
-   "growth": 60,
+   "growth": 59,
    "ky_grow": 63,
    "opprof": 76
   },
@@ -7871,7 +7871,7 @@
    "payout": 48,
    "quality": 76,
    "moat": 74,
-   "growth": 55,
+   "growth": 54,
    "ky_grow": 65,
    "opprof": 80
   },
@@ -8717,8 +8717,8 @@
    "quality": 63,
    "moat": 48,
    "revision": 99,
-   "growth": 5,
-   "ky_grow": 29,
+   "growth": 41,
+   "ky_grow": 48,
    "opprof": 91
   },
   "5011": {
@@ -8784,7 +8784,7 @@
    "quality": 56,
    "moat": 44,
    "growth": 52,
-   "ky_grow": 54,
+   "ky_grow": 53,
    "opprof": 79
   },
   "5021": {
@@ -8959,7 +8959,7 @@
    "payout": 70,
    "quality": 73,
    "moat": 64,
-   "growth": 37,
+   "growth": 36,
    "ky_grow": 48,
    "opprof": 49
   },
@@ -8972,7 +8972,7 @@
    "payout": 60,
    "quality": 39,
    "moat": 35,
-   "growth": 12,
+   "growth": 11,
    "ky_grow": 29,
    "opprof": 16
   },
@@ -9331,7 +9331,7 @@
    "quality": 70,
    "moat": 68,
    "revision": 41,
-   "growth": 65,
+   "growth": 64,
    "ky_grow": 58,
    "opprof": 49
   },
@@ -10134,7 +10134,7 @@
    "quality": 31,
    "moat": 34,
    "revision": 41,
-   "growth": 37,
+   "growth": 36,
    "ky_grow": 46,
    "opprof": 7
   },
@@ -10344,7 +10344,7 @@
    "payout": 37,
    "quality": 52,
    "moat": 28,
-   "growth": 60,
+   "growth": 59,
    "ky_grow": 55,
    "opprof": 86
   },
@@ -10893,7 +10893,7 @@
    "moat": 70,
    "revision": 86,
    "growth": 57,
-   "ky_grow": 65,
+   "ky_grow": 64,
    "opprof": 70
   },
   "6255": {
@@ -10960,7 +10960,7 @@
    "payout": 50,
    "quality": 60,
    "moat": 36,
-   "growth": 41,
+   "growth": 40,
    "ky_grow": 61,
    "opprof": 44
   },
@@ -11615,7 +11615,7 @@
    "payout": 39,
    "quality": 68,
    "moat": 53,
-   "growth": 9,
+   "growth": 8,
    "ky_grow": 48,
    "opprof": 67
   },
@@ -11707,7 +11707,7 @@
    "payout": 54,
    "quality": 48,
    "moat": 17,
-   "growth": 59,
+   "growth": 58,
    "ky_grow": 66,
    "opprof": 56
   },
@@ -11747,7 +11747,7 @@
    "quality": 66,
    "moat": 72,
    "revision": 41,
-   "growth": 26,
+   "growth": 25,
    "ky_grow": 50,
    "opprof": 34
   },
@@ -12500,7 +12500,7 @@
    "payout": 62,
    "quality": 49,
    "moat": 37,
-   "growth": 9,
+   "growth": 8,
    "ky_grow": 41,
    "opprof": 12
   },
@@ -13370,7 +13370,7 @@
    "moat": 37,
    "revision": 86,
    "growth": 28,
-   "ky_grow": 34,
+   "ky_grow": 33,
    "opprof": 16
   },
   "6966": {
@@ -13873,7 +13873,7 @@
    "payout": 39,
    "quality": 38,
    "moat": 55,
-   "growth": 35,
+   "growth": 34,
    "ky_grow": 38,
    "opprof": 32
   },
@@ -14176,7 +14176,7 @@
    "moat": 49,
    "revision": 41,
    "growth": 72,
-   "ky_grow": 68,
+   "ky_grow": 67,
    "opprof": 5
   },
   "7280": {
@@ -14268,7 +14268,7 @@
    "quality": 64,
    "moat": 50,
    "revision": 41,
-   "growth": 48,
+   "growth": 47,
    "ky_grow": 48,
    "opprof": 93
   },
@@ -14504,7 +14504,7 @@
    "quality": 19,
    "moat": 51,
    "growth": 13,
-   "ky_grow": 16,
+   "ky_grow": 15,
    "opprof": 38
   },
   "7438": {
@@ -14571,7 +14571,7 @@
    "quality": 59,
    "moat": 74,
    "growth": 42,
-   "ky_grow": 47,
+   "ky_grow": 46,
    "opprof": 60
   },
   "7459": {
@@ -14741,7 +14741,7 @@
    "payout": 45,
    "quality": 54,
    "moat": 49,
-   "growth": 38,
+   "growth": 37,
    "ky_grow": 57,
    "opprof": 34
   },
@@ -15206,7 +15206,7 @@
    "quality": 85,
    "moat": 59,
    "revision": 41,
-   "growth": 12,
+   "growth": 11,
    "ky_grow": 38,
    "opprof": 67
   },
@@ -15406,7 +15406,7 @@
    "moat": 83,
    "revision": 41,
    "growth": 65,
-   "ky_grow": 64,
+   "ky_grow": 63,
    "opprof": 89
   },
   "7821": {
@@ -15420,7 +15420,7 @@
    "moat": 57,
    "revision": 41,
    "growth": 55,
-   "ky_grow": 58,
+   "ky_grow": 57,
    "opprof": 62
   },
   "7832": {
@@ -15540,7 +15540,7 @@
    "quality": 68,
    "moat": 54,
    "growth": 10,
-   "ky_grow": 38,
+   "ky_grow": 37,
    "opprof": 51
   },
   "7874": {
@@ -16008,7 +16008,7 @@
    "payout": 66,
    "quality": 61,
    "moat": 59,
-   "growth": 33,
+   "growth": 32,
    "ky_grow": 48,
    "opprof": 59
   },
@@ -16074,7 +16074,7 @@
    "quality": 53,
    "moat": 63,
    "growth": 16,
-   "ky_grow": 44,
+   "ky_grow": 43,
    "opprof": 50
   },
   "8015": {
@@ -16449,7 +16449,7 @@
    "quality": 33,
    "moat": 51,
    "growth": 15,
-   "ky_grow": 30,
+   "ky_grow": 29,
    "opprof": 46
   },
   "8098": {
@@ -16594,7 +16594,7 @@
    "payout": 53,
    "quality": 34,
    "moat": 51,
-   "growth": 49,
+   "growth": 48,
    "ky_grow": 47,
    "opprof": 29
   },
@@ -16817,7 +16817,7 @@
    "payout": 34,
    "quality": 34,
    "moat": 57,
-   "growth": 37,
+   "growth": 36,
    "ky_grow": 34,
    "opprof": 37
   },
@@ -17670,7 +17670,7 @@
    "payout": 50,
    "quality": 26,
    "moat": 55,
-   "growth": 22,
+   "growth": 21,
    "ky_grow": 22,
    "opprof": 17
   },
@@ -18061,7 +18061,7 @@
    "quality": 47,
    "moat": 59,
    "growth": 65,
-   "ky_grow": 49,
+   "ky_grow": 48,
    "opprof": 35
   },
   "8802": {
@@ -18504,7 +18504,7 @@
    "quality": 73,
    "moat": 53,
    "growth": 39,
-   "ky_grow": 37,
+   "ky_grow": 36,
    "opprof": 6
   },
   "8985": {
@@ -19335,7 +19335,7 @@
    "moat": 69,
    "revision": 41,
    "growth": 65,
-   "ky_grow": 71,
+   "ky_grow": 70,
    "opprof": 96
   },
   "9347": {
@@ -19521,7 +19521,7 @@
    "quality": 58,
    "moat": 80,
    "growth": 37,
-   "ky_grow": 37,
+   "ky_grow": 36,
    "opprof": 76
   },
   "9434": {
@@ -20457,7 +20457,7 @@
    "quality": 84,
    "moat": 83,
    "growth": 47,
-   "ky_grow": 56,
+   "ky_grow": 55,
    "opprof": 69
   },
   "9823": {
@@ -20471,7 +20471,7 @@
    "moat": 56,
    "revision": 41,
    "growth": 62,
-   "ky_grow": 59,
+   "ky_grow": 58,
    "opprof": 59
   },
   "9824": {
@@ -20591,7 +20591,7 @@
    "quality": 24,
    "moat": 54,
    "revision": 41,
-   "growth": 38,
+   "growth": 37,
    "ky_grow": 37,
    "opprof": 35
   },

@@ -1,5 +1,5 @@
 {
- "fetched_at_jst": "2026-12-11T08:30:39.508288+09:00",
+ "fetched_at_jst": "2026-12-12T03:36:29.554331+09:00",
  "sources": {
   "1306.T": "yfinance",
   "1540.T": "yfinance",
@@ -106,13 +106,13 @@
  "n_ok": 55,
  "n_total": 55,
  "holdings_ok": 9,
- "news_ok": 40,
+ "news_ok": 41,
  "jgb": {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "age_days": 2,
-  "y2": 1.822,
-  "y10": 2.694,
-  "y30": 3.951
+  "y2": 1.823,
+  "y10": 2.681,
+  "y30": 3.947
  },
  "events_ok": 8,
  "n_anomalies": 9,
@@ -126,12 +126,11 @@
  },
  "universe_source": "jpx_master",
  "screen_last_bar": "2026-12-10",
- "koichi_settled": 3,
  "signals_settled": 0,
  "koichi_live": {
   "rule": "k02366a",
-  "pre": 298,
-  "checked": 296,
+  "pre": 305,
+  "checked": 302,
   "cands": 4,
   "provisional": false,
   "ledger": 847
@@ -139,7 +138,7 @@
  "screen": {
   "universe": 4244,
   "scanned": 4244,
-  "passed": 1698,
+  "passed": 1693,
   "named": true,
   "source": "jpx_master"
  },
@@ -147,7 +146,7 @@
   "events": 1010,
   "split_codes": 891,
   "adjusted_rows": 2818,
-  "adjusted_codes": 481,
+  "adjusted_codes": 480,
   "examples": [
    "1333",
    "138A",
@@ -162,7 +161,7 @@
   ]
  },
  "netcash": {
-  "pool": 1699,
+  "pool": 1694,
   "shortlist": 60,
   "sure": 0
  },
@@ -174,15 +173,15 @@
   "refetch_bad": 39,
   "refetch_pl": 0,
   "names": 4214,
-  "with_pl120": 166,
+  "with_pl120": 171,
   "with_inv": 2604,
   "listed_days": 45,
-  "todo": 42,
+  "todo": 53,
   "todo_priority": 0,
   "priority_given": 110,
-  "downloaded": 42,
-  "parsed": 41,
-  "req": 87,
+  "downloaded": 53,
+  "parsed": 52,
+  "req": 98,
   "n429": 0,
   "blocked": null,
   "enc": "utf-16",
@@ -199,14 +198,14 @@
    "値"
   ],
   "dtypes": {
-   "120": 1098,
-   "160": 2966
+   "120": 1101,
+   "160": 2963
   },
-  "hist_rows": 4994,
-  "hist_codes": 3420,
-  "hist_multi": 1518,
+  "hist_rows": 5005,
+  "hist_codes": 3430,
+  "hist_multi": 1519,
   "hist_from": "2022-03-23",
-  "hist_to": "2026-12-10",
+  "hist_to": "2026-12-11",
   "nomatch": {
    "160:連結と個別が混在": 36,
    "120:連結と個別が混在": 5
@@ -383,8 +382,8 @@
   "n_codes": 4108
  },
  "fund": {
-  "asof_latest_disclosure": "2026-09-15",
-  "pool": 1699,
+  "asof_latest_disclosure": "2026-09-16",
+  "pool": 1694,
   "n_codes": 1590,
   "coverage": {
    "has": 1590,
@@ -402,16 +401,16 @@
    "opprof": 1492
   },
   "jq": {
-   "dates_asked": 522,
+   "dates_asked": 523,
    "dates_with_data": 485,
-   "rows": 37564,
+   "rows": 37566,
    "codes": 4110,
-   "req": 522,
+   "req": 523,
    "n429": 0,
    "blocked": null,
    "resp_key": "data",
    "err": {
-    "HTTP 400": 2
+    "HTTP 400": 3
    }
   },
   "holdings_added": 1
@@ -433,18 +432,18 @@
   "tried": [
    "予定日=今後40営業日"
   ],
-  "rows": 17,
+  "rows": 11,
   "ahead_bd": 40,
   "days_asked": 40,
-  "days_with_rows": 3,
+  "days_with_rows": 2,
   "data_to": "2026-12-15",
-  "covered_to": "2027-02-04",
+  "covered_to": "2027-02-05",
   "rows_by_probe": {
-   "予定日=今後40営業日": 17
+   "予定日=今後40営業日": 11
   },
   "used": "予定日=今後40営業日",
   "http_err": {
-   "HTTP 400": 2
+   "HTTP 400": 3
   },
   "sample_keys": [
    "CoName",
@@ -457,33 +456,33 @@
   ],
   "code_key": "Code",
   "date_key": "SchDate",
-  "codes": 17,
+  "codes": 11,
   "past_rows": 0,
   "result": "ok"
  },
  "cand_earnings": {
   "asked": 20,
-  "ok": 7,
+  "ok": 5,
   "from_jquants": 0,
-  "from_jpx": 2,
+  "from_jpx": 0,
   "from_yf": 5,
   "recent": 0,
   "estimate": 0,
-  "unknown": 13,
+  "unknown": 15,
   "error": 0
  },
  "signals_appended": true,
  "signals_bar": "2026-12-10",
  "backtest_status": {
   "file_exists": true,
-  "age_days": 7,
+  "age_days": 8,
   "same_config": true,
   "max_age_d": 30,
   "min_indep": 20,
   "t_threshold": 2.8,
   "prev_ran_without_jquants": false
  },
- "backtest_skipped": "前回から7日（30日ごと）・設定変更なし",
+ "backtest_skipped": "前回から8日（30日ごと）・設定変更なし",
  "signals": {
   "closed": 97,
   "open": 13,
@@ -546,12 +545,12 @@
   ]
  },
  "regime": {
-  "px": 406.6000061035156,
-  "vs200": 0.39,
-  "vs25": 0.12,
+  "px": 409.79998779296875,
+  "vs200": 1.16,
+  "vs25": 0.95,
   "above200": true,
-  "breadth": "8/17",
-  "breadth_pct": 47.0,
+  "breadth": "9/17",
+  "breadth_pct": 53.0,
   "b_suggest": 0.7
  },
  "swing_gate": {
