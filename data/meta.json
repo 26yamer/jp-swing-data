@@ -1,5 +1,5 @@
 {
- "fetched_at_jst": "2026-12-16T22:42:13.590496+09:00",
+ "fetched_at_jst": "2026-12-17T02:33:42.756624+09:00",
  "sources": {
   "1306.T": "yfinance",
   "1540.T": "yfinance",
@@ -57,9 +57,7 @@
   "SI=F": "yfinance",
   "^SOX": "yfinance"
  },
- "errors": [
-  "fetch_feed('財経新聞', 'https://www.zaikei.co.jp/rss/'): ConnectTimeout: HTTPSConnectionPool(host='www.zaikei.co.jp', port=443): Max retries exceeded with url: /rss/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.zaikei.co.jp', port=443) at 0x7dc6ae85ffb0>, 'Connection to www.zaikei.co.jp timed out. (connect timeout=25)'))"
- ],
+ "errors": [],
  "versions": {
   "python": "3.12.16",
   "pandas": "3.1.2",
@@ -108,10 +106,10 @@
  "n_ok": 55,
  "n_total": 55,
  "holdings_ok": 9,
- "news_ok": 40,
+ "news_ok": 39,
  "jgb": {
   "date": "2026-12-15",
-  "age_days": 1,
+  "age_days": 2,
   "y2": 1.817,
   "y10": 2.621,
   "y30": 3.879
@@ -127,21 +125,20 @@
   "skipped": "TDNET_ENABLED=False（JPXがスクレイピングの自動取得を控えるよう求めており、robots.txtも拒否しているため）"
  },
  "universe_source": "jpx_master",
- "screen_last_bar": "2026-12-16",
- "koichi_settled": 31,
+ "screen_last_bar": "2026-12-15",
  "signals_settled": 0,
  "koichi_live": {
   "rule": "k02366a",
-  "pre": 254,
-  "checked": 253,
-  "cands": 4,
+  "pre": 345,
+  "checked": 343,
+  "cands": 3,
   "provisional": false,
   "ledger": 853
  },
  "screen": {
   "universe": 4244,
   "scanned": 4244,
-  "passed": 1707,
+  "passed": 1683,
   "named": true,
   "source": "jpx_master"
  },
@@ -164,27 +161,27 @@
   ]
  },
  "netcash": {
-  "pool": 1708,
+  "pool": 1684,
   "shortlist": 60,
   "sure": 0
  },
  "edinet": {
-  "codes": 4067,
-  "with_ca": 3998,
-  "usable": 3959,
+  "codes": 4069,
+  "with_ca": 4000,
+  "usable": 3961,
   "bs_bad": 0,
   "refetch_bad": 39,
   "refetch_pl": 0,
-  "names": 4217,
-  "with_pl120": 187,
-  "with_inv": 2609,
+  "names": 4219,
+  "with_pl120": 203,
+  "with_inv": 2615,
   "listed_days": 45,
-  "todo": 41,
+  "todo": 59,
   "todo_priority": 0,
-  "priority_given": 116,
-  "downloaded": 41,
-  "parsed": 41,
-  "req": 86,
+  "priority_given": 110,
+  "downloaded": 59,
+  "parsed": 59,
+  "req": 104,
   "n429": 0,
   "blocked": null,
   "enc": "utf-16",
@@ -201,14 +198,14 @@
    "値"
   ],
   "dtypes": {
-   "120": 1110,
-   "160": 2957
+   "120": 1122,
+   "160": 2947
   },
-  "hist_rows": 5049,
-  "hist_codes": 3471,
+  "hist_rows": 5067,
+  "hist_codes": 3488,
   "hist_multi": 1522,
   "hist_from": "2022-03-23",
-  "hist_to": "2026-12-15",
+  "hist_to": "2026-12-16",
   "nomatch": {
    "160:連結と個別が混在": 36,
    "120:連結と個別が混在": 5
@@ -338,18 +335,18 @@
   "err": {}
  },
  "kiyohara": {
-  "universe": 4090,
-  "passed": 37,
-  "shown": 37,
+  "universe": 4091,
+  "passed": 35,
+  "shown": 35,
   "sure": 0,
   "likely": 0,
   "no_div": 2,
-  "with_real": 37,
-  "real_ge1": 22,
-  "real_near": 15,
+  "with_real": 35,
+  "real_ge1": 23,
+  "real_near": 12,
   "bands": {
-   "real_ge1": 22,
-   "real_near": 15,
+   "real_ge1": 23,
+   "real_near": 12,
    "real_lo": 0,
    "sure": 0,
    "likely": 0,
@@ -358,15 +355,15 @@
    "unknown": 0
   },
   "dropped": {
-   "時価総額>500億円": 40,
-   "財務が引けない": 348,
-   "売買代金が薄い": 734,
-   "予想PERが出ない(赤字予想)": 231,
-   "PER>8倍": 2316,
-   "ネットキャッシュ比率<0.8(実測)": 32,
-   "本業が赤字": 20,
-   "PBR>0.8倍": 127,
-   "流動資産≤負債合計(実測)": 47,
+   "時価総額>500億円": 34,
+   "財務が引けない": 346,
+   "売買代金が薄い": 737,
+   "予想PERが出ない(赤字予想)": 230,
+   "PER>8倍": 2326,
+   "ネットキャッシュ比率<0.8(実測)": 31,
+   "本業が赤字": 19,
+   "PBR>0.8倍": 131,
+   "流動資産≤負債合計(実測)": 44,
    "銀行・金融（式が成立しない）": 157,
    "営業収益力がマイナス（本業の利益で金利を払えていない）": 1
   }
@@ -384,22 +381,22 @@
  },
  "fund": {
   "asof_latest_disclosure": "2026-09-18",
-  "pool": 1708,
-  "n_codes": 1592,
+  "pool": 1684,
+  "n_codes": 1576,
   "coverage": {
-   "has": 1592,
-   "value": 1592,
-   "ep": 1500,
-   "bp": 1586,
-   "netcash": 1590,
-   "kiyohara": 1592,
-   "payout": 1580,
-   "quality": 1592,
-   "moat": 1502,
-   "revision": 453,
-   "growth": 1568,
-   "ky_grow": 1592,
-   "opprof": 1497
+   "has": 1576,
+   "value": 1576,
+   "ep": 1495,
+   "bp": 1570,
+   "netcash": 1574,
+   "kiyohara": 1576,
+   "payout": 1566,
+   "quality": 1576,
+   "moat": 1485,
+   "revision": 450,
+   "growth": 1552,
+   "ky_grow": 1576,
+   "opprof": 1479
   },
   "jq": {
    "dates_asked": 521,
@@ -438,7 +435,7 @@
   "days_asked": 40,
   "days_with_rows": 1,
   "data_to": "2026-12-22",
-  "covered_to": "2027-02-09",
+  "covered_to": "2027-02-10",
   "rows_by_probe": {
    "予定日=今後40営業日": 1
   },
@@ -463,17 +460,17 @@
  },
  "cand_earnings": {
   "asked": 20,
-  "ok": 4,
+  "ok": 5,
   "from_jquants": 0,
   "from_jpx": 0,
-  "from_yf": 4,
+  "from_yf": 5,
   "recent": 0,
   "estimate": 0,
-  "unknown": 16,
+  "unknown": 15,
   "error": 0
  },
  "signals_appended": true,
- "signals_bar": "2026-12-16",
+ "signals_bar": "2026-12-15",
  "backtest_status": {
   "file_exists": true,
   "age_days": 13,
