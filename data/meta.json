@@ -1,5 +1,5 @@
 {
- "fetched_at_jst": "2026-12-17T02:33:42.756624+09:00",
+ "fetched_at_jst": "2026-12-17T17:47:36.966205+09:00",
  "sources": {
   "1306.T": "yfinance",
   "1540.T": "yfinance",
@@ -106,13 +106,13 @@
  "n_ok": 55,
  "n_total": 55,
  "holdings_ok": 9,
- "news_ok": 39,
+ "news_ok": 41,
  "jgb": {
-  "date": "2026-12-15",
-  "age_days": 2,
-  "y2": 1.817,
-  "y10": 2.621,
-  "y30": 3.879
+  "date": "2026-12-16",
+  "age_days": 1,
+  "y2": 1.822,
+  "y10": 2.614,
+  "y30": 3.867
  },
  "events_ok": 8,
  "n_anomalies": 9,
@@ -125,20 +125,21 @@
   "skipped": "TDNET_ENABLED=False（JPXがスクレイピングの自動取得を控えるよう求めており、robots.txtも拒否しているため）"
  },
  "universe_source": "jpx_master",
- "screen_last_bar": "2026-12-15",
+ "screen_last_bar": "2026-12-17",
+ "koichi_settled": 6,
  "signals_settled": 0,
  "koichi_live": {
   "rule": "k02366a",
-  "pre": 345,
-  "checked": 343,
-  "cands": 3,
+  "pre": 294,
+  "checked": 293,
+  "cands": 1,
   "provisional": false,
-  "ledger": 853
+  "ledger": 854
  },
  "screen": {
   "universe": 4244,
   "scanned": 4244,
-  "passed": 1683,
+  "passed": 1724,
   "named": true,
   "source": "jpx_master"
  },
@@ -161,7 +162,7 @@
   ]
  },
  "netcash": {
-  "pool": 1684,
+  "pool": 1725,
   "shortlist": 60,
   "sure": 0
  },
@@ -176,12 +177,12 @@
   "with_pl120": 203,
   "with_inv": 2615,
   "listed_days": 45,
-  "todo": 59,
+  "todo": 41,
   "todo_priority": 0,
-  "priority_given": 110,
-  "downloaded": 59,
-  "parsed": 59,
-  "req": 104,
+  "priority_given": 113,
+  "downloaded": 41,
+  "parsed": 41,
+  "req": 86,
   "n429": 0,
   "blocked": null,
   "enc": "utf-16",
@@ -335,18 +336,18 @@
   "err": {}
  },
  "kiyohara": {
-  "universe": 4091,
-  "passed": 35,
-  "shown": 35,
+  "universe": 4090,
+  "passed": 39,
+  "shown": 39,
   "sure": 0,
   "likely": 0,
   "no_div": 2,
-  "with_real": 35,
+  "with_real": 39,
   "real_ge1": 23,
-  "real_near": 12,
+  "real_near": 16,
   "bands": {
    "real_ge1": 23,
-   "real_near": 12,
+   "real_near": 16,
    "real_lo": 0,
    "sure": 0,
    "likely": 0,
@@ -355,16 +356,16 @@
    "unknown": 0
   },
   "dropped": {
-   "時価総額>500億円": 34,
-   "財務が引けない": 346,
-   "売買代金が薄い": 737,
-   "予想PERが出ない(赤字予想)": 230,
+   "時価総額>500億円": 38,
+   "財務が引けない": 350,
+   "売買代金が薄い": 729,
+   "予想PERが出ない(赤字予想)": 232,
    "PER>8倍": 2326,
-   "ネットキャッシュ比率<0.8(実測)": 31,
-   "本業が赤字": 19,
-   "PBR>0.8倍": 131,
-   "流動資産≤負債合計(実測)": 44,
+   "ネットキャッシュ比率<0.8(実測)": 30,
+   "本業が赤字": 18,
+   "PBR>0.8倍": 126,
    "銀行・金融（式が成立しない）": 157,
+   "流動資産≤負債合計(実測)": 44,
    "営業収益力がマイナス（本業の利益で金利を払えていない）": 1
   }
  },
@@ -381,22 +382,22 @@
  },
  "fund": {
   "asof_latest_disclosure": "2026-09-18",
-  "pool": 1684,
-  "n_codes": 1576,
+  "pool": 1725,
+  "n_codes": 1614,
   "coverage": {
-   "has": 1576,
-   "value": 1576,
-   "ep": 1495,
-   "bp": 1570,
-   "netcash": 1574,
-   "kiyohara": 1576,
-   "payout": 1566,
-   "quality": 1576,
-   "moat": 1485,
-   "revision": 450,
-   "growth": 1552,
-   "ky_grow": 1576,
-   "opprof": 1479
+   "has": 1614,
+   "value": 1614,
+   "ep": 1527,
+   "bp": 1608,
+   "netcash": 1612,
+   "kiyohara": 1614,
+   "payout": 1603,
+   "quality": 1614,
+   "moat": 1520,
+   "revision": 461,
+   "growth": 1589,
+   "ky_grow": 1614,
+   "opprof": 1515
   },
   "jq": {
    "dates_asked": 521,
@@ -460,27 +461,27 @@
  },
  "cand_earnings": {
   "asked": 20,
-  "ok": 5,
+  "ok": 6,
   "from_jquants": 0,
   "from_jpx": 0,
-  "from_yf": 5,
+  "from_yf": 6,
   "recent": 0,
   "estimate": 0,
-  "unknown": 15,
+  "unknown": 14,
   "error": 0
  },
  "signals_appended": true,
- "signals_bar": "2026-12-15",
+ "signals_bar": "2026-12-17",
  "backtest_status": {
   "file_exists": true,
-  "age_days": 13,
+  "age_days": 14,
   "same_config": true,
   "max_age_d": 30,
   "min_indep": 20,
   "t_threshold": 2.8,
   "prev_ran_without_jquants": false
  },
- "backtest_skipped": "前回から13日（30日ごと）・設定変更なし",
+ "backtest_skipped": "前回から14日（30日ごと）・設定変更なし",
  "signals": {
   "closed": 97,
   "open": 14,
@@ -543,12 +544,12 @@
   ]
  },
  "regime": {
-  "px": 393.8999938964844,
-  "vs200": -2.8,
-  "vs25": -2.72,
+  "px": 400.70001220703125,
+  "vs200": -1.13,
+  "vs25": -0.91,
   "above200": false,
-  "breadth": "2/17",
-  "breadth_pct": 12.0,
+  "breadth": "6/17",
+  "breadth_pct": 35.0,
   "b_suggest": 0.2
  },
  "swing_gate": {
