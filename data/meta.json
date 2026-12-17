@@ -1,5 +1,5 @@
 {
- "fetched_at_jst": "2026-12-17T17:47:36.966205+09:00",
+ "fetched_at_jst": "2026-12-17T22:44:45.793680+09:00",
  "sources": {
   "1306.T": "yfinance",
   "1540.T": "yfinance",
@@ -106,7 +106,7 @@
  "n_ok": 55,
  "n_total": 55,
  "holdings_ok": 9,
- "news_ok": 41,
+ "news_ok": 36,
  "jgb": {
   "date": "2026-12-16",
   "age_days": 1,
@@ -126,12 +126,11 @@
  },
  "universe_source": "jpx_master",
  "screen_last_bar": "2026-12-17",
- "koichi_settled": 6,
  "signals_settled": 0,
  "koichi_live": {
   "rule": "k02366a",
-  "pre": 294,
-  "checked": 293,
+  "pre": 295,
+  "checked": 294,
   "cands": 1,
   "provisional": false,
   "ledger": 854
@@ -139,7 +138,7 @@
  "screen": {
   "universe": 4244,
   "scanned": 4244,
-  "passed": 1724,
+  "passed": 1725,
   "named": true,
   "source": "jpx_master"
  },
@@ -162,7 +161,7 @@
   ]
  },
  "netcash": {
-  "pool": 1725,
+  "pool": 1726,
   "shortlist": 60,
   "sure": 0
  },
@@ -382,7 +381,7 @@
  },
  "fund": {
   "asof_latest_disclosure": "2026-09-18",
-  "pool": 1725,
+  "pool": 1726,
   "n_codes": 1614,
   "coverage": {
    "has": 1614,
