@@ -1,5 +1,5 @@
 {
- "fetched_at_jst": "2026-12-22T18:27:37.349840+09:00",
+ "fetched_at_jst": "2026-12-22T23:35:53.661107+09:00",
  "sources": {
   "1306.T": "yfinance",
   "1540.T": "yfinance",
@@ -106,7 +106,7 @@
  "n_ok": 55,
  "n_total": 55,
  "holdings_ok": 9,
- "news_ok": 40,
+ "news_ok": 39,
  "jgb": {
   "date": "2026-12-21",
   "age_days": 1,
@@ -118,8 +118,8 @@
  "n_anomalies": 9,
  "health": "ok",
  "master": {
-  "count": 4244,
-  "cached": true
+  "count": 4248,
+  "source": "https://www.jpx.co.jp/markets/statistics-equities/misc/tvdivq0000001vg2-att/data_j.xlsx"
  },
  "tdnet": {
   "skipped": "TDNET_ENABLED=False（JPXがスクレイピングの自動取得を控えるよう求めており、robots.txtも拒否しているため）"
@@ -136,8 +136,8 @@
   "ledger": 868
  },
  "screen": {
-  "universe": 4244,
-  "scanned": 4244,
+  "universe": 4248,
+  "scanned": 4248,
   "passed": 1720,
   "named": true,
   "source": "jpx_master"
@@ -335,7 +335,7 @@
   "err": {}
  },
  "kiyohara": {
-  "universe": 4089,
+  "universe": 4085,
   "passed": 32,
   "shown": 32,
   "sure": 0,
@@ -357,9 +357,9 @@
   "dropped": {
    "時価総額>500億円": 31,
    "財務が引けない": 347,
-   "売買代金が薄い": 719,
+   "売買代金が薄い": 718,
    "予想PERが出ない(赤字予想)": 232,
-   "PER>8倍": 2351,
+   "PER>8倍": 2348,
    "ネットキャッシュ比率<0.8(実測)": 33,
    "本業が赤字": 18,
    "PBR>0.8倍": 125,
