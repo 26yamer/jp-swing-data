@@ -1,5 +1,5 @@
 {
- "fetched_at_jst": "2026-12-23T18:01:11.871180+09:00",
+ "fetched_at_jst": "2026-12-23T23:19:07.686785+09:00",
  "sources": {
   "1306.T": "yfinance",
   "1540.T": "yfinance",
@@ -40,6 +40,7 @@
   "1626.T": "yfinance",
   "1627.T": "yfinance",
   "1628.T": "yfinance",
+  "1629.T": "yfinance",
   "1630.T": "yfinance",
   "1631.T": "yfinance",
   "1632.T": "yfinance",
@@ -56,10 +57,7 @@
   "SI=F": "yfinance",
   "^SOX": "yfinance"
  },
- "errors": [
-  "fetch_daily_stooq('1629.T',): RuntimeError: stooq HTTP 404",
-  "no-daily: 1629.T"
- ],
+ "errors": [],
  "versions": {
   "python": "3.12.16",
   "pandas": "3.1.2",
@@ -94,12 +92,21 @@
     "2026-06-09"
    ],
    "n": 3
+  },
+  {
+   "code": "1629.T",
+   "col": "Adj Close",
+   "dates": [
+    "2026-03-30",
+    "2026-04-01"
+   ],
+   "n": 2
   }
  ],
- "n_ok": 54,
+ "n_ok": 55,
  "n_total": 55,
  "holdings_ok": 9,
- "news_ok": 39,
+ "news_ok": 42,
  "jgb": {
   "date": "2026-12-22",
   "age_days": 1,
@@ -108,7 +115,7 @@
   "y30": 3.998
  },
  "events_ok": 8,
- "n_anomalies": 7,
+ "n_anomalies": 9,
  "health": "ok",
  "master": {
   "count": 4248,
@@ -122,16 +129,16 @@
  "signals_settled": 0,
  "koichi_live": {
   "rule": "k02366a",
-  "pre": 285,
-  "checked": 285,
-  "cands": 7,
+  "pre": 264,
+  "checked": 263,
+  "cands": 3,
   "provisional": false,
   "ledger": 869
  },
  "screen": {
   "universe": 4248,
   "scanned": 4248,
-  "passed": 1712,
+  "passed": 1707,
   "named": true,
   "source": "jpx_master"
  },
@@ -154,7 +161,7 @@
   ]
  },
  "netcash": {
-  "pool": 1712,
+  "pool": 1707,
   "shortlist": 60,
   "sure": 0
  },
@@ -169,12 +176,12 @@
   "with_pl120": 309,
   "with_inv": 2641,
   "listed_days": 45,
-  "todo": 70,
+  "todo": 41,
   "todo_priority": 0,
   "priority_given": 110,
-  "downloaded": 70,
-  "parsed": 70,
-  "req": 115,
+  "downloaded": 41,
+  "parsed": 41,
+  "req": 86,
   "n429": 0,
   "blocked": null,
   "enc": "utf-16",
@@ -349,8 +356,8 @@
   },
   "dropped": {
    "時価総額>500億円": 30,
-   "財務が引けない": 347,
-   "売買代金が薄い": 713,
+   "財務が引けない": 345,
+   "売買代金が薄い": 715,
    "予想PERが出ない(赤字予想)": 232,
    "PER>8倍": 2355,
    "ネットキャッシュ比率<0.8(実測)": 32,
@@ -374,7 +381,7 @@
  },
  "fund": {
   "asof_latest_disclosure": "2026-09-25",
-  "pool": 1712,
+  "pool": 1707,
   "n_codes": 1597,
   "coverage": {
    "has": 1597,
