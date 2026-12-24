@@ -35,7 +35,7 @@
    }
   ],
   "ttm_dividend": 7.9,
-  "ttm_yield_pct": 1.93
+  "ttm_yield_pct": 1.91
  },
  "1615.T": {
   "dividends": [
@@ -73,7 +73,7 @@
    }
   ],
   "ttm_dividend": 20.9,
-  "ttm_yield_pct": 3.23
+  "ttm_yield_pct": 3.2
  },
  "2563.T": {
   "dividends": [
@@ -111,7 +111,7 @@
    }
   ],
   "ttm_dividend": 3.5999999999999996,
-  "ttm_yield_pct": 0.94
+  "ttm_yield_pct": 0.93
  },
  "4755.T": {
   "dividends": [
@@ -197,7 +197,7 @@
    }
   ],
   "ttm_dividend": 42.0,
-  "ttm_yield_pct": 2.56,
+  "ttm_yield_pct": 2.52,
   "earnings_dates": [
    "2027-02-04",
    "2026-11-01",
@@ -245,7 +245,7 @@
    }
   ],
   "ttm_dividend": 5.35,
-  "ttm_yield_pct": 2.99,
+  "ttm_yield_pct": 2.96,
   "earnings_dates": [
    "2027-02-04",
    "2026-11-03",
