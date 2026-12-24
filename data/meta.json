@@ -1,5 +1,5 @@
 {
- "fetched_at_jst": "2026-12-24T18:14:43.298006+09:00",
+ "fetched_at_jst": "2026-12-24T23:19:47.761940+09:00",
  "sources": {
   "1306.T": "yfinance",
   "1540.T": "yfinance",
@@ -106,7 +106,7 @@
  "n_ok": 55,
  "n_total": 55,
  "holdings_ok": 9,
- "news_ok": 38,
+ "news_ok": 40,
  "jgb": {
   "date": "2026-12-23",
   "age_days": 1,
@@ -126,7 +126,6 @@
  },
  "universe_source": "jpx_master",
  "screen_last_bar": "2026-12-24",
- "koichi_settled": 1,
  "signals_settled": 0,
  "koichi_live": {
   "rule": "k02366a",
@@ -177,12 +176,12 @@
   "with_pl120": 334,
   "with_inv": 2647,
   "listed_days": 45,
-  "todo": 67,
+  "todo": 41,
   "todo_priority": 0,
   "priority_given": 104,
-  "downloaded": 67,
-  "parsed": 67,
-  "req": 112,
+  "downloaded": 41,
+  "parsed": 41,
+  "req": 86,
   "n429": 0,
   "blocked": null,
   "enc": "utf-16",
