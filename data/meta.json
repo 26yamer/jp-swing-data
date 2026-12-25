@@ -1,5 +1,5 @@
 {
- "fetched_at_jst": "2026-12-25T18:25:38.934864+09:00",
+ "fetched_at_jst": "2026-12-25T23:16:32.924760+09:00",
  "sources": {
   "1306.T": "yfinance",
   "1540.T": "yfinance",
@@ -106,7 +106,7 @@
  "n_ok": 55,
  "n_total": 55,
  "holdings_ok": 9,
- "news_ok": 44,
+ "news_ok": 42,
  "jgb": {
   "date": "2026-12-24",
   "age_days": 1,
@@ -176,12 +176,12 @@
   "with_pl120": 355,
   "with_inv": 2649,
   "listed_days": 45,
-  "todo": 62,
+  "todo": 41,
   "todo_priority": 0,
   "priority_given": 110,
-  "downloaded": 62,
-  "parsed": 62,
-  "req": 107,
+  "downloaded": 41,
+  "parsed": 41,
+  "req": 86,
   "n429": 0,
   "blocked": null,
   "enc": "utf-16",

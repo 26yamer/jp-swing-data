@@ -1,5 +1,5 @@
 {
- "generated_at_jst": "2026-12-25T18:25:38.934864+09:00",
+ "generated_at_jst": "2026-12-25T23:16:32.924760+09:00",
  "total": 5952938.0,
  "cash": 3011000.0,
  "benchmark": "1306.T",
@@ -318,7 +318,7 @@
    "run_hi": 797.9,
    "trail_today": 741.4,
    "trail_next": 741.4,
-   "low_last": 644.5,
+   "low_last": 644.4000244140625,
    "broke": true,
    "trail_k": 3.0,
    "hold_k": 60,
