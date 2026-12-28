@@ -1,10 +1,10 @@
 {
- "generated_at_jst": "2026-12-28T14:56:23.969729+09:00",
- "codes": 50,
+ "generated_at_jst": "2026-12-29T01:14:30.425761+09:00",
+ "codes": 47,
  "errors": {},
  "btc_last": {
   "date": "2026-12-28",
-  "close": 7850567.5
+  "close": 7882298.0
  },
  "btc_trend": {
   "month": "2026-11",
