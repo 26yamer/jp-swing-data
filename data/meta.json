@@ -1,5 +1,5 @@
 {
- "fetched_at_jst": "2026-12-29T02:13:37.075770+09:00",
+ "fetched_at_jst": "2026-12-29T18:56:35.523178+09:00",
  "sources": {
   "1306.T": "yfinance",
   "1540.T": "yfinance",
@@ -25,6 +25,7 @@
   "9984.T": "yfinance",
   "6857.T": "yfinance",
   "8035.T": "yfinance",
+  "4063.T": "yfinance",
   "9433.T": "yfinance",
   "9434.T": "yfinance",
   "1617.T": "yfinance",
@@ -56,14 +57,11 @@
   "SI=F": "yfinance",
   "^SOX": "yfinance"
  },
- "errors": [
-  "fetch_daily_stooq('4063.T',): RuntimeError: stooq HTTP 404",
-  "no-daily: 4063.T"
- ],
+ "errors": [],
  "versions": {
   "python": "3.12.16",
   "pandas": "3.1.2",
-  "numpy": "2.5.5",
+  "numpy": "2.6.0",
   "yfinance": "1.9.0"
  },
  "anomalies": [
@@ -105,10 +103,10 @@
    "n": 2
   }
  ],
- "n_ok": 54,
+ "n_ok": 55,
  "n_total": 55,
  "holdings_ok": 9,
- "news_ok": 45,
+ "news_ok": 46,
  "jgb": {
   "date": "2026-12-25",
   "age_days": 4,
@@ -127,28 +125,29 @@
   "skipped": "TDNET_ENABLED=False（JPXがスクレイピングの自動取得を控えるよう求めており、robots.txtも拒否しているため）"
  },
  "universe_source": "jpx_master",
- "screen_last_bar": "2026-12-25",
- "signals_settled": 0,
+ "screen_last_bar": "2026-12-29",
+ "koichi_settled": 9,
+ "signals_settled": 1,
  "koichi_live": {
   "rule": "k02366a",
-  "pre": 206,
-  "checked": 204,
-  "cands": 6,
+  "pre": 210,
+  "checked": 208,
+  "cands": 2,
   "provisional": false,
-  "ledger": 886
+  "ledger": 888
  },
  "screen": {
   "universe": 4248,
   "scanned": 4248,
-  "passed": 1675,
+  "passed": 1664,
   "named": true,
   "source": "jpx_master"
  },
  "splits": {
-  "events": 1010,
-  "split_codes": 891,
-  "adjusted_rows": 2797,
-  "adjusted_codes": 477,
+  "events": 1030,
+  "split_codes": 907,
+  "adjusted_rows": 2973,
+  "adjusted_codes": 497,
   "examples": [
    "1333",
    "138A",
@@ -163,7 +162,7 @@
   ]
  },
  "netcash": {
-  "pool": 1676,
+  "pool": 1667,
   "shortlist": 60,
   "sure": 0
  },
@@ -178,12 +177,12 @@
   "with_pl120": 371,
   "with_inv": 2650,
   "listed_days": 45,
-  "todo": 49,
+  "todo": 42,
   "todo_priority": 0,
-  "priority_given": 110,
-  "downloaded": 49,
-  "parsed": 48,
-  "req": 94,
+  "priority_given": 100,
+  "downloaded": 42,
+  "parsed": 41,
+  "req": 87,
   "n429": 0,
   "blocked": null,
   "enc": "utf-16",
@@ -339,17 +338,17 @@
   }
  },
  "kiyohara": {
-  "universe": 4082,
-  "passed": 33,
-  "shown": 33,
+  "universe": 4090,
+  "passed": 30,
+  "shown": 30,
   "sure": 0,
   "likely": 0,
   "no_div": 1,
-  "with_real": 33,
-  "real_ge1": 19,
-  "real_near": 14,
+  "with_real": 30,
+  "real_ge1": 17,
+  "real_near": 13,
   "bands": {
-   "real_ge1": 19,
+   "real_ge1": 16,
    "real_near": 14,
    "real_lo": 0,
    "sure": 0,
@@ -359,15 +358,15 @@
    "unknown": 0
   },
   "dropped": {
-   "時価総額>500億円": 29,
-   "財務が引けない": 342,
-   "売買代金が薄い": 679,
-   "予想PERが出ない(赤字予想)": 238,
-   "PER>8倍": 2379,
-   "ネットキャッシュ比率<0.8(実測)": 30,
-   "本業が赤字": 18,
-   "PBR>0.8倍": 128,
-   "流動資産≤負債合計(実測)": 47,
+   "PER>8倍": 2441,
+   "財務が引けない": 347,
+   "売買代金が薄い": 629,
+   "予想PERが出ない(赤字予想)": 245,
+   "ネットキャッシュ比率<0.8(実測)": 29,
+   "本業が赤字": 17,
+   "PBR>0.8倍": 125,
+   "流動資産≤負債合計(実測)": 41,
+   "時価総額>500億円": 27,
    "銀行・金融（式が成立しない）": 158,
    "営業収益力がマイナス（本業の利益で金利を払えていない）": 1
   }
@@ -385,22 +384,22 @@
  },
  "fund": {
   "asof_latest_disclosure": "2026-10-02",
-  "pool": 1676,
-  "n_codes": 1587,
+  "pool": 1667,
+  "n_codes": 1579,
   "coverage": {
-   "has": 1587,
-   "value": 1587,
-   "ep": 1500,
-   "bp": 1581,
-   "netcash": 1585,
-   "kiyohara": 1587,
-   "payout": 1578,
-   "quality": 1587,
-   "moat": 1492,
-   "revision": 466,
-   "growth": 1562,
-   "ky_grow": 1587,
-   "opprof": 1487
+   "has": 1579,
+   "value": 1579,
+   "ep": 1498,
+   "bp": 1573,
+   "netcash": 1577,
+   "kiyohara": 1579,
+   "payout": 1572,
+   "quality": 1579,
+   "moat": 1483,
+   "revision": 478,
+   "growth": 1551,
+   "ky_grow": 1579,
+   "opprof": 1479
   },
   "jq": {
    "dates_asked": 522,
@@ -415,7 +414,7 @@
     "HTTP 400": 2
    }
   },
-  "holdings_added": 1
+  "holdings_added": 3
  },
  "earnings_hist": {
   "skipped": "TDNET_ENABLED=False",
@@ -466,38 +465,38 @@
   "asked": 20,
   "ok": 6,
   "from_jquants": 0,
-  "from_jpx": 1,
-  "from_yf": 5,
+  "from_jpx": 0,
+  "from_yf": 6,
   "recent": 0,
   "estimate": 0,
   "unknown": 14,
   "error": 0
  },
  "signals_appended": true,
- "signals_bar": "2026-12-25",
+ "signals_bar": "2026-12-29",
  "backtest_status": {
   "file_exists": true,
-  "age_days": 25,
+  "age_days": 26,
   "same_config": true,
   "max_age_d": 30,
   "min_indep": 20,
   "t_threshold": 2.8,
   "prev_ran_without_jquants": false
  },
- "backtest_skipped": "前回から25日（30日ごと）・設定変更なし",
+ "backtest_skipped": "前回から26日（30日ごと）・設定変更なし",
  "signals": {
-  "closed": 98,
+  "closed": 99,
   "open": 15,
-  "days": 37,
+  "days": 38,
   "value_trend": {
-   "n": 55,
-   "win_pct": 20.0,
-   "avg_r": -0.803,
-   "sum_r": -44.14,
+   "n": 56,
+   "win_pct": 19.6,
+   "avg_r": -0.797,
+   "sum_r": -44.65,
    "target": 0,
-   "stop": 55,
+   "stop": 56,
    "timeout": 0,
-   "avg_bars": 9.2
+   "avg_bars": 9.5
   },
   "value": {
    "n": 23,
@@ -530,14 +529,14 @@
    "avg_bars": 13.0
   },
   "all": {
-   "n": 98,
-   "win_pct": 35.7,
-   "avg_r": -0.452,
-   "sum_r": -44.29,
+   "n": 99,
+   "win_pct": 35.4,
+   "avg_r": -0.453,
+   "sum_r": -44.8,
    "target": 10,
-   "stop": 66,
+   "stop": 67,
    "timeout": 22,
-   "avg_bars": 10.6
+   "avg_bars": 10.7
   }
  },
  "holdings_sync": {
@@ -547,12 +546,12 @@
   ]
  },
  "regime": {
-  "px": 412.5,
-  "vs200": 1.64,
-  "vs25": 1.62,
+  "px": 417.5,
+  "vs200": 2.83,
+  "vs25": 2.64,
   "above200": true,
-  "breadth": "14/17",
-  "breadth_pct": 82.0,
+  "breadth": "15/17",
+  "breadth_pct": 88.0,
   "b_suggest": 0.8
  },
  "swing_gate": {
