@@ -1,5 +1,5 @@
 {
- "fetched_at_jst": "2026-12-30T18:48:09.401530+09:00",
+ "fetched_at_jst": "2026-12-30T23:41:33.939417+09:00",
  "sources": {
   "1306.T": "yfinance",
   "1540.T": "yfinance",
@@ -7,7 +7,6 @@
   "2563.T": "yfinance",
   "4755.T": "yfinance",
   "8053.T": "yfinance",
-  "9432.T": "yfinance",
   "8697.T": "yfinance",
   "9401.T": "yfinance",
   "1321.T": "yfinance",
@@ -57,7 +56,10 @@
   "SI=F": "yfinance",
   "^SOX": "yfinance"
  },
- "errors": [],
+ "errors": [
+  "fetch_daily_stooq('9432.T',): RuntimeError: stooq HTTP 404",
+  "no-daily: 9432.T"
+ ],
  "versions": {
   "python": "3.12.16",
   "pandas": "3.1.2",
@@ -103,10 +105,10 @@
    "n": 2
   }
  ],
- "n_ok": 55,
+ "n_ok": 54,
  "n_total": 55,
  "holdings_ok": 9,
- "news_ok": 50,
+ "news_ok": 49,
  "jgb": {
   "date": "2026-12-25",
   "age_days": 5,
@@ -126,7 +128,6 @@
  },
  "universe_source": "jpx_master",
  "screen_last_bar": "2026-12-30",
- "koichi_settled": 1,
  "signals_settled": 0,
  "koichi_live": {
   "rule": "k02366a",
@@ -139,7 +140,7 @@
  "screen": {
   "universe": 4248,
   "scanned": 4248,
-  "passed": 1670,
+  "passed": 1671,
   "named": true,
   "source": "jpx_master"
  },
@@ -162,7 +163,7 @@
   ]
  },
  "netcash": {
-  "pool": 1672,
+  "pool": 1673,
   "shortlist": 60,
   "sure": 0
  },
@@ -384,22 +385,22 @@
  },
  "fund": {
   "asof_latest_disclosure": "2026-10-02",
-  "pool": 1672,
-  "n_codes": 1587,
+  "pool": 1673,
+  "n_codes": 1588,
   "coverage": {
-   "has": 1587,
-   "value": 1587,
-   "ep": 1509,
-   "bp": 1581,
-   "netcash": 1585,
-   "kiyohara": 1587,
-   "payout": 1581,
-   "quality": 1587,
-   "moat": 1491,
-   "revision": 485,
-   "growth": 1557,
-   "ky_grow": 1587,
-   "opprof": 1488
+   "has": 1588,
+   "value": 1588,
+   "ep": 1510,
+   "bp": 1582,
+   "netcash": 1586,
+   "kiyohara": 1588,
+   "payout": 1582,
+   "quality": 1588,
+   "moat": 1492,
+   "revision": 486,
+   "growth": 1558,
+   "ky_grow": 1588,
+   "opprof": 1489
   },
   "jq": {
    "dates_asked": 521,
@@ -463,13 +464,13 @@
  },
  "cand_earnings": {
   "asked": 20,
-  "ok": 5,
+  "ok": 4,
   "from_jquants": 0,
   "from_jpx": 0,
-  "from_yf": 5,
+  "from_yf": 4,
   "recent": 0,
   "estimate": 0,
-  "unknown": 15,
+  "unknown": 16,
   "error": 0
  },
  "signals_appended": true,
