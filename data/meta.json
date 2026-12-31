@@ -1,5 +1,5 @@
 {
- "fetched_at_jst": "2026-12-31T18:47:46.053588+09:00",
+ "fetched_at_jst": "2026-12-31T23:52:58.913409+09:00",
  "sources": {
   "1306.T": "yfinance",
   "1540.T": "yfinance",
@@ -50,7 +50,6 @@
   "^IXIC": "yfinance",
   "^VIX": "yfinance",
   "^TNX": "yfinance",
-  "^TYX": "yfinance",
   "JPY=X": "yfinance",
   "CL=F": "yfinance",
   "GC=F": "yfinance",
@@ -58,6 +57,7 @@
   "^SOX": "yfinance"
  },
  "errors": [
+  "no-daily: ^TYX",
   "jgb: 最新が6日前（2026-12-25）"
  ],
  "versions": {
@@ -105,10 +105,10 @@
    "n": 2
   }
  ],
- "n_ok": 55,
+ "n_ok": 54,
  "n_total": 55,
  "holdings_ok": 9,
- "news_ok": 46,
+ "news_ok": 45,
  "jgb": {
   "date": "2026-12-25",
   "age_days": 6,
@@ -405,15 +405,15 @@
   },
   "jq": {
    "dates_asked": 521,
-   "dates_with_data": 483,
-   "rows": 37541,
+   "dates_with_data": 482,
+   "rows": 37511,
    "codes": 4110,
    "req": 521,
    "n429": 0,
    "blocked": null,
    "resp_key": "data",
    "err": {
-    "HTTP 400": 1
+    "HTTP 400": 2
    }
   },
   "holdings_added": 2
@@ -446,7 +446,7 @@
   },
   "used": "予定日=今後40営業日",
   "http_err": {
-   "HTTP 400": 1
+   "HTTP 400": 2
   },
   "sample_keys": [
    "CoName",
@@ -488,8 +488,8 @@
  "backtest_skipped": "前回から28日（30日ごと）・設定変更なし",
  "signals": {
   "closed": 99,
-  "open": 15,
-  "days": 38,
+  "open": 16,
+  "days": 39,
   "value_trend": {
    "n": 56,
    "win_pct": 19.6,

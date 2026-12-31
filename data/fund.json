@@ -1,5 +1,5 @@
 {
- "generated_at_jst": "2026-12-31T18:47:46.053588+09:00",
+ "generated_at_jst": "2026-12-31T23:52:58.913409+09:00",
  "asof_latest_disclosure": "2026-10-05",
  "pool": 1673,
  "n_codes": 1588,
@@ -36,15 +36,15 @@
  "used_in_score": false,
  "jq": {
   "dates_asked": 521,
-  "dates_with_data": 483,
-  "rows": 37541,
+  "dates_with_data": 482,
+  "rows": 37511,
   "codes": 4110,
   "req": 521,
   "n429": 0,
   "blocked": null,
   "resp_key": "data",
   "err": {
-   "HTTP 400": 1
+   "HTTP 400": 2
   }
  },
  "pct": {
@@ -521,7 +521,7 @@
    "kiyohara": 47,
    "payout": 52,
    "quality": 31,
-   "moat": 32,
+   "moat": 31,
    "growth": 68,
    "ky_grow": 55,
    "opprof": 21
@@ -664,7 +664,7 @@
    "kiyohara": 52,
    "payout": 73,
    "quality": 42,
-   "moat": 41,
+   "moat": 40,
    "growth": 81,
    "ky_grow": 62,
    "opprof": 88
@@ -1405,7 +1405,7 @@
    "kiyohara": 34,
    "payout": 49,
    "quality": 68,
-   "moat": 60,
+   "moat": 59,
    "revision": 4,
    "growth": 44,
    "ky_grow": 43,
@@ -2474,8 +2474,8 @@
    "kiyohara": 26,
    "payout": 51,
    "quality": 59,
-   "moat": 58,
-   "growth": 39,
+   "moat": 57,
+   "growth": 38,
    "ky_grow": 36,
    "opprof": 81
   },
@@ -2529,7 +2529,7 @@
    "quality": 34,
    "moat": 58,
    "revision": 3,
-   "growth": 14,
+   "growth": 13,
    "ky_grow": 22,
    "opprof": 32
   },
@@ -3068,9 +3068,9 @@
    "kiyohara": 22,
    "payout": 59,
    "quality": 41,
-   "moat": 52,
-   "growth": 23,
-   "ky_grow": 23,
+   "moat": 62,
+   "growth": 20,
+   "ky_grow": 21,
    "opprof": 39
   },
   "3087": {
@@ -3149,7 +3149,7 @@
    "quality": 57,
    "moat": 72,
    "revision": 40,
-   "growth": 79,
+   "growth": 80,
    "ky_grow": 60,
    "opprof": 83
   },
@@ -3534,8 +3534,8 @@
    "payout": 27,
    "quality": 16,
    "moat": 51,
-   "growth": 47,
-   "ky_grow": 29,
+   "growth": 43,
+   "ky_grow": 27,
    "opprof": 6
   },
   "3226": {
@@ -3598,7 +3598,7 @@
    "kiyohara": 30,
    "quality": 67,
    "moat": 81,
-   "growth": 45,
+   "growth": 44,
    "ky_grow": 40,
    "opprof": 9
   },
@@ -3822,7 +3822,7 @@
    "kiyohara": 67,
    "payout": 28,
    "quality": 72,
-   "moat": 62,
+   "moat": 61,
    "growth": 56,
    "ky_grow": 64,
    "opprof": 76
@@ -4878,7 +4878,7 @@
    "kiyohara": 51,
    "payout": 51,
    "quality": 83,
-   "moat": 66,
+   "moat": 65,
    "growth": 62,
    "ky_grow": 61,
    "opprof": 74
@@ -6203,7 +6203,7 @@
    "kiyohara": 56,
    "payout": 62,
    "quality": 64,
-   "moat": 61,
+   "moat": 60,
    "revision": 40,
    "growth": 22,
    "ky_grow": 37,
@@ -6296,7 +6296,7 @@
    "kiyohara": 44,
    "payout": 36,
    "quality": 59,
-   "moat": 55,
+   "moat": 54,
    "growth": 10,
    "ky_grow": 31,
    "opprof": 31
@@ -6954,7 +6954,7 @@
    "payout": 46,
    "quality": 88,
    "moat": 60,
-   "growth": 79,
+   "growth": 80,
    "ky_grow": 68,
    "opprof": 94
   },
@@ -8184,7 +8184,7 @@
    "quality": 24,
    "moat": 5,
    "revision": 40,
-   "growth": 84,
+   "growth": 85,
    "ky_grow": 58,
    "opprof": 1
   },
@@ -8248,7 +8248,7 @@
    "payout": 39,
    "quality": 88,
    "moat": 66,
-   "growth": 81,
+   "growth": 82,
    "ky_grow": 73,
    "opprof": 95
   },
@@ -8496,7 +8496,7 @@
    "quality": 37,
    "moat": 29,
    "revision": 40,
-   "growth": 18,
+   "growth": 19,
    "ky_grow": 32,
    "opprof": 11
   },
@@ -10306,7 +10306,7 @@
    "quality": 9,
    "moat": 46,
    "revision": 1,
-   "growth": 9,
+   "growth": 10,
    "ky_grow": 21,
    "opprof": 6
   },
@@ -11118,7 +11118,7 @@
    "quality": 91,
    "moat": 59,
    "growth": 84,
-   "ky_grow": 73,
+   "ky_grow": 74,
    "opprof": 96
   },
   "6231": {
@@ -12028,7 +12028,7 @@
    "kiyohara": 73,
    "payout": 45,
    "quality": 83,
-   "moat": 60,
+   "moat": 59,
    "growth": 34,
    "ky_grow": 56,
    "opprof": 73
@@ -12309,7 +12309,7 @@
    "quality": 86,
    "moat": 61,
    "growth": 34,
-   "ky_grow": 47,
+   "ky_grow": 48,
    "opprof": 66
   },
   "6492": {
@@ -12469,7 +12469,7 @@
    "quality": 46,
    "moat": 30,
    "growth": 93,
-   "ky_grow": 62,
+   "ky_grow": 63,
    "opprof": 66
   },
   "6523": {
@@ -12797,7 +12797,7 @@
    "kiyohara": 69,
    "payout": 44,
    "quality": 32,
-   "moat": 31,
+   "moat": 30,
    "growth": 12,
    "ky_grow": 35,
    "opprof": 42
@@ -13189,7 +13189,7 @@
    "payout": 44,
    "quality": 72,
    "moat": 49,
-   "growth": 53,
+   "growth": 54,
    "ky_grow": 54,
    "opprof": 51
   },
@@ -14306,7 +14306,7 @@
    "payout": 54,
    "quality": 55,
    "moat": 51,
-   "growth": 58,
+   "growth": 59,
    "ky_grow": 59,
    "opprof": 59
   },
@@ -14963,7 +14963,7 @@
    "kiyohara": 51,
    "payout": 82,
    "quality": 24,
-   "growth": 86,
+   "growth": 87,
    "ky_grow": 55
   },
   "7350": {
@@ -15025,7 +15025,7 @@
    "kiyohara": 52,
    "payout": 42,
    "quality": 14,
-   "growth": 85,
+   "growth": 86,
    "ky_grow": 55
   },
   "7381": {
@@ -15535,7 +15535,7 @@
    "kiyohara": 67,
    "payout": 58,
    "quality": 44,
-   "moat": 46,
+   "moat": 45,
    "growth": 87,
    "ky_grow": 73,
    "opprof": 87
@@ -18133,8 +18133,8 @@
    "payout": 55,
    "quality": 24,
    "moat": 72,
-   "growth": 51,
-   "ky_grow": 33,
+   "growth": 53,
+   "ky_grow": 34,
    "opprof": 36
   },
   "8585": {
@@ -18725,7 +18725,7 @@
    "quality": 72,
    "moat": 77,
    "growth": 33,
-   "ky_grow": 34,
+   "ky_grow": 35,
    "opprof": 12
   },
   "8958": {
@@ -19124,7 +19124,7 @@
    "kiyohara": 51,
    "payout": 45,
    "quality": 43,
-   "moat": 50,
+   "moat": 49,
    "growth": 8,
    "ky_grow": 26,
    "opprof": 26
@@ -19392,7 +19392,7 @@
    "kiyohara": 31,
    "payout": 44,
    "quality": 66,
-   "moat": 57,
+   "moat": 56,
    "revision": 79,
    "growth": 89,
    "ky_grow": 64,
@@ -19591,7 +19591,7 @@
    "kiyohara": 55,
    "payout": 48,
    "quality": 52,
-   "moat": 46,
+   "moat": 45,
    "growth": 63,
    "ky_grow": 59,
    "opprof": 14
@@ -20085,7 +20085,7 @@
    "quality": 28,
    "moat": 33,
    "growth": 93,
-   "ky_grow": 56,
+   "ky_grow": 57,
    "opprof": 16
   },
   "9602": {
