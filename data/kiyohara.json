@@ -1,5 +1,5 @@
 {
- "generated_at_jst": "2026-12-31T23:52:58.913409+09:00",
+ "generated_at_jst": "2027-01-01T19:08:01.314217+09:00",
  "screen": {
   "max_per": 8.0,
   "max_pbr": 0.8,
@@ -16,12 +16,12 @@
   ]
  },
  "formula": "ネットキャッシュ＝流動資産＋投資有価証券×70%−負債合計／比率＝÷時価総額",
- "universe": 4092,
- "passed": 28,
- "shown": 28,
+ "universe": 4091,
+ "passed": 27,
+ "shown": 27,
  "bands": {
   "real_ge1": 14,
-  "real_near": 14,
+  "real_near": 13,
   "real_lo": 0,
   "sure": 0,
   "likely": 0,
@@ -39,22 +39,22 @@
   "maybe": 0.6
  },
  "no_div": 1,
- "with_real": 28,
- "with_real_shown": 28,
+ "with_real": 27,
+ "with_real_shown": 27,
  "real_ge1": 14,
- "real_near": 14,
+ "real_near": 13,
  "nc_min": 0.8,
  "growth": {
   "min_pct": 0.0,
   "rejected": 0,
   "capacity_rejected": 0,
-  "passed_measured": 21,
+  "passed_measured": 20,
   "passed_unmeasured": 0,
   "note": "無料プランは2年ぶんしか取れないため、年度3期の比較ではなく同一四半期の前年比で測る"
  },
  "in_bt_universe": 11,
  "bt_universe_known": true,
- "real_checked": 99,
+ "real_checked": 98,
  "real_failed": 71,
  "edinet_attribution": "出典：EDINET閲覧（提出）サイト（https://disclosure2.edinet-fsa.go.jp/）をもとに作成、PDL1.0",
  "dropped": {
@@ -89,7 +89,7 @@
    "nc_asof": "2026-03-27",
    "nc_solo": false,
    "nc_real": 0.89,
-   "rank_score": 76.8,
+   "rank_score": 75.9,
    "rank": 1
   },
   {
@@ -108,7 +108,7 @@
    "nc_asof": "2026-08-28",
    "nc_solo": false,
    "nc_real": 1.63,
-   "rank_score": 72.3,
+   "rank_score": 74.1,
    "rank": 2
   },
   {
@@ -127,7 +127,7 @@
    "nc_asof": "2026-11-12",
    "nc_solo": false,
    "nc_real": 1.09,
-   "rank_score": 72.3,
+   "rank_score": 74.1,
    "rank": 3
   },
   {
@@ -146,27 +146,8 @@
    "nc_asof": "2026-11-13",
    "nc_solo": true,
    "nc_real": 2.01,
-   "rank_score": 71.4,
+   "rank_score": 73.1,
    "rank": 4
-  },
-  {
-   "code": "6276",
-   "name": "シリウスビジョン株式会社",
-   "price": 268.0,
-   "state": "実測 1.22（1以上）",
-   "band": "real_ge1",
-   "in_bt": false,
-   "ret": "無配",
-   "cap": "無配",
-   "fcst": "—",
-   "opq": "低（5%未満）・概算",
-   "grow": "減収",
-   "grow_ok": false,
-   "nc_asof": "2026-03-25",
-   "nc_solo": false,
-   "nc_real": 1.22,
-   "rank_score": 68.8,
-   "rank": 5
   },
   {
    "code": "5757",
@@ -184,27 +165,27 @@
    "nc_asof": "2026-11-13",
    "nc_solo": false,
    "nc_real": 1.22,
-   "rank_score": 67.9,
-   "rank": 6
+   "rank_score": 69.4,
+   "rank": 5
   },
   {
-   "code": "7878",
-   "name": "株式会社光・彩",
-   "price": 902.0,
-   "state": "実測 0.82（1に近い）",
-   "band": "real_near",
+   "code": "6276",
+   "name": "シリウスビジョン株式会社",
+   "price": 268.0,
+   "state": "実測 1.22（1以上）",
+   "band": "real_ge1",
    "in_bt": false,
-   "ret": "増配",
-   "cap": "配当は利益の3割未満",
-   "fcst": "増益予想",
-   "opq": "高（15%以上）・概算",
-   "grow": "増収増益",
-   "grow_ok": true,
-   "nc_asof": "2026-09-11",
-   "nc_solo": true,
-   "nc_real": 0.82,
-   "rank_score": 67.9,
-   "rank": 7
+   "ret": "無配",
+   "cap": "無配",
+   "fcst": "—",
+   "opq": "低（5%未満）・概算",
+   "grow": "減収",
+   "grow_ok": false,
+   "nc_asof": "2026-03-25",
+   "nc_solo": false,
+   "nc_real": 1.22,
+   "rank_score": 68.5,
+   "rank": 6
   },
   {
    "code": "8152",
@@ -222,8 +203,8 @@
    "nc_asof": "2026-11-13",
    "nc_solo": false,
    "nc_real": 1.2,
-   "rank_score": 65.2,
-   "rank": 8
+   "rank_score": 66.7,
+   "rank": 7
   },
   {
    "code": "5363",
@@ -241,8 +222,8 @@
    "nc_asof": "2026-11-12",
    "nc_solo": false,
    "nc_real": 1.38,
-   "rank_score": 62.5,
-   "rank": 9
+   "rank_score": 63.0,
+   "rank": 8
   },
   {
    "code": "2788",
@@ -260,7 +241,26 @@
    "nc_asof": "2025-03-28",
    "nc_solo": false,
    "nc_real": 2.52,
-   "rank_score": 60.7,
+   "rank_score": 62.0,
+   "rank": 9
+  },
+  {
+   "code": "7427",
+   "name": "エコートレーディング株式会社",
+   "price": 795.0,
+   "state": "実測 2.08（1以上）",
+   "band": "real_ge1",
+   "in_bt": false,
+   "ret": "配当のみ",
+   "cap": "配当は利益の3割未満",
+   "fcst": "増益予想",
+   "opq": "中（5〜15%）・概算",
+   "grow": "減収減益",
+   "grow_ok": false,
+   "nc_asof": "2026-10-14",
+   "nc_solo": false,
+   "nc_real": 2.08,
+   "rank_score": 61.1,
    "rank": 10
   },
   {
@@ -279,27 +279,8 @@
    "nc_asof": "2026-11-12",
    "nc_solo": false,
    "nc_real": 0.88,
-   "rank_score": 59.8,
+   "rank_score": 59.3,
    "rank": 11
-  },
-  {
-   "code": "7427",
-   "name": "エコートレーディング株式会社",
-   "price": 795.0,
-   "state": "実測 2.08（1以上）",
-   "band": "real_ge1",
-   "in_bt": false,
-   "ret": "配当のみ",
-   "cap": "配当は利益の3割未満",
-   "fcst": "増益予想",
-   "opq": "中（5〜15%）・概算",
-   "grow": "減収減益",
-   "grow_ok": false,
-   "nc_asof": "2026-10-14",
-   "nc_solo": false,
-   "nc_real": 2.08,
-   "rank_score": 59.8,
-   "rank": 12
   },
   {
    "code": "2700",
@@ -317,8 +298,8 @@
    "nc_asof": "2026-03-25",
    "nc_solo": false,
    "nc_real": 0.95,
-   "rank_score": 56.2,
-   "rank": 13
+   "rank_score": 57.4,
+   "rank": 12
   },
   {
    "code": "9647",
@@ -336,8 +317,8 @@
    "nc_asof": "2026-07-10",
    "nc_solo": false,
    "nc_real": 0.98,
-   "rank_score": 50.9,
-   "rank": 14
+   "rank_score": 51.9,
+   "rank": 13
   },
   {
    "code": "3299",
@@ -355,8 +336,8 @@
    "nc_asof": "2026-03-24",
    "nc_solo": false,
    "nc_real": 1.03,
-   "rank_score": 47.3,
-   "rank": 15
+   "rank_score": 48.1,
+   "rank": 14
   },
   {
    "code": "8869",
@@ -374,7 +355,26 @@
    "nc_asof": "2026-11-13",
    "nc_solo": false,
    "nc_real": 1.63,
-   "rank_score": 46.4,
+   "rank_score": 47.2,
+   "rank": 15
+  },
+  {
+   "code": "6635",
+   "name": "株式会社大日光・エンジニアリング",
+   "price": 561.0,
+   "state": "実測 0.80（1に近い）",
+   "band": "real_near",
+   "in_bt": false,
+   "ret": "配当のみ",
+   "cap": "配当は利益の3割未満",
+   "fcst": "増益予想",
+   "opq": "低（5%未満）・概算",
+   "grow": "増収減益",
+   "grow_ok": true,
+   "nc_asof": "2026-03-26",
+   "nc_solo": false,
+   "nc_real": 0.8,
+   "rank_score": 45.4,
    "rank": 16
   },
   {
@@ -393,7 +393,7 @@
    "nc_asof": "2026-11-13",
    "nc_solo": false,
    "nc_real": 1.09,
-   "rank_score": 44.6,
+   "rank_score": 45.4,
    "rank": 17
   },
   {
@@ -412,7 +412,7 @@
    "nc_asof": "2026-11-13",
    "nc_solo": true,
    "nc_real": 1.15,
-   "rank_score": 44.6,
+   "rank_score": 45.4,
    "rank": 18
   },
   {
@@ -431,27 +431,8 @@
    "nc_asof": "2026-11-13",
    "nc_solo": false,
    "nc_real": 0.92,
-   "rank_score": 43.8,
+   "rank_score": 44.4,
    "rank": 19
-  },
-  {
-   "code": "6635",
-   "name": "株式会社大日光・エンジニアリング",
-   "price": 561.0,
-   "state": "実測 0.80（1に近い）",
-   "band": "real_near",
-   "in_bt": false,
-   "ret": "配当のみ",
-   "cap": "配当は利益の3割未満",
-   "fcst": "増益予想",
-   "opq": "低（5%未満）・概算",
-   "grow": "増収減益",
-   "grow_ok": true,
-   "nc_asof": "2026-03-26",
-   "nc_solo": false,
-   "nc_real": 0.8,
-   "rank_score": 43.8,
-   "rank": 20
   },
   {
    "code": "4728",
@@ -469,8 +450,8 @@
    "nc_asof": "2026-11-19",
    "nc_solo": false,
    "nc_real": 0.93,
-   "rank_score": 41.1,
-   "rank": 21
+   "rank_score": 41.7,
+   "rank": 20
   },
   {
    "code": "7670",
@@ -488,7 +469,26 @@
    "nc_asof": "2026-11-12",
    "nc_solo": false,
    "nc_real": 0.99,
-   "rank_score": 41.1,
+   "rank_score": 40.7,
+   "rank": 21
+  },
+  {
+   "code": "6470",
+   "name": "大豊工業株式会社",
+   "price": 894.0,
+   "state": "実測 0.88（1に近い）",
+   "band": "real_near",
+   "in_bt": true,
+   "ret": "増配",
+   "cap": "配当は利益の3割未満",
+   "fcst": "増益予想",
+   "opq": "低（5%未満）・概算",
+   "grow": "増収増益",
+   "grow_ok": true,
+   "nc_asof": "2026-11-12",
+   "nc_solo": false,
+   "nc_real": 0.88,
+   "rank_score": 35.2,
    "rank": 22
   },
   {
@@ -507,27 +507,8 @@
    "nc_asof": "2026-03-25",
    "nc_solo": false,
    "nc_real": 0.93,
-   "rank_score": 35.7,
+   "rank_score": 35.2,
    "rank": 23
-  },
-  {
-   "code": "6470",
-   "name": "大豊工業株式会社",
-   "price": 894.0,
-   "state": "実測 0.88（1に近い）",
-   "band": "real_near",
-   "in_bt": true,
-   "ret": "増配",
-   "cap": "配当は利益の3割未満",
-   "fcst": "増益予想",
-   "opq": "低（5%未満）・概算",
-   "grow": "増収増益",
-   "grow_ok": true,
-   "nc_asof": "2026-11-12",
-   "nc_solo": false,
-   "nc_real": 0.88,
-   "rank_score": 34.8,
-   "rank": 24
   },
   {
    "code": "3143",
@@ -545,8 +526,8 @@
    "nc_asof": "2026-11-13",
    "nc_solo": false,
    "nc_real": 0.88,
-   "rank_score": 33.0,
-   "rank": 25
+   "rank_score": 33.3,
+   "rank": 24
   },
   {
    "code": "6748",
@@ -564,8 +545,8 @@
    "nc_asof": "2026-03-30",
    "nc_solo": false,
    "nc_real": 1.17,
-   "rank_score": 33.0,
-   "rank": 26
+   "rank_score": 33.3,
+   "rank": 25
   },
   {
    "code": "8041",
@@ -583,8 +564,8 @@
    "nc_asof": "2026-11-13",
    "nc_solo": false,
    "nc_real": 0.96,
-   "rank_score": 33.0,
-   "rank": 27
+   "rank_score": 33.3,
+   "rank": 26
   },
   {
    "code": "8091",
@@ -602,8 +583,8 @@
    "nc_asof": "2026-11-13",
    "nc_solo": false,
    "nc_real": 0.91,
-   "rank_score": 15.2,
-   "rank": 28
+   "rank_score": 14.8,
+   "rank": 27
   }
  ],
  "held": {}
