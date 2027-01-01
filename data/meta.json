@@ -1,5 +1,5 @@
 {
- "fetched_at_jst": "2027-01-01T19:08:01.314217+09:00",
+ "fetched_at_jst": "2027-01-02T00:21:35.147261+09:00",
  "sources": {
   "1306.T": "yfinance",
   "1540.T": "yfinance",
@@ -58,7 +58,7 @@
   "^SOX": "yfinance"
  },
  "errors": [
-  "jgb: 最新が7日前（2026-12-25）"
+  "jgb: 最新が8日前（2026-12-25）"
  ],
  "versions": {
   "python": "3.12.16",
@@ -108,10 +108,10 @@
  "n_ok": 55,
  "n_total": 55,
  "holdings_ok": 9,
- "news_ok": 40,
+ "news_ok": 38,
  "jgb": {
   "date": "2026-12-25",
-  "age_days": 7,
+  "age_days": 8,
   "y2": 1.892,
   "y10": 2.765,
   "y30": 4.032
@@ -148,7 +148,7 @@
  "splits": {
   "events": 1031,
   "split_codes": 908,
-  "adjusted_rows": 2978,
+  "adjusted_rows": 2975,
   "adjusted_codes": 497,
   "examples": [
    "1333",
@@ -385,7 +385,7 @@
   "n_codes": 4107
  },
  "fund": {
-  "asof_latest_disclosure": "2026-10-06",
+  "asof_latest_disclosure": "2026-10-07",
   "pool": 1673,
   "n_codes": 1588,
   "coverage": {
@@ -398,22 +398,22 @@
    "payout": 1582,
    "quality": 1588,
    "moat": 1492,
-   "revision": 492,
-   "growth": 1558,
+   "revision": 493,
+   "growth": 1559,
    "ky_grow": 1588,
    "opprof": 1489
   },
   "jq": {
-   "dates_asked": 522,
+   "dates_asked": 523,
    "dates_with_data": 483,
-   "rows": 37526,
+   "rows": 37506,
    "codes": 4110,
-   "req": 522,
+   "req": 523,
    "n429": 0,
    "blocked": null,
    "resp_key": "data",
    "err": {
-    "HTTP 400": 2
+    "HTTP 400": 3
    }
   },
   "holdings_added": 2
@@ -435,18 +435,18 @@
   "tried": [
    "予定日=今後40営業日"
   ],
-  "rows": 3,
+  "rows": 6,
   "ahead_bd": 40,
   "days_asked": 40,
-  "days_with_rows": 2,
-  "data_to": "2027-01-07",
-  "covered_to": "2027-02-25",
+  "days_with_rows": 3,
+  "data_to": "2027-01-08",
+  "covered_to": "2027-02-26",
   "rows_by_probe": {
-   "予定日=今後40営業日": 3
+   "予定日=今後40営業日": 6
   },
   "used": "予定日=今後40営業日",
   "http_err": {
-   "HTTP 400": 2
+   "HTTP 400": 3
   },
   "sample_keys": [
    "CoName",
@@ -459,7 +459,7 @@
   ],
   "code_key": "Code",
   "date_key": "SchDate",
-  "codes": 3,
+  "codes": 6,
   "past_rows": 0,
   "result": "ok"
  },

@@ -1,6 +1,6 @@
 {
- "generated_at_jst": "2027-01-01T19:08:01.314217+09:00",
- "asof_latest_disclosure": "2026-10-06",
+ "generated_at_jst": "2027-01-02T00:21:35.147261+09:00",
+ "asof_latest_disclosure": "2026-10-07",
  "pool": 1673,
  "n_codes": 1588,
  "span_days": 730,
@@ -28,23 +28,23 @@
   "payout": 1582,
   "quality": 1588,
   "moat": 1492,
-  "revision": 492,
-  "growth": 1558,
+  "revision": 493,
+  "growth": 1559,
   "ky_grow": 1588,
   "opprof": 1489
  },
  "used_in_score": false,
  "jq": {
-  "dates_asked": 522,
+  "dates_asked": 523,
   "dates_with_data": 483,
-  "rows": 37526,
+  "rows": 37506,
   "codes": 4110,
-  "req": 522,
+  "req": 523,
   "n429": 0,
   "blocked": null,
   "resp_key": "data",
   "err": {
-   "HTTP 400": 2
+   "HTTP 400": 3
   }
  },
  "pct": {
@@ -323,7 +323,7 @@
    "netcash": 26,
    "kiyohara": 53,
    "payout": 49,
-   "quality": 33,
+   "quality": 32,
    "moat": 48,
    "growth": 88,
    "ky_grow": 67,
@@ -339,12 +339,12 @@
    "quality": 56,
    "moat": 65,
    "revision": 40,
-   "growth": 40,
+   "growth": 39,
    "ky_grow": 44,
    "opprof": 50
   },
   "1723": {
-   "value": 39,
+   "value": 40,
    "ep": 56,
    "bp": 23,
    "netcash": 86,
@@ -353,7 +353,7 @@
    "quality": 88,
    "moat": 52,
    "revision": 40,
-   "growth": 74,
+   "growth": 73,
    "ky_grow": 72,
    "opprof": 84
   },
@@ -506,7 +506,7 @@
    "bp": 58,
    "netcash": 15,
    "kiyohara": 53,
-   "payout": 73,
+   "payout": 74,
    "quality": 37,
    "moat": 56,
    "growth": 59,
@@ -521,7 +521,7 @@
    "kiyohara": 47,
    "payout": 52,
    "quality": 31,
-   "moat": 32,
+   "moat": 31,
    "growth": 68,
    "ky_grow": 55,
    "opprof": 21
@@ -560,7 +560,7 @@
    "kiyohara": 48,
    "payout": 63,
    "quality": 34,
-   "moat": 45,
+   "moat": 44,
    "growth": 89,
    "ky_grow": 65,
    "opprof": 25
@@ -571,7 +571,7 @@
    "bp": 59,
    "netcash": 29,
    "kiyohara": 62,
-   "payout": 65,
+   "payout": 66,
    "quality": 35,
    "moat": 31,
    "growth": 59,
@@ -627,7 +627,7 @@
    "quality": 53,
    "moat": 71,
    "growth": 46,
-   "ky_grow": 53,
+   "ky_grow": 52,
    "opprof": 87
   },
   "1879": {
@@ -664,7 +664,7 @@
    "kiyohara": 52,
    "payout": 73,
    "quality": 42,
-   "moat": 41,
+   "moat": 40,
    "growth": 81,
    "ky_grow": 62,
    "opprof": 88
@@ -676,7 +676,7 @@
    "netcash": 53,
    "kiyohara": 67,
    "payout": 71,
-   "quality": 42,
+   "quality": 41,
    "moat": 58,
    "revision": 92,
    "growth": 49,
@@ -695,7 +695,7 @@
    "revision": 4,
    "growth": 40,
    "ky_grow": 42,
-   "opprof": 42
+   "opprof": 43
   },
   "1926": {
    "value": 18,
@@ -891,12 +891,12 @@
    "payout": 51,
    "quality": 54,
    "moat": 26,
-   "growth": 83,
+   "growth": 82,
    "ky_grow": 76,
    "opprof": 67
   },
   "1959": {
-   "value": 49,
+   "value": 50,
    "ep": 56,
    "bp": 43,
    "netcash": 61,
@@ -1010,7 +1010,7 @@
    "moat": 38,
    "growth": 11,
    "ky_grow": 43,
-   "opprof": 39
+   "opprof": 40
   },
   "1979": {
    "value": 55,
@@ -1182,7 +1182,7 @@
    "quality": 68,
    "moat": 46,
    "growth": 37,
-   "ky_grow": 62,
+   "ky_grow": 61,
    "opprof": 49
   },
   "2124": {
@@ -1250,10 +1250,10 @@
    "moat": 62,
    "growth": 24,
    "ky_grow": 40,
-   "opprof": 85
+   "opprof": 86
   },
   "2158": {
-   "value": 4,
+   "value": 3,
    "ep": 2,
    "bp": 5,
    "netcash": 64,
@@ -1301,7 +1301,7 @@
    "quality": 61,
    "moat": 62,
    "revision": 40,
-   "growth": 56,
+   "growth": 55,
    "ky_grow": 50,
    "opprof": 85
   },
@@ -1319,7 +1319,7 @@
    "opprof": 84
   },
   "2181": {
-   "value": 38,
+   "value": 39,
    "ep": 56,
    "bp": 21,
    "netcash": 39,
@@ -1353,7 +1353,7 @@
    "payout": 0,
    "quality": 21,
    "moat": 1,
-   "growth": 84,
+   "growth": 83,
    "ky_grow": 55,
    "opprof": 0
   },
@@ -1372,7 +1372,7 @@
   },
   "2207": {
    "value": 61,
-   "ep": 54,
+   "ep": 55,
    "bp": 68,
    "netcash": 37,
    "kiyohara": 49,
@@ -1405,10 +1405,10 @@
    "kiyohara": 34,
    "payout": 49,
    "quality": 68,
-   "moat": 60,
+   "moat": 59,
    "revision": 4,
-   "growth": 44,
-   "ky_grow": 43,
+   "growth": 43,
+   "ky_grow": 42,
    "opprof": 76
   },
   "2220": {
@@ -1459,7 +1459,7 @@
    "payout": 29,
    "quality": 38,
    "moat": 64,
-   "growth": 44,
+   "growth": 43,
    "ky_grow": 38,
    "opprof": 48
   },
@@ -1690,7 +1690,7 @@
    "opprof": 92
   },
   "2413": {
-   "value": 24,
+   "value": 25,
    "ep": 27,
    "bp": 22,
    "netcash": 75,
@@ -1744,7 +1744,7 @@
   },
   "2433": {
    "value": 50,
-   "ep": 36,
+   "ep": 37,
    "bp": 63,
    "netcash": 35,
    "kiyohara": 36,
@@ -1848,7 +1848,7 @@
    "revision": 40,
    "growth": 29,
    "ky_grow": 51,
-   "opprof": 7
+   "opprof": 6
   },
   "2502": {
    "value": 71,
@@ -1866,7 +1866,7 @@
   },
   "2503": {
    "value": 46,
-   "ep": 52,
+   "ep": 53,
    "bp": 39,
    "netcash": 33,
    "kiyohara": 46,
@@ -1991,12 +1991,12 @@
    "ep": 57,
    "bp": 57,
    "netcash": 26,
-   "kiyohara": 46,
+   "kiyohara": 47,
    "payout": 20,
    "quality": 36,
    "moat": 33,
    "revision": 89,
-   "growth": 25,
+   "growth": 24,
    "ky_grow": 33,
    "opprof": 53
   },
@@ -2015,7 +2015,7 @@
   },
   "2602": {
    "value": 61,
-   "ep": 43,
+   "ep": 44,
    "bp": 78,
    "netcash": 21,
    "kiyohara": 36,
@@ -2055,7 +2055,7 @@
   },
   "2659": {
    "value": 44,
-   "ep": 32,
+   "ep": 33,
    "bp": 55,
    "netcash": 82,
    "kiyohara": 49,
@@ -2108,17 +2108,18 @@
    "opprof": 18
   },
   "2670": {
-   "value": 37,
-   "ep": 39,
+   "value": 39,
+   "ep": 42,
    "bp": 36,
    "netcash": 97,
-   "kiyohara": 58,
+   "kiyohara": 60,
    "payout": 48,
    "quality": 81,
-   "moat": 78,
-   "growth": 29,
-   "ky_grow": 48,
-   "opprof": 62
+   "moat": 77,
+   "revision": 77,
+   "growth": 39,
+   "ky_grow": 54,
+   "opprof": 61
   },
   "2674": {
    "value": 65,
@@ -2153,7 +2154,7 @@
    "netcash": 16,
    "kiyohara": 54,
    "payout": 34,
-   "quality": 22,
+   "quality": 21,
    "moat": 56,
    "growth": 69,
    "ky_grow": 57,
@@ -2178,7 +2179,7 @@
    "ep": 20,
    "bp": 16,
    "netcash": 55,
-   "kiyohara": 31,
+   "kiyohara": 32,
    "payout": 35,
    "quality": 49,
    "moat": 23,
@@ -2239,7 +2240,7 @@
    "quality": 69,
    "moat": 76,
    "revision": 40,
-   "growth": 65,
+   "growth": 64,
    "ky_grow": 72,
    "opprof": 90
   },
@@ -2408,7 +2409,7 @@
    "netcash": 83,
    "kiyohara": 61,
    "payout": 50,
-   "quality": 71,
+   "quality": 70,
    "moat": 67,
    "growth": 60,
    "ky_grow": 63,
@@ -2486,7 +2487,7 @@
    "ep": 25,
    "bp": 38,
    "netcash": 57,
-   "kiyohara": 35,
+   "kiyohara": 36,
    "payout": 55,
    "quality": 56,
    "moat": 60,
@@ -2506,7 +2507,7 @@
    "revision": 40,
    "growth": 53,
    "ky_grow": 48,
-   "opprof": 38
+   "opprof": 39
   },
   "2810": {
    "value": 34,
@@ -2729,7 +2730,7 @@
    "netcash": 38,
    "kiyohara": 25,
    "payout": 27,
-   "quality": 47,
+   "quality": 46,
    "moat": 44,
    "revision": 40,
    "growth": 69,
@@ -2839,13 +2840,13 @@
    "payout": 0,
    "quality": 86,
    "moat": 82,
-   "growth": 80,
+   "growth": 79,
    "ky_grow": 73,
    "opprof": 84
   },
   "3001": {
    "value": 62,
-   "ep": 56,
+   "ep": 57,
    "bp": 68,
    "netcash": 47,
    "kiyohara": 53,
@@ -3018,7 +3019,7 @@
    "moat": 36,
    "revision": 99,
    "growth": 28,
-   "ky_grow": 34,
+   "ky_grow": 33,
    "opprof": 25
   },
   "3064": {
@@ -3036,7 +3037,7 @@
    "opprof": 97
   },
   "3076": {
-   "value": 42,
+   "value": 43,
    "ep": 38,
    "bp": 47,
    "netcash": 95,
@@ -3064,7 +3065,7 @@
   },
   "3086": {
    "value": 32,
-   "ep": 21,
+   "ep": 22,
    "bp": 43,
    "netcash": 22,
    "kiyohara": 22,
@@ -3095,7 +3096,7 @@
    "netcash": 70,
    "kiyohara": 45,
    "payout": 44,
-   "quality": 61,
+   "quality": 60,
    "moat": 71,
    "growth": 42,
    "ky_grow": 47,
@@ -3170,7 +3171,7 @@
   },
   "3101": {
    "value": 60,
-   "ep": 28,
+   "ep": 29,
    "bp": 92,
    "netcash": 10,
    "kiyohara": 22,
@@ -3295,7 +3296,7 @@
    "kiyohara": 29,
    "payout": 56,
    "quality": 36,
-   "moat": 57,
+   "moat": 56,
    "growth": 52,
    "ky_grow": 41,
    "opprof": 65
@@ -3310,7 +3311,7 @@
    "quality": 37,
    "moat": 53,
    "growth": 58,
-   "ky_grow": 56,
+   "ky_grow": 55,
    "opprof": 79
   },
   "3148": {
@@ -3413,7 +3414,7 @@
    "kiyohara": 60,
    "payout": 49,
    "quality": 47,
-   "moat": 55,
+   "moat": 54,
    "growth": 49,
    "ky_grow": 53,
    "opprof": 73
@@ -3427,7 +3428,7 @@
    "payout": 62,
    "quality": 39,
    "moat": 57,
-   "growth": 45,
+   "growth": 44,
    "ky_grow": 47,
    "opprof": 84
   },
@@ -3497,7 +3498,7 @@
    "quality": 52,
    "moat": 66,
    "revision": 40,
-   "growth": 34,
+   "growth": 33,
    "ky_grow": 46,
    "opprof": 30
   },
@@ -3518,8 +3519,8 @@
    "value": 42,
    "ep": 57,
    "bp": 26,
-   "netcash": 94,
-   "kiyohara": 69,
+   "netcash": 95,
+   "kiyohara": 70,
    "payout": 50,
    "quality": 75,
    "moat": 62,
@@ -3586,7 +3587,7 @@
    "netcash": 65,
    "kiyohara": 81,
    "payout": 0,
-   "quality": 70,
+   "quality": 69,
    "moat": 49,
    "revision": 40,
    "growth": 96,
@@ -3784,7 +3785,7 @@
    "netcash": 26,
    "kiyohara": 70,
    "payout": 63,
-   "quality": 43,
+   "quality": 42,
    "moat": 60,
    "revision": 40,
    "growth": 51,
@@ -3820,7 +3821,7 @@
    "value": 43,
    "ep": 58,
    "bp": 28,
-   "netcash": 86,
+   "netcash": 87,
    "kiyohara": 67,
    "payout": 28,
    "quality": 72,
@@ -3851,7 +3852,7 @@
    "payout": 52,
    "quality": 28,
    "moat": 57,
-   "growth": 23,
+   "growth": 22,
    "ky_grow": 25,
    "opprof": 47
   },
@@ -3861,7 +3862,7 @@
    "bp": 4,
    "netcash": 57,
    "kiyohara": 22,
-   "payout": 39,
+   "payout": 40,
    "quality": 43,
    "moat": 60,
    "growth": 39,
@@ -3884,16 +3885,16 @@
   "3391": {
    "value": 39,
    "ep": 18,
-   "bp": 59,
-   "netcash": 38,
-   "kiyohara": 24,
-   "payout": 39,
-   "quality": 26,
-   "moat": 57,
+   "bp": 61,
+   "netcash": 40,
+   "kiyohara": 25,
+   "payout": 26,
+   "quality": 29,
+   "moat": 58,
    "revision": 40,
-   "growth": 40,
-   "ky_grow": 34,
-   "opprof": 25
+   "growth": 86,
+   "ky_grow": 58,
+   "opprof": 32
   },
   "3393": {
    "value": 38,
@@ -3968,7 +3969,7 @@
    "netcash": 35,
    "kiyohara": 26,
    "payout": 44,
-   "quality": 34,
+   "quality": 33,
    "moat": 55,
    "growth": 18,
    "ky_grow": 23,
@@ -3989,7 +3990,7 @@
    "opprof": 23
   },
   "3407": {
-   "value": 64,
+   "value": 65,
    "ep": 59,
    "bp": 70,
    "netcash": 27,
@@ -4019,7 +4020,7 @@
    "value": 60,
    "ep": 36,
    "bp": 83,
-   "netcash": 41,
+   "netcash": 40,
    "kiyohara": 37,
    "payout": 49,
    "quality": 26,
@@ -4120,7 +4121,7 @@
    "quality": 33,
    "moat": 42,
    "revision": 40,
-   "growth": 4,
+   "growth": 3,
    "ky_grow": 29,
    "opprof": 15
   },
@@ -4139,7 +4140,7 @@
   "3465": {
    "value": 79,
    "ep": 99,
-   "bp": 60,
+   "bp": 59,
    "netcash": 10,
    "kiyohara": 69,
    "payout": 48,
@@ -4198,7 +4199,7 @@
    "quality": 65,
    "moat": 49,
    "revision": 40,
-   "growth": 69,
+   "growth": 68,
    "ky_grow": 62,
    "opprof": 95
   },
@@ -4246,7 +4247,7 @@
   "3496": {
    "value": 13,
    "ep": 21,
-   "bp": 5,
+   "bp": 4,
    "netcash": 88,
    "kiyohara": 44,
    "payout": 36,
@@ -4386,7 +4387,7 @@
    "kiyohara": 39,
    "payout": 50,
    "quality": 50,
-   "moat": 31,
+   "moat": 30,
    "growth": 32,
    "ky_grow": 40,
    "opprof": 67
@@ -4466,7 +4467,7 @@
    "kiyohara": 58,
    "payout": 50,
    "quality": 57,
-   "moat": 61,
+   "moat": 60,
    "revision": 40,
    "growth": 22,
    "ky_grow": 45,
@@ -4507,7 +4508,7 @@
    "kiyohara": 49,
    "payout": 68,
    "quality": 67,
-   "moat": 79,
+   "moat": 78,
    "growth": 47,
    "ky_grow": 50,
    "opprof": 83
@@ -4675,7 +4676,7 @@
    "value": 20,
    "ep": 39,
    "bp": 2,
-   "netcash": 80,
+   "netcash": 81,
    "kiyohara": 53,
    "payout": 57,
    "quality": 84,
@@ -4716,7 +4717,7 @@
    "ep": 28,
    "bp": 22,
    "netcash": 56,
-   "kiyohara": 37,
+   "kiyohara": 38,
    "payout": 49,
    "quality": 65,
    "moat": 43,
@@ -4736,7 +4737,7 @@
    "moat": 53,
    "growth": 44,
    "ky_grow": 34,
-   "opprof": 43
+   "opprof": 44
   },
   "3679": {
    "value": 59,
@@ -4753,10 +4754,10 @@
   },
   "367A": {
    "value": 43,
-   "ep": 44,
+   "ep": 45,
    "bp": 42,
    "netcash": 30,
-   "kiyohara": 39,
+   "kiyohara": 40,
    "payout": 68,
    "quality": 51,
    "moat": 58,
@@ -4775,7 +4776,7 @@
    "quality": 92,
    "moat": 67,
    "revision": 40,
-   "growth": 59,
+   "growth": 58,
    "ky_grow": 55,
    "opprof": 88
   },
@@ -4796,7 +4797,7 @@
    "value": 2,
    "ep": 4,
    "bp": 1,
-   "netcash": 83,
+   "netcash": 84,
    "kiyohara": 31,
    "payout": 36,
    "quality": 86,
@@ -4810,7 +4811,7 @@
    "ep": 26,
    "bp": 23,
    "netcash": 79,
-   "kiyohara": 43,
+   "kiyohara": 44,
    "payout": 0,
    "quality": 70,
    "moat": 45,
@@ -4847,7 +4848,7 @@
   },
   "3708": {
    "value": 57,
-   "ep": 37,
+   "ep": 38,
    "bp": 76,
    "netcash": 37,
    "kiyohara": 37,
@@ -4947,7 +4948,7 @@
    "quality": 66,
    "moat": 65,
    "revision": 40,
-   "growth": 70,
+   "growth": 69,
    "ky_grow": 55,
    "opprof": 87
   },
@@ -5034,7 +5035,7 @@
   },
   "3798": {
    "value": 41,
-   "ep": 59,
+   "ep": 60,
    "bp": 23,
    "netcash": 97,
    "kiyohara": 72,
@@ -5085,7 +5086,7 @@
    "opprof": 91
   },
   "3837": {
-   "value": 33,
+   "value": 34,
    "ep": 52,
    "bp": 15,
    "netcash": 81,
@@ -5137,7 +5138,7 @@
    "opprof": 91
   },
   "3854": {
-   "value": 32,
+   "value": 33,
    "ep": 54,
    "bp": 11,
    "netcash": 84,
@@ -5208,7 +5209,7 @@
    "bp": 28,
    "netcash": 70,
    "kiyohara": 59,
-   "payout": 63,
+   "payout": 64,
    "quality": 85,
    "moat": 54,
    "growth": 77,
@@ -5271,7 +5272,7 @@
    "ep": 32,
    "bp": 28,
    "netcash": 85,
-   "kiyohara": 49,
+   "kiyohara": 50,
    "payout": 36,
    "quality": 53,
    "moat": 61,
@@ -5283,7 +5284,7 @@
    "value": 26,
    "ep": 41,
    "bp": 12,
-   "netcash": 90,
+   "netcash": 91,
    "kiyohara": 57,
    "payout": 35,
    "quality": 80,
@@ -5380,7 +5381,7 @@
    "quality": 89,
    "moat": 72,
    "revision": 40,
-   "growth": 74,
+   "growth": 73,
    "ky_grow": 68,
    "opprof": 94
   },
@@ -5399,7 +5400,7 @@
   },
   "3950": {
    "value": 58,
-   "ep": 47,
+   "ep": 48,
    "bp": 68,
    "netcash": 76,
    "kiyohara": 57,
@@ -5408,7 +5409,7 @@
    "moat": 56,
    "revision": 40,
    "growth": 31,
-   "ky_grow": 47,
+   "ky_grow": 46,
    "opprof": 31
   },
   "3962": {
@@ -5431,7 +5432,7 @@
    "netcash": 78,
    "kiyohara": 69,
    "payout": 70,
-   "quality": 73,
+   "quality": 74,
    "moat": 58,
    "revision": 80,
    "growth": 75,
@@ -5459,7 +5460,7 @@
    "netcash": 97,
    "kiyohara": 77,
    "payout": 29,
-   "quality": 87,
+   "quality": 88,
    "moat": 72,
    "revision": 40,
    "growth": 56,
@@ -5529,7 +5530,7 @@
    "payout": 72,
    "quality": 34,
    "moat": 50,
-   "growth": 21,
+   "growth": 20,
    "ky_grow": 32,
    "opprof": 51
   },
@@ -5609,7 +5610,7 @@
    "payout": 57,
    "quality": 50,
    "moat": 60,
-   "growth": 52,
+   "growth": 51,
    "ky_grow": 52,
    "opprof": 71
   },
@@ -5751,7 +5752,7 @@
    "ep": 38,
    "bp": 17,
    "netcash": 96,
-   "kiyohara": 57,
+   "kiyohara": 58,
    "payout": 54,
    "quality": 85,
    "moat": 80,
@@ -5810,7 +5811,7 @@
    "quality": 49,
    "moat": 59,
    "growth": 54,
-   "ky_grow": 59,
+   "ky_grow": 58,
    "opprof": 34
   },
   "4071": {
@@ -5878,7 +5879,7 @@
    "moat": 53,
    "growth": 62,
    "ky_grow": 47,
-   "opprof": 35
+   "opprof": 36
   },
   "4088": {
    "value": 56,
@@ -5895,7 +5896,7 @@
    "opprof": 2
   },
   "4091": {
-   "value": 30,
+   "value": 31,
    "ep": 30,
    "bp": 31,
    "netcash": 39,
@@ -5917,9 +5918,9 @@
    "payout": 79,
    "quality": 57,
    "moat": 48,
-   "growth": 18,
+   "growth": 17,
    "ky_grow": 40,
-   "opprof": 11
+   "opprof": 10
   },
   "4095": {
    "value": 73,
@@ -6069,7 +6070,7 @@
    "value": 42,
    "ep": 36,
    "bp": 49,
-   "netcash": 85,
+   "netcash": 86,
    "kiyohara": 52,
    "payout": 48,
    "quality": 66,
@@ -6086,7 +6087,7 @@
    "quality": 83,
    "moat": 50,
    "revision": 40,
-   "growth": 80,
+   "growth": 79,
    "ky_grow": 84,
    "opprof": 89
   },
@@ -6110,7 +6111,7 @@
    "netcash": 46,
    "kiyohara": 41,
    "payout": 16,
-   "quality": 45,
+   "quality": 44,
    "moat": 28,
    "ky_grow": 42,
    "opprof": 68
@@ -6223,7 +6224,7 @@
    "revision": 40,
    "growth": 76,
    "ky_grow": 67,
-   "opprof": 86
+   "opprof": 87
   },
   "4202": {
    "value": 64,
@@ -6249,7 +6250,7 @@
    "moat": 57,
    "growth": 60,
    "ky_grow": 54,
-   "opprof": 40
+   "opprof": 41
   },
   "4205": {
    "value": 72,
@@ -6351,7 +6352,7 @@
    "kiyohara": 66,
    "payout": 19,
    "quality": 22,
-   "moat": 45,
+   "moat": 44,
    "growth": 100,
    "ky_grow": 76,
    "opprof": 34
@@ -6391,7 +6392,7 @@
    "payout": 71,
    "quality": 54,
    "moat": 61,
-   "growth": 51,
+   "growth": 50,
    "ky_grow": 52,
    "opprof": 12
   },
@@ -6436,7 +6437,7 @@
   },
   "4255": {
    "value": 12,
-   "ep": 23,
+   "ep": 24,
    "bp": 0,
    "netcash": 74,
    "kiyohara": 40,
@@ -6515,17 +6516,18 @@
    "opprof": 77
   },
   "428A": {
-   "value": 7,
+   "value": 8,
    "ep": 10,
-   "bp": 4,
-   "netcash": 40,
+   "bp": 6,
+   "netcash": 41,
    "kiyohara": 20,
    "payout": 12,
-   "quality": 45,
-   "moat": 66,
+   "quality": 42,
+   "moat": 67,
    "revision": 40,
-   "ky_grow": 25,
-   "opprof": 87
+   "growth": 63,
+   "ky_grow": 44,
+   "opprof": 85
   },
   "4293": {
    "value": 40,
@@ -6535,11 +6537,11 @@
    "kiyohara": 45,
    "payout": 65,
    "quality": 68,
-   "moat": 46,
+   "moat": 47,
    "revision": 88,
    "growth": 71,
    "ky_grow": 60,
-   "opprof": 24
+   "opprof": 25
   },
   "429A": {
    "value": 60,
@@ -6609,7 +6611,7 @@
    "ep": 44,
    "bp": 13,
    "netcash": 93,
-   "kiyohara": 60,
+   "kiyohara": 61,
    "payout": 0,
    "quality": 78,
    "moat": 64,
@@ -6679,7 +6681,7 @@
    "netcash": 15,
    "kiyohara": 19,
    "payout": 29,
-   "quality": 40,
+   "quality": 39,
    "moat": 29,
    "growth": 91,
    "ky_grow": 55,
@@ -6693,13 +6695,13 @@
    "kiyohara": 24,
    "payout": 54,
    "quality": 44,
-   "moat": 50,
-   "growth": 64,
-   "ky_grow": 45,
+   "moat": 49,
+   "growth": 66,
+   "ky_grow": 46,
    "opprof": 100
   },
   "4368": {
-   "value": 36,
+   "value": 37,
    "ep": 47,
    "bp": 26,
    "netcash": 75,
@@ -6728,13 +6730,13 @@
   },
   "4371": {
    "value": 20,
-   "ep": 31,
+   "ep": 32,
    "bp": 8,
    "netcash": 72,
    "kiyohara": 45,
    "payout": 43,
    "quality": 70,
-   "moat": 74,
+   "moat": 73,
    "revision": 40,
    "growth": 47,
    "ky_grow": 50,
@@ -6866,7 +6868,7 @@
    "quality": 60,
    "moat": 61,
    "revision": 40,
-   "growth": 78,
+   "growth": 77,
    "ky_grow": 66,
    "opprof": 96
   },
@@ -6950,7 +6952,7 @@
   "4431": {
    "value": 15,
    "ep": 24,
-   "bp": 6,
+   "bp": 5,
    "netcash": 89,
    "kiyohara": 46,
    "payout": 46,
@@ -7134,7 +7136,7 @@
   },
   "4481": {
    "value": 33,
-   "ep": 55,
+   "ep": 56,
    "bp": 10,
    "netcash": 95,
    "kiyohara": 69,
@@ -7142,7 +7144,7 @@
    "quality": 93,
    "moat": 83,
    "revision": 40,
-   "growth": 36,
+   "growth": 35,
    "ky_grow": 55,
    "opprof": 93
   },
@@ -7156,7 +7158,7 @@
    "quality": 55,
    "moat": 51,
    "growth": 75,
-   "ky_grow": 56,
+   "ky_grow": 55,
    "opprof": 50
   },
   "4499": {
@@ -7217,7 +7219,7 @@
    "bp": 42,
    "netcash": 57,
    "kiyohara": 60,
-   "payout": 52,
+   "payout": 53,
    "quality": 78,
    "moat": 61,
    "growth": 59,
@@ -7233,7 +7235,7 @@
    "payout": 50,
    "quality": 80,
    "moat": 65,
-   "growth": 43,
+   "growth": 42,
    "ky_grow": 68,
    "opprof": 48
   },
@@ -7276,7 +7278,7 @@
    "opprof": 23
   },
   "4527": {
-   "value": 40,
+   "value": 41,
    "ep": 43,
    "bp": 38,
    "netcash": 63,
@@ -7329,7 +7331,7 @@
   },
   "4538": {
    "value": 70,
-   "ep": 45,
+   "ep": 46,
    "bp": 95,
    "netcash": 10,
    "kiyohara": 34,
@@ -7455,7 +7457,7 @@
    "payout": 43,
    "quality": 54,
    "moat": 38,
-   "growth": 23,
+   "growth": 22,
    "ky_grow": 44,
    "opprof": 43
   },
@@ -7490,7 +7492,7 @@
    "ep": 7,
    "bp": 97,
    "netcash": 38,
-   "kiyohara": 18,
+   "kiyohara": 17,
    "payout": 34,
    "quality": 34,
    "moat": 23,
@@ -7500,7 +7502,7 @@
   },
   "4570": {
    "value": 14,
-   "ep": 18,
+   "ep": 19,
    "bp": 10,
    "netcash": 89,
    "kiyohara": 42,
@@ -7516,7 +7518,7 @@
    "ep": 44,
    "bp": 89,
    "netcash": 39,
-   "kiyohara": 42,
+   "kiyohara": 43,
    "payout": 23,
    "quality": 44,
    "moat": 59,
@@ -7578,7 +7580,7 @@
    "value": 13,
    "ep": 25,
    "bp": 1,
-   "netcash": 89,
+   "netcash": 90,
    "kiyohara": 46,
    "payout": 0,
    "quality": 76,
@@ -7690,7 +7692,7 @@
    "quality": 44,
    "moat": 67,
    "revision": 40,
-   "growth": 42,
+   "growth": 41,
    "ky_grow": 48,
    "opprof": 24
   },
@@ -7715,7 +7717,7 @@
    "kiyohara": 72,
    "payout": 29,
    "quality": 71,
-   "moat": 71,
+   "moat": 70,
    "revision": 40,
    "growth": 40,
    "ky_grow": 58,
@@ -7735,7 +7737,7 @@
   },
   "4658": {
    "value": 41,
-   "ep": 46,
+   "ep": 47,
    "bp": 35,
    "netcash": 58,
    "kiyohara": 50,
@@ -7821,7 +7823,7 @@
    "payout": 87,
    "quality": 65,
    "moat": 50,
-   "growth": 57,
+   "growth": 56,
    "ky_grow": 63,
    "opprof": 74
   },
@@ -7923,8 +7925,8 @@
    "payout": 53,
    "quality": 47,
    "moat": 68,
-   "growth": 50,
-   "ky_grow": 38,
+   "growth": 49,
+   "ky_grow": 37,
    "opprof": 30
   },
   "4691": {
@@ -7951,7 +7953,7 @@
    "moat": 69,
    "growth": 48,
    "ky_grow": 54,
-   "opprof": 23
+   "opprof": 24
   },
   "4704": {
    "value": 7,
@@ -8001,7 +8003,7 @@
    "payout": 47,
    "quality": 51,
    "moat": 7,
-   "growth": 53,
+   "growth": 52,
    "ky_grow": 54,
    "opprof": 85
   },
@@ -8130,13 +8132,13 @@
    "payout": 55,
    "quality": 54,
    "moat": 70,
-   "revision": 80,
+   "revision": 81,
    "growth": 67,
    "ky_grow": 55,
    "opprof": 78
   },
   "4771": {
-   "value": 26,
+   "value": 27,
    "ep": 36,
    "bp": 17,
    "netcash": 87,
@@ -8186,7 +8188,7 @@
    "quality": 24,
    "moat": 5,
    "revision": 40,
-   "growth": 85,
+   "growth": 84,
    "ky_grow": 58,
    "opprof": 1
   },
@@ -8229,7 +8231,7 @@
   },
   "4826": {
    "value": 30,
-   "ep": 26,
+   "ep": 27,
    "bp": 33,
    "netcash": 94,
    "kiyohara": 49,
@@ -8250,7 +8252,7 @@
    "payout": 39,
    "quality": 88,
    "moat": 66,
-   "growth": 82,
+   "growth": 81,
    "ky_grow": 73,
    "opprof": 95
   },
@@ -8338,10 +8340,10 @@
    "bp": 68,
    "netcash": 26,
    "kiyohara": 65,
-   "payout": 52,
+   "payout": 53,
    "quality": 50,
    "moat": 36,
-   "growth": 34,
+   "growth": 33,
    "ky_grow": 44,
    "opprof": 22
   },
@@ -8401,7 +8403,7 @@
    "netcash": 44,
    "kiyohara": 37,
    "payout": 38,
-   "quality": 44,
+   "quality": 43,
    "moat": 47,
    "growth": 44,
    "ky_grow": 41,
@@ -8453,13 +8455,13 @@
    "ep": 55,
    "bp": 80,
    "netcash": 29,
-   "kiyohara": 46,
+   "kiyohara": 47,
    "payout": 61,
    "quality": 35,
    "moat": 47,
    "growth": 14,
    "ky_grow": 28,
-   "opprof": 13
+   "opprof": 12
   },
   "4918": {
    "value": 35,
@@ -8470,7 +8472,7 @@
    "payout": 39,
    "quality": 47,
    "moat": 1,
-   "growth": 32,
+   "growth": 31,
    "ky_grow": 45,
    "opprof": 31
   },
@@ -8493,7 +8495,7 @@
    "ep": 18,
    "bp": 66,
    "netcash": 74,
-   "kiyohara": 36,
+   "kiyohara": 37,
    "payout": 65,
    "quality": 37,
    "moat": 29,
@@ -8506,7 +8508,7 @@
    "value": 25,
    "ep": 11,
    "bp": 38,
-   "netcash": 91,
+   "netcash": 92,
    "kiyohara": 38,
    "payout": 46,
    "quality": 59,
@@ -8517,7 +8519,7 @@
    "opprof": 38
   },
   "4928": {
-   "value": 27,
+   "value": 28,
    "ep": 34,
    "bp": 21,
    "netcash": 81,
@@ -8545,14 +8547,14 @@
   },
   "4966": {
    "value": 35,
-   "ep": 38,
+   "ep": 39,
    "bp": 31,
    "netcash": 93,
    "kiyohara": 57,
    "payout": 49,
    "quality": 82,
    "moat": 89,
-   "growth": 50,
+   "growth": 49,
    "ky_grow": 58,
    "opprof": 72
   },
@@ -8705,7 +8707,7 @@
   },
   "4996": {
    "value": 66,
-   "ep": 35,
+   "ep": 36,
    "bp": 97,
    "netcash": 25,
    "kiyohara": 32,
@@ -8901,7 +8903,7 @@
    "quality": 41,
    "moat": 44,
    "revision": 40,
-   "growth": 93,
+   "growth": 92,
    "ky_grow": 74,
    "opprof": 45
   },
@@ -8916,7 +8918,7 @@
    "moat": 53,
    "revision": 79,
    "growth": 72,
-   "ky_grow": 65,
+   "ky_grow": 64,
    "opprof": 69
   },
   "5105": {
@@ -8928,7 +8930,7 @@
    "payout": 46,
    "quality": 70,
    "moat": 65,
-   "revision": 5,
+   "revision": 4,
    "growth": 26,
    "ky_grow": 49,
    "opprof": 61
@@ -9036,8 +9038,8 @@
    "payout": 68,
    "quality": 44,
    "moat": 66,
-   "growth": 45,
-   "ky_grow": 47,
+   "growth": 47,
+   "ky_grow": 48,
    "opprof": 35
   },
   "5186": {
@@ -9050,7 +9052,7 @@
    "quality": 63,
    "moat": 63,
    "growth": 35,
-   "ky_grow": 59,
+   "ky_grow": 58,
    "opprof": 9
   },
   "5195": {
@@ -9098,7 +9100,7 @@
    "ep": 18,
    "bp": 85,
    "netcash": 58,
-   "kiyohara": 31,
+   "kiyohara": 32,
    "payout": 69,
    "quality": 44,
    "moat": 30,
@@ -9155,7 +9157,7 @@
    "kiyohara": 33,
    "payout": 0,
    "quality": 67,
-   "moat": 83,
+   "moat": 84,
    "ky_grow": 43,
    "opprof": 81
   },
@@ -9230,7 +9232,7 @@
    "ep": 50,
    "bp": 76,
    "netcash": 66,
-   "kiyohara": 55,
+   "kiyohara": 56,
    "payout": 46,
    "quality": 52,
    "moat": 65,
@@ -9341,20 +9343,20 @@
    "payout": 35,
    "quality": 61,
    "moat": 65,
-   "growth": 31,
+   "growth": 30,
    "ky_grow": 49,
    "opprof": 19
   },
   "5332": {
    "value": 39,
-   "ep": 33,
+   "ep": 34,
    "bp": 44,
    "netcash": 61,
    "kiyohara": 43,
    "payout": 44,
    "quality": 46,
    "moat": 48,
-   "growth": 28,
+   "growth": 27,
    "ky_grow": 37,
    "opprof": 33
   },
@@ -9368,7 +9370,7 @@
    "quality": 69,
    "moat": 70,
    "revision": 40,
-   "growth": 62,
+   "growth": 61,
    "ky_grow": 56,
    "opprof": 48
   },
@@ -9402,7 +9404,7 @@
    "ep": 35,
    "bp": 74,
    "netcash": 75,
-   "kiyohara": 48,
+   "kiyohara": 49,
    "payout": 57,
    "quality": 59,
    "moat": 54,
@@ -9444,7 +9446,7 @@
    "kiyohara": 55,
    "payout": 43,
    "quality": 79,
-   "moat": 81,
+   "moat": 80,
    "growth": 17,
    "ky_grow": 39,
    "opprof": 61
@@ -9601,8 +9603,8 @@
    "value": 63,
    "ep": 56,
    "bp": 69,
-   "netcash": 87,
-   "kiyohara": 66,
+   "netcash": 88,
+   "kiyohara": 67,
    "payout": 75,
    "quality": 66,
    "moat": 57,
@@ -9690,7 +9692,7 @@
    "kiyohara": 61,
    "payout": 60,
    "quality": 34,
-   "moat": 62,
+   "moat": 61,
    "growth": 35,
    "ky_grow": 42,
    "opprof": 73
@@ -9700,7 +9702,7 @@
    "ep": 34,
    "bp": 2,
    "netcash": 80,
-   "kiyohara": 49,
+   "kiyohara": 50,
    "payout": 0,
    "quality": 68,
    "moat": 76,
@@ -9738,7 +9740,7 @@
    "value": 10,
    "ep": 8,
    "bp": 12,
-   "netcash": 92,
+   "netcash": 93,
    "kiyohara": 36,
    "payout": 0,
    "quality": 76,
@@ -9755,7 +9757,7 @@
    "netcash": 97,
    "kiyohara": 48,
    "payout": 0,
-   "quality": 87,
+   "quality": 88,
    "moat": 54,
    "revision": 90,
    "growth": 88,
@@ -9769,10 +9771,10 @@
    "netcash": 94,
    "kiyohara": 36,
    "payout": 0,
-   "quality": 75,
+   "quality": 74,
    "moat": 40,
    "revision": 95,
-   "growth": 65,
+   "growth": 64,
    "ky_grow": 58,
    "opprof": 39
   },
@@ -9795,7 +9797,7 @@
    "kiyohara": 48,
    "payout": 0,
    "quality": 22,
-   "moat": 23,
+   "moat": 22,
    "revision": 40,
    "growth": 93,
    "ky_grow": 77,
@@ -9850,7 +9852,7 @@
    "quality": 48,
    "moat": 69,
    "growth": 62,
-   "ky_grow": 50,
+   "ky_grow": 49,
    "opprof": 44
   },
   "5632": {
@@ -9872,7 +9874,7 @@
    "bp": 68,
    "netcash": 82,
    "kiyohara": 56,
-   "payout": 48,
+   "payout": 49,
    "quality": 48,
    "moat": 37,
    "growth": 12,
@@ -10055,9 +10057,9 @@
    "netcash": 46,
    "kiyohara": 30,
    "payout": 31,
-   "quality": 46,
-   "moat": 43,
-   "growth": 91,
+   "quality": 45,
+   "moat": 42,
+   "growth": 90,
    "ky_grow": 62,
    "opprof": 42
   },
@@ -10093,7 +10095,7 @@
    "kiyohara": 55,
    "payout": 76,
    "quality": 24,
-   "growth": 76,
+   "growth": 75,
    "ky_grow": 54
   },
   "5831": {
@@ -10115,7 +10117,7 @@
    "kiyohara": 43,
    "payout": 50,
    "quality": 17,
-   "growth": 80,
+   "growth": 79,
    "ky_grow": 49
   },
   "5834": {
@@ -10280,7 +10282,7 @@
    "payout": 62,
    "quality": 36,
    "moat": 54,
-   "growth": 62,
+   "growth": 61,
    "ky_grow": 46,
    "opprof": 22
   },
@@ -10299,18 +10301,17 @@
    "opprof": 78
   },
   "5932": {
-   "value": 80,
-   "ep": 60,
+   "value": 58,
+   "ep": 16,
    "bp": 99,
    "netcash": 6,
-   "kiyohara": 42,
-   "payout": 55,
-   "quality": 9,
-   "moat": 46,
-   "revision": 1,
+   "kiyohara": 13,
+   "payout": 54,
+   "quality": 11,
+   "moat": 42,
    "growth": 10,
-   "ky_grow": 21,
-   "opprof": 6
+   "ky_grow": 11,
+   "opprof": 14
   },
   "5946": {
    "value": 60,
@@ -10570,7 +10571,7 @@
    "kiyohara": 54,
    "payout": 45,
    "quality": 70,
-   "moat": 51,
+   "moat": 52,
    "growth": 77,
    "ky_grow": 70,
    "opprof": 93
@@ -10585,7 +10586,7 @@
    "quality": 78,
    "moat": 51,
    "growth": 77,
-   "ky_grow": 81,
+   "ky_grow": 80,
    "opprof": 87
   },
   "6071": {
@@ -10664,7 +10665,7 @@
    "kiyohara": 48,
    "payout": 47,
    "quality": 31,
-   "moat": 53,
+   "moat": 52,
    "growth": 64,
    "ky_grow": 53,
    "opprof": 71
@@ -10766,7 +10767,7 @@
    "ep": 52,
    "bp": 91,
    "netcash": 53,
-   "kiyohara": 52,
+   "kiyohara": 53,
    "payout": 61,
    "quality": 28,
    "moat": 12,
@@ -10817,7 +10818,7 @@
   },
   "6140": {
    "value": 64,
-   "ep": 48,
+   "ep": 49,
    "bp": 79,
    "netcash": 82,
    "kiyohara": 60,
@@ -10919,7 +10920,7 @@
    "quality": 54,
    "moat": 45,
    "growth": 61,
-   "ky_grow": 55,
+   "ky_grow": 54,
    "opprof": 16
   },
   "6178": {
@@ -10941,9 +10942,9 @@
    "kiyohara": 57,
    "payout": 47,
    "quality": 48,
-   "moat": 67,
-   "growth": 43,
-   "ky_grow": 46,
+   "moat": 69,
+   "growth": 38,
+   "ky_grow": 44,
    "opprof": 67
   },
   "6184": {
@@ -11017,7 +11018,7 @@
    "opprof": 97
   },
   "6203": {
-   "value": 48,
+   "value": 49,
    "ep": 28,
    "bp": 69,
    "netcash": 45,
@@ -11116,11 +11117,11 @@
    "bp": 10,
    "netcash": 78,
    "kiyohara": 58,
-   "payout": 27,
+   "payout": 28,
    "quality": 91,
    "moat": 59,
    "growth": 84,
-   "ky_grow": 73,
+   "ky_grow": 74,
    "opprof": 96
   },
   "6231": {
@@ -11258,24 +11259,24 @@
   "6255": {
    "value": 34,
    "ep": 15,
-   "bp": 52,
-   "netcash": 95,
-   "kiyohara": 42,
+   "bp": 53,
+   "netcash": 79,
+   "kiyohara": 37,
    "payout": 31,
-   "quality": 38,
-   "moat": 7,
+   "quality": 58,
+   "moat": 38,
    "revision": 40,
    "growth": 1,
-   "ky_grow": 28,
-   "opprof": 48
+   "ky_grow": 24,
+   "opprof": 23
   },
   "6258": {
-   "value": 41,
+   "value": 42,
    "ep": 36,
    "bp": 47,
    "netcash": 48,
    "kiyohara": 40,
-   "payout": 44,
+   "payout": 45,
    "quality": 58,
    "moat": 53,
    "growth": 79,
@@ -11332,7 +11333,7 @@
    "payout": 52,
    "quality": 48,
    "moat": 58,
-   "revision": 4,
+   "revision": 3,
    "growth": 49,
    "ky_grow": 44,
    "opprof": 24
@@ -11360,7 +11361,7 @@
    "payout": 46,
    "quality": 76,
    "moat": 71,
-   "growth": 37,
+   "growth": 36,
    "ky_grow": 46,
    "opprof": 35
   },
@@ -11373,7 +11374,7 @@
    "payout": 67,
    "quality": 36,
    "moat": 27,
-   "revision": 2,
+   "revision": 1,
    "growth": 21,
    "ky_grow": 33,
    "opprof": 14
@@ -11400,7 +11401,7 @@
    "kiyohara": 64,
    "payout": 78,
    "quality": 59,
-   "moat": 77,
+   "moat": 76,
    "growth": 26,
    "ky_grow": 49,
    "opprof": 28
@@ -11466,7 +11467,7 @@
    "netcash": 30,
    "kiyohara": 31,
    "payout": 70,
-   "quality": 34,
+   "quality": 33,
    "moat": 62,
    "revision": 88,
    "growth": 37,
@@ -11588,7 +11589,7 @@
    "bp": 15,
    "netcash": 31,
    "kiyohara": 23,
-   "payout": 37,
+   "payout": 38,
    "quality": 33,
    "moat": 14,
    "growth": 1,
@@ -11652,7 +11653,7 @@
    "value": 65,
    "ep": 58,
    "bp": 72,
-   "netcash": 88,
+   "netcash": 89,
    "kiyohara": 68,
    "payout": 67,
    "quality": 72,
@@ -11736,7 +11737,7 @@
    "kiyohara": 44,
    "payout": 61,
    "quality": 61,
-   "moat": 74,
+   "moat": 73,
    "revision": 40,
    "growth": 62,
    "ky_grow": 54,
@@ -11805,7 +11806,7 @@
    "payout": 30,
    "quality": 51,
    "moat": 57,
-   "growth": 69,
+   "growth": 68,
    "ky_grow": 52,
    "opprof": 84
   },
@@ -11829,7 +11830,7 @@
    "netcash": 54,
    "kiyohara": 64,
    "payout": 71,
-   "quality": 70,
+   "quality": 69,
    "moat": 54,
    "revision": 40,
    "growth": 52,
@@ -11871,7 +11872,7 @@
    "kiyohara": 69,
    "payout": 48,
    "quality": 54,
-   "moat": 40,
+   "moat": 39,
    "growth": 23,
    "ky_grow": 46,
    "opprof": 64
@@ -11907,7 +11908,7 @@
    "ep": 29,
    "bp": 14,
    "netcash": 75,
-   "kiyohara": 44,
+   "kiyohara": 45,
    "payout": 37,
    "quality": 76,
    "moat": 71,
@@ -11945,13 +11946,14 @@
   },
   "6407": {
    "value": 44,
-   "ep": 49,
+   "ep": 50,
    "bp": 38,
    "netcash": 63,
    "kiyohara": 54,
-   "payout": 73,
+   "payout": 61,
    "quality": 72,
-   "moat": 63,
+   "moat": 57,
+   "revision": 40,
    "growth": 23,
    "ky_grow": 39,
    "opprof": 57
@@ -12030,7 +12032,7 @@
    "kiyohara": 73,
    "payout": 45,
    "quality": 83,
-   "moat": 59,
+   "moat": 60,
    "growth": 34,
    "ky_grow": 56,
    "opprof": 73
@@ -12064,7 +12066,7 @@
   },
   "6448": {
    "value": 51,
-   "ep": 51,
+   "ep": 52,
    "bp": 51,
    "netcash": 78,
    "kiyohara": 60,
@@ -12201,7 +12203,7 @@
    "ep": 33,
    "bp": 85,
    "netcash": 28,
-   "kiyohara": 31,
+   "kiyohara": 32,
    "payout": 38,
    "quality": 30,
    "moat": 50,
@@ -12291,16 +12293,16 @@
   },
   "6482": {
    "value": 53,
-   "ep": 16,
+   "ep": 17,
    "bp": 90,
    "netcash": 88,
-   "kiyohara": 40,
+   "kiyohara": 41,
    "payout": 59,
    "quality": 51,
    "moat": 36,
    "growth": 4,
    "ky_grow": 28,
-   "opprof": 9
+   "opprof": 8
   },
   "6490": {
    "value": 31,
@@ -12472,7 +12474,7 @@
    "quality": 46,
    "moat": 30,
    "growth": 93,
-   "ky_grow": 63,
+   "ky_grow": 62,
    "opprof": 66
   },
   "6523": {
@@ -12490,7 +12492,7 @@
   },
   "6524": {
    "value": 13,
-   "ep": 17,
+   "ep": 18,
    "bp": 8,
    "netcash": 86,
    "kiyohara": 40,
@@ -12566,7 +12568,7 @@
    "quality": 79,
    "moat": 80,
    "growth": 76,
-   "ky_grow": 60,
+   "ky_grow": 59,
    "opprof": 98
   },
   "6547": {
@@ -12635,7 +12637,7 @@
    "opprof": 13
   },
   "6586": {
-   "value": 47,
+   "value": 46,
    "ep": 40,
    "bp": 53,
    "netcash": 88,
@@ -12645,7 +12647,7 @@
    "moat": 83,
    "growth": 29,
    "ky_grow": 46,
-   "opprof": 37
+   "opprof": 38
   },
   "6588": {
    "value": 35,
@@ -12675,14 +12677,14 @@
   },
   "6592": {
    "value": 42,
-   "ep": 29,
+   "ep": 30,
    "bp": 54,
    "netcash": 95,
    "kiyohara": 51,
    "payout": 62,
    "quality": 63,
    "moat": 68,
-   "revision": 77,
+   "revision": 76,
    "growth": 48,
    "ky_grow": 55,
    "opprof": 21
@@ -12846,10 +12848,10 @@
   },
   "6645": {
    "value": 42,
-   "ep": 20,
+   "ep": 21,
    "bp": 64,
    "netcash": 51,
-   "kiyohara": 30,
+   "kiyohara": 31,
    "payout": 40,
    "quality": 42,
    "moat": 50,
@@ -12866,7 +12868,7 @@
    "payout": 84,
    "quality": 77,
    "moat": 49,
-   "growth": 81,
+   "growth": 80,
    "ky_grow": 87,
    "opprof": 72
   },
@@ -12879,7 +12881,7 @@
    "payout": 57,
    "quality": 51,
    "moat": 51,
-   "growth": 63,
+   "growth": 62,
    "ky_grow": 59,
    "opprof": 51
   },
@@ -12920,7 +12922,7 @@
    "quality": 49,
    "moat": 55,
    "growth": 51,
-   "ky_grow": 53,
+   "ky_grow": 52,
    "opprof": 56
   },
   "6675": {
@@ -12937,7 +12939,7 @@
    "opprof": 8
   },
   "6676": {
-   "value": 34,
+   "value": 35,
    "ep": 32,
    "bp": 37,
    "netcash": 79,
@@ -12981,7 +12983,7 @@
    "bp": 14,
    "netcash": 68,
    "kiyohara": 37,
-   "payout": 48,
+   "payout": 49,
    "quality": 59,
    "moat": 38,
    "growth": 49,
@@ -13120,7 +13122,7 @@
   },
   "6742": {
    "value": 64,
-   "ep": 58,
+   "ep": 59,
    "bp": 70,
    "netcash": 28,
    "kiyohara": 48,
@@ -13192,7 +13194,7 @@
    "payout": 44,
    "quality": 72,
    "moat": 49,
-   "growth": 54,
+   "growth": 53,
    "ky_grow": 54,
    "opprof": 51
   },
@@ -13277,7 +13279,7 @@
   },
   "6794": {
    "value": 37,
-   "ep": 27,
+   "ep": 28,
    "bp": 46,
    "netcash": 61,
    "kiyohara": 39,
@@ -13338,7 +13340,7 @@
    "moat": 19,
    "growth": 17,
    "ky_grow": 25,
-   "opprof": 14
+   "opprof": 13
   },
   "6809": {
    "value": 45,
@@ -13415,7 +13417,7 @@
    "payout": 61,
    "quality": 73,
    "moat": 76,
-   "growth": 42,
+   "growth": 41,
    "ky_grow": 62,
    "opprof": 49
   },
@@ -13443,7 +13445,7 @@
    "moat": 34,
    "revision": 84,
    "growth": 49,
-   "ky_grow": 57,
+   "ky_grow": 56,
    "opprof": 70
   },
   "6840": {
@@ -13464,7 +13466,7 @@
    "ep": 30,
    "bp": 30,
    "netcash": 73,
-   "kiyohara": 44,
+   "kiyohara": 45,
    "payout": 70,
    "quality": 64,
    "moat": 69,
@@ -13755,7 +13757,7 @@
    "value": 4,
    "ep": 7,
    "bp": 1,
-   "netcash": 79,
+   "netcash": 80,
    "kiyohara": 31,
    "payout": 32,
    "quality": 91,
@@ -13894,7 +13896,7 @@
    "moat": 76,
    "growth": 55,
    "ky_grow": 54,
-   "opprof": 34
+   "opprof": 35
   },
   "6958": {
    "value": 64,
@@ -14006,7 +14008,7 @@
    "value": 16,
    "ep": 16,
    "bp": 16,
-   "netcash": 81,
+   "netcash": 82,
    "kiyohara": 38,
    "payout": 48,
    "quality": 82,
@@ -14061,7 +14063,7 @@
    "netcash": 49,
    "kiyohara": 59,
    "payout": 47,
-   "quality": 37,
+   "quality": 36,
    "moat": 56,
    "growth": 39,
    "ky_grow": 48,
@@ -14186,7 +14188,7 @@
    "bp": 30,
    "netcash": 73,
    "kiyohara": 62,
-   "payout": 57,
+   "payout": 58,
    "quality": 70,
    "moat": 61,
    "growth": 16,
@@ -14227,7 +14229,7 @@
    "netcash": 22,
    "kiyohara": 73,
    "payout": 48,
-   "quality": 61,
+   "quality": 60,
    "moat": 67,
    "growth": 86,
    "ky_grow": 73,
@@ -14242,7 +14244,7 @@
    "payout": 69,
    "quality": 42,
    "moat": 56,
-   "growth": 78,
+   "growth": 77,
    "ky_grow": 52,
    "opprof": 97
   },
@@ -14350,7 +14352,7 @@
    "quality": 76,
    "moat": 50,
    "revision": 40,
-   "growth": 9,
+   "growth": 8,
    "ky_grow": 38,
    "opprof": 96
   },
@@ -14426,7 +14428,7 @@
    "bp": 66,
    "netcash": 4,
    "kiyohara": 33,
-   "payout": 60,
+   "payout": 61,
    "quality": 16,
    "growth": 73,
    "ky_grow": 41
@@ -14447,7 +14449,7 @@
    "ep": 58,
    "bp": 58,
    "netcash": 5,
-   "kiyohara": 40,
+   "kiyohara": 41,
    "payout": 55,
    "quality": 25,
    "growth": 90,
@@ -14462,7 +14464,7 @@
    "payout": 73,
    "quality": 18,
    "growth": 91,
-   "ky_grow": 55
+   "ky_grow": 54
   },
   "7199": {
    "value": 51,
@@ -14473,7 +14475,7 @@
    "payout": 80,
    "quality": 62,
    "moat": 60,
-   "growth": 63,
+   "growth": 62,
    "ky_grow": 55,
    "opprof": 94
   },
@@ -14488,7 +14490,7 @@
    "moat": 35,
    "growth": 5,
    "ky_grow": 5,
-   "opprof": 10
+   "opprof": 9
   },
   "7202": {
    "value": 78,
@@ -14561,7 +14563,7 @@
    "bp": 94,
    "netcash": 63,
    "kiyohara": 83,
-   "payout": 30,
+   "payout": 31,
    "quality": 42,
    "moat": 35,
    "growth": 92,
@@ -14656,7 +14658,7 @@
    "quality": 42,
    "moat": 52,
    "revision": 40,
-   "growth": 45,
+   "growth": 44,
    "ky_grow": 52,
    "opprof": 24
   },
@@ -14708,7 +14710,7 @@
    "payout": 41,
    "quality": 28,
    "moat": 50,
-   "growth": 56,
+   "growth": 55,
    "ky_grow": 54,
    "opprof": 28
   },
@@ -14774,7 +14776,7 @@
    "quality": 54,
    "moat": 51,
    "revision": 98,
-   "growth": 49,
+   "growth": 48,
    "ky_grow": 53,
    "opprof": 60
   },
@@ -14866,7 +14868,7 @@
    "payout": 51,
    "quality": 49,
    "moat": 61,
-   "growth": 47,
+   "growth": 46,
    "ky_grow": 65,
    "opprof": 27
   },
@@ -14908,7 +14910,7 @@
    "moat": 48,
    "growth": 98,
    "ky_grow": 76,
-   "opprof": 41
+   "opprof": 42
   },
   "7320": {
    "value": 48,
@@ -14966,7 +14968,7 @@
    "kiyohara": 51,
    "payout": 82,
    "quality": 24,
-   "growth": 87,
+   "growth": 86,
    "ky_grow": 55
   },
   "7350": {
@@ -15049,7 +15051,7 @@
    "netcash": 15,
    "kiyohara": 50,
    "payout": 0,
-   "quality": 45,
+   "quality": 44,
    "moat": 64,
    "growth": 71,
    "ky_grow": 56,
@@ -15196,7 +15198,7 @@
    "quality": 68,
    "moat": 64,
    "revision": 86,
-   "growth": 77,
+   "growth": 76,
    "ky_grow": 59,
    "opprof": 81
   },
@@ -15231,7 +15233,7 @@
    "ep": 47,
    "bp": 71,
    "netcash": 18,
-   "kiyohara": 37,
+   "kiyohara": 38,
    "payout": 68,
    "quality": 18,
    "moat": 54,
@@ -15241,7 +15243,7 @@
   },
   "7476": {
    "value": 28,
-   "ep": 30,
+   "ep": 31,
    "bp": 25,
    "netcash": 67,
    "kiyohara": 43,
@@ -15289,7 +15291,7 @@
    "moat": 59,
    "growth": 63,
    "ky_grow": 69,
-   "opprof": 46
+   "opprof": 47
   },
   "7504": {
    "value": 19,
@@ -15311,9 +15313,9 @@
    "netcash": 46,
    "kiyohara": 63,
    "payout": 70,
-   "quality": 44,
+   "quality": 43,
    "moat": 59,
-   "growth": 74,
+   "growth": 73,
    "ky_grow": 66,
    "opprof": 33
   },
@@ -15355,7 +15357,7 @@
    "moat": 69,
    "revision": 40,
    "growth": 48,
-   "ky_grow": 44,
+   "ky_grow": 43,
    "opprof": 81
   },
   "7537": {
@@ -15457,11 +15459,11 @@
    "netcash": 76,
    "kiyohara": 33,
    "payout": 34,
-   "quality": 48,
-   "moat": 62,
+   "quality": 47,
+   "moat": 63,
    "revision": 40,
-   "growth": 73,
-   "ky_grow": 58,
+   "growth": 75,
+   "ky_grow": 60,
    "opprof": 53
   },
   "7595": {
@@ -15496,7 +15498,7 @@
    "bp": 99,
    "netcash": 24,
    "kiyohara": 10,
-   "payout": 55,
+   "payout": 56,
    "quality": 27,
    "moat": 7,
    "growth": 8,
@@ -15510,7 +15512,7 @@
    "netcash": 46,
    "kiyohara": 69,
    "payout": 88,
-   "quality": 60,
+   "quality": 59,
    "moat": 50,
    "growth": 55,
    "ky_grow": 59,
@@ -15636,7 +15638,7 @@
    "revision": 40,
    "growth": 42,
    "ky_grow": 48,
-   "opprof": 45
+   "opprof": 46
   },
   "7685": {
    "value": 37,
@@ -15666,7 +15668,7 @@
    "opprof": 50
   },
   "7711": {
-   "value": 12,
+   "value": 13,
    "ep": 17,
    "bp": 8,
    "netcash": 71,
@@ -15687,10 +15689,10 @@
    "kiyohara": 41,
    "payout": 30,
    "quality": 56,
-   "moat": 59,
+   "moat": 58,
    "revision": 40,
-   "growth": 16,
-   "ky_grow": 34,
+   "growth": 20,
+   "ky_grow": 36,
    "opprof": 16
   },
   "7715": {
@@ -15797,7 +15799,7 @@
    "moat": 72,
    "revision": 81,
    "growth": 63,
-   "ky_grow": 61,
+   "ky_grow": 60,
    "opprof": 64
   },
   "7731": {
@@ -15835,7 +15837,7 @@
    "payout": 51,
    "quality": 79,
    "moat": 79,
-   "growth": 55,
+   "growth": 54,
    "ky_grow": 60,
    "opprof": 55
   },
@@ -15891,7 +15893,7 @@
    "revision": 40,
    "growth": 86,
    "ky_grow": 73,
-   "opprof": 44
+   "opprof": 45
   },
   "7745": {
    "value": 40,
@@ -15901,7 +15903,7 @@
    "kiyohara": 45,
    "payout": 56,
    "quality": 47,
-   "moat": 25,
+   "moat": 24,
    "growth": 24,
    "ky_grow": 37,
    "opprof": 66
@@ -15983,7 +15985,7 @@
    "payout": 63,
    "quality": 59,
    "moat": 61,
-   "growth": 68,
+   "growth": 67,
    "ky_grow": 62,
    "opprof": 42
   },
@@ -16053,13 +16055,13 @@
   },
   "7803": {
    "value": 30,
-   "ep": 34,
+   "ep": 35,
    "bp": 25,
    "netcash": 67,
    "kiyohara": 45,
    "payout": 40,
    "quality": 51,
-   "moat": 41,
+   "moat": 40,
    "revision": 77,
    "growth": 71,
    "ky_grow": 61,
@@ -16067,7 +16069,7 @@
   },
   "7806": {
    "value": 17,
-   "ep": 24,
+   "ep": 25,
    "bp": 10,
    "netcash": 63,
    "kiyohara": 37,
@@ -16177,7 +16179,7 @@
   },
   "7846": {
    "value": 52,
-   "ep": 57,
+   "ep": 58,
    "bp": 47,
    "netcash": 74,
    "kiyohara": 63,
@@ -16211,9 +16213,9 @@
    "payout": 39,
    "quality": 59,
    "moat": 69,
-   "growth": 42,
+   "growth": 41,
    "ky_grow": 52,
-   "opprof": 47
+   "opprof": 48
   },
   "7867": {
    "value": 16,
@@ -16262,10 +16264,10 @@
    "kiyohara": 70,
    "payout": 63,
    "quality": 43,
-   "moat": 62,
+   "moat": 66,
    "revision": 40,
-   "growth": 56,
-   "ky_grow": 56,
+   "growth": 57,
+   "ky_grow": 57,
    "opprof": 73
   },
   "7906": {
@@ -16290,7 +16292,7 @@
    "payout": 45,
    "quality": 28,
    "moat": 56,
-   "growth": 32,
+   "growth": 31,
    "ky_grow": 31,
    "opprof": 13
   },
@@ -16303,7 +16305,7 @@
    "payout": 53,
    "quality": 46,
    "moat": 66,
-   "growth": 53,
+   "growth": 52,
    "ky_grow": 55,
    "opprof": 24
   },
@@ -16351,7 +16353,7 @@
    "value": 68,
    "ep": 65,
    "bp": 71,
-   "netcash": 93,
+   "netcash": 94,
    "kiyohara": 74,
    "payout": 37,
    "quality": 68,
@@ -16362,7 +16364,7 @@
   },
   "7936": {
    "value": 12,
-   "ep": 22,
+   "ep": 23,
    "bp": 2,
    "netcash": 71,
    "kiyohara": 39,
@@ -16416,7 +16418,7 @@
    "opprof": 79
   },
   "7947": {
-   "value": 38,
+   "value": 39,
    "ep": 34,
    "bp": 43,
    "netcash": 41,
@@ -16561,7 +16563,7 @@
    "moat": 63,
    "revision": 85,
    "growth": 42,
-   "ky_grow": 45,
+   "ky_grow": 44,
    "opprof": 23
   },
   "7979": {
@@ -16623,7 +16625,7 @@
    "bp": 33,
    "netcash": 57,
    "kiyohara": 64,
-   "payout": 78,
+   "payout": 79,
    "quality": 75,
    "moat": 56,
    "growth": 36,
@@ -16674,10 +16676,10 @@
   },
   "8012": {
    "value": 57,
-   "ep": 50,
+   "ep": 51,
    "bp": 64,
    "netcash": 26,
-   "kiyohara": 42,
+   "kiyohara": 43,
    "payout": 34,
    "quality": 36,
    "moat": 61,
@@ -16707,7 +16709,7 @@
    "payout": 47,
    "quality": 40,
    "moat": 64,
-   "growth": 57,
+   "growth": 56,
    "ky_grow": 50,
    "opprof": 78
   },
@@ -16732,7 +16734,7 @@
    "kiyohara": 52,
    "payout": 66,
    "quality": 44,
-   "moat": 61,
+   "moat": 60,
    "growth": 40,
    "ky_grow": 42,
    "opprof": 81
@@ -16743,7 +16745,7 @@
    "bp": 43,
    "netcash": 68,
    "kiyohara": 55,
-   "payout": 56,
+   "payout": 57,
    "quality": 67,
    "moat": 71,
    "growth": 51,
@@ -16766,7 +16768,7 @@
    "ep": 47,
    "bp": 72,
    "netcash": 13,
-   "kiyohara": 35,
+   "kiyohara": 36,
    "payout": 72,
    "quality": 18,
    "moat": 51,
@@ -16793,7 +16795,7 @@
    "bp": 86,
    "netcash": 34,
    "kiyohara": 62,
-   "payout": 68,
+   "payout": 69,
    "quality": 33,
    "moat": 57,
    "growth": 42,
@@ -16811,7 +16813,7 @@
    "moat": 54,
    "growth": 30,
    "ky_grow": 40,
-   "opprof": 33
+   "opprof": 34
   },
   "8050": {
    "value": 19,
@@ -16831,7 +16833,7 @@
    "ep": 42,
    "bp": 63,
    "netcash": 35,
-   "kiyohara": 39,
+   "kiyohara": 40,
    "payout": 36,
    "quality": 23,
    "moat": 54,
@@ -16904,7 +16906,7 @@
   },
   "8060": {
    "value": 26,
-   "ep": 25,
+   "ep": 26,
    "bp": 27,
    "netcash": 78,
    "kiyohara": 43,
@@ -17095,7 +17097,7 @@
    "payout": 86,
    "quality": 33,
    "moat": 55,
-   "growth": 47,
+   "growth": 46,
    "ky_grow": 50,
    "opprof": 33
   },
@@ -17160,7 +17162,7 @@
    "netcash": 45,
    "kiyohara": 30,
    "payout": 35,
-   "quality": 29,
+   "quality": 28,
    "moat": 45,
    "growth": 62,
    "ky_grow": 48,
@@ -17207,7 +17209,7 @@
   },
   "8151": {
    "value": 45,
-   "ep": 42,
+   "ep": 43,
    "bp": 47,
    "netcash": 58,
    "kiyohara": 48,
@@ -17215,7 +17217,7 @@
    "quality": 59,
    "moat": 32,
    "revision": 40,
-   "growth": 86,
+   "growth": 85,
    "ky_grow": 68,
    "opprof": 45
   },
@@ -17229,13 +17231,13 @@
    "quality": 37,
    "moat": 36,
    "growth": 65,
-   "ky_grow": 55,
+   "ky_grow": 54,
    "opprof": 32
   },
   "8154": {
    "value": 64,
    "ep": 75,
-   "bp": 53,
+   "bp": 52,
    "netcash": 46,
    "kiyohara": 65,
    "payout": 48,
@@ -17250,7 +17252,7 @@
    "ep": 57,
    "bp": 41,
    "netcash": 94,
-   "kiyohara": 69,
+   "kiyohara": 70,
    "payout": 68,
    "quality": 42,
    "moat": 16,
@@ -17273,7 +17275,7 @@
   },
   "8159": {
    "value": 64,
-   "ep": 53,
+   "ep": 54,
    "bp": 75,
    "netcash": 40,
    "kiyohara": 49,
@@ -17356,7 +17358,7 @@
    "netcash": 47,
    "kiyohara": 25,
    "payout": 14,
-   "quality": 36,
+   "quality": 35,
    "moat": 58,
    "revision": 40,
    "growth": 43,
@@ -17425,7 +17427,7 @@
    "quality": 67,
    "moat": 75,
    "revision": 40,
-   "growth": 42,
+   "growth": 41,
    "ky_grow": 52,
    "opprof": 47
   },
@@ -17435,7 +17437,7 @@
    "bp": 56,
    "netcash": 18,
    "kiyohara": 37,
-   "payout": 45,
+   "payout": 46,
    "quality": 43,
    "moat": 73,
    "growth": 18,
@@ -17515,8 +17517,8 @@
    "payout": 17,
    "quality": 13,
    "moat": 55,
-   "growth": 54,
-   "ky_grow": 31,
+   "growth": 57,
+   "ky_grow": 32,
    "opprof": 50
   },
   "8273": {
@@ -17631,7 +17633,7 @@
    "ep": 49,
    "bp": 57,
    "netcash": 5,
-   "kiyohara": 34,
+   "kiyohara": 35,
    "payout": 76,
    "quality": 23,
    "growth": 89,
@@ -17866,7 +17868,7 @@
    "kiyohara": 3,
    "payout": 12,
    "quality": 2,
-   "growth": 94,
+   "growth": 93,
    "ky_grow": 33
   },
   "8381": {
@@ -17933,7 +17935,7 @@
    "payout": 27,
    "quality": 14,
    "growth": 72,
-   "ky_grow": 50
+   "ky_grow": 49
   },
   "8395": {
    "value": 90,
@@ -17963,7 +17965,7 @@
    "bp": 51,
    "netcash": 24,
    "kiyohara": 27,
-   "payout": 40,
+   "payout": 41,
    "quality": 18,
    "growth": 32,
    "ky_grow": 28
@@ -18234,7 +18236,7 @@
    "moat": 48,
    "growth": 63,
    "ky_grow": 44,
-   "opprof": 36
+   "opprof": 37
   },
   "8622": {
    "value": 71,
@@ -18368,7 +18370,7 @@
    "value": 22,
    "ep": 22,
    "bp": 23,
-   "netcash": 40,
+   "netcash": 39,
    "kiyohara": 28,
    "payout": 67,
    "quality": 43,
@@ -18546,7 +18548,7 @@
    "moat": 52,
    "growth": 83,
    "ky_grow": 69,
-   "opprof": 8
+   "opprof": 7
   },
   "8844": {
    "value": 96,
@@ -18619,9 +18621,9 @@
    "bp": 54,
    "netcash": 8,
    "kiyohara": 65,
-   "payout": 61,
+   "payout": 62,
    "quality": 40,
-   "moat": 24,
+   "moat": 23,
    "growth": 17,
    "ky_grow": 34,
    "opprof": 89
@@ -18650,7 +18652,7 @@
    "quality": 70,
    "moat": 75,
    "growth": 77,
-   "ky_grow": 66,
+   "ky_grow": 65,
    "opprof": 94
   },
   "8923": {
@@ -18730,7 +18732,7 @@
    "moat": 77,
    "growth": 33,
    "ky_grow": 34,
-   "opprof": 12
+   "opprof": 11
   },
   "8958": {
    "value": 65,
@@ -18753,7 +18755,7 @@
    "quality": 71,
    "moat": 79,
    "growth": 20,
-   "ky_grow": 25,
+   "ky_grow": 24,
    "opprof": 12
   },
   "8976": {
@@ -18776,7 +18778,7 @@
    "quality": 68,
    "moat": 84,
    "growth": 28,
-   "ky_grow": 28,
+   "ky_grow": 27,
    "opprof": 8
   },
   "8979": {
@@ -18911,7 +18913,7 @@
    "value": 77,
    "ep": 79,
    "bp": 75,
-   "netcash": 39,
+   "netcash": 38,
    "kiyohara": 66,
    "payout": 50,
    "quality": 44,
@@ -19020,7 +19022,7 @@
    "kiyohara": 37,
    "payout": 53,
    "quality": 47,
-   "moat": 75,
+   "moat": 74,
    "growth": 36,
    "ky_grow": 40,
    "opprof": 36
@@ -19050,7 +19052,7 @@
    "revision": 40,
    "growth": 46,
    "ky_grow": 39,
-   "opprof": 32
+   "opprof": 33
   },
   "9075": {
    "value": 67,
@@ -19128,7 +19130,7 @@
    "kiyohara": 51,
    "payout": 45,
    "quality": 43,
-   "moat": 50,
+   "moat": 49,
    "growth": 8,
    "ky_grow": 26,
    "opprof": 26
@@ -19143,7 +19145,7 @@
    "quality": 38,
    "moat": 54,
    "growth": 50,
-   "ky_grow": 44,
+   "ky_grow": 43,
    "opprof": 66
   },
   "9147": {
@@ -19210,7 +19212,7 @@
    "quality": 32,
    "moat": 18,
    "growth": 64,
-   "ky_grow": 56,
+   "ky_grow": 55,
    "opprof": 42
   },
   "9202": {
@@ -19301,7 +19303,7 @@
    "kiyohara": 53,
    "payout": 54,
    "quality": 55,
-   "moat": 62,
+   "moat": 61,
    "revision": 40,
    "growth": 81,
    "ky_grow": 63,
@@ -19317,7 +19319,7 @@
    "quality": 64,
    "moat": 45,
    "growth": 54,
-   "ky_grow": 67,
+   "ky_grow": 66,
    "opprof": 46
   },
   "9267": {
@@ -19355,7 +19357,7 @@
    "kiyohara": 71,
    "payout": 75,
    "quality": 49,
-   "moat": 31,
+   "moat": 30,
    "revision": 40,
    "growth": 95,
    "ky_grow": 77,
@@ -19394,7 +19396,7 @@
    "bp": 3,
    "netcash": 65,
    "kiyohara": 31,
-   "payout": 43,
+   "payout": 44,
    "quality": 66,
    "moat": 56,
    "revision": 79,
@@ -19405,7 +19407,7 @@
   "9301": {
    "value": 45,
    "ep": 30,
-   "bp": 61,
+   "bp": 60,
    "netcash": 42,
    "kiyohara": 34,
    "payout": 79,
@@ -19422,8 +19424,8 @@
    "netcash": 42,
    "kiyohara": 47,
    "payout": 93,
-   "quality": 46,
-   "moat": 61,
+   "quality": 45,
+   "moat": 60,
    "growth": 22,
    "ky_grow": 34,
    "opprof": 15
@@ -19474,7 +19476,7 @@
    "netcash": 17,
    "kiyohara": 55,
    "payout": 67,
-   "quality": 28,
+   "quality": 27,
    "moat": 61,
    "growth": 64,
    "ky_grow": 55,
@@ -19521,7 +19523,7 @@
    "opprof": 96
   },
   "9347": {
-   "value": 48,
+   "value": 49,
    "ep": 49,
    "bp": 48,
    "netcash": 91,
@@ -19601,7 +19603,7 @@
    "opprof": 14
   },
   "9409": {
-   "value": 70,
+   "value": 71,
    "ep": 54,
    "bp": 87,
    "netcash": 59,
@@ -19664,7 +19666,7 @@
    "moat": 69,
    "revision": 40,
    "growth": 61,
-   "ky_grow": 50,
+   "ky_grow": 49,
    "opprof": 85
   },
   "9432": {
@@ -19685,7 +19687,7 @@
    "ep": 51,
    "bp": 30,
    "netcash": 20,
-   "kiyohara": 40,
+   "kiyohara": 41,
    "payout": 36,
    "quality": 57,
    "moat": 81,
@@ -19729,7 +19731,7 @@
    "quality": 85,
    "moat": 71,
    "growth": 36,
-   "ky_grow": 43,
+   "ky_grow": 42,
    "opprof": 72
   },
   "9449": {
@@ -19807,7 +19809,7 @@
    "quality": 16,
    "moat": 8,
    "revision": 40,
-   "growth": 19,
+   "growth": 18,
    "ky_grow": 29,
    "opprof": 10
   },
@@ -19857,7 +19859,7 @@
    "bp": 95,
    "netcash": 6,
    "kiyohara": 68,
-   "payout": 37,
+   "payout": 38,
    "quality": 39,
    "moat": 42,
    "growth": 11,
@@ -19926,7 +19928,7 @@
    "kiyohara": 64,
    "payout": 47,
    "quality": 24,
-   "moat": 32,
+   "moat": 31,
    "revision": 100,
    "growth": 21,
    "ky_grow": 37,
@@ -20053,10 +20055,10 @@
   },
   "9553": {
    "value": 14,
-   "ep": 19,
+   "ep": 20,
    "bp": 9,
    "netcash": 56,
-   "kiyohara": 31,
+   "kiyohara": 32,
    "payout": 0,
    "quality": 48,
    "moat": 35,
@@ -20116,7 +20118,7 @@
    "moat": 36,
    "revision": 40,
    "growth": 47,
-   "ky_grow": 26,
+   "ky_grow": 25,
    "opprof": 61
   },
   "9605": {
@@ -20248,7 +20250,7 @@
    "payout": 26,
    "quality": 35,
    "moat": 53,
-   "growth": 86,
+   "growth": 85,
    "ky_grow": 57,
    "opprof": 9
   },
@@ -20272,12 +20274,12 @@
    "netcash": 69,
    "kiyohara": 69,
    "payout": 54,
-   "quality": 81,
+   "quality": 82,
    "moat": 81,
    "revision": 40,
    "growth": 38,
    "ky_grow": 53,
-   "opprof": 61
+   "opprof": 62
   },
   "9678": {
    "value": 49,
@@ -20298,7 +20300,7 @@
    "ep": 43,
    "bp": 19,
    "netcash": 87,
-   "kiyohara": 57,
+   "kiyohara": 58,
    "payout": 80,
    "quality": 76,
    "moat": 74,
@@ -20356,16 +20358,16 @@
    "quality": 42,
    "moat": 66,
    "revision": 40,
-   "growth": 17,
+   "growth": 16,
    "ky_grow": 36,
    "opprof": 47
   },
   "9706": {
-   "value": 21,
+   "value": 22,
    "ep": 21,
    "bp": 22,
    "netcash": 49,
-   "kiyohara": 30,
+   "kiyohara": 31,
    "payout": 31,
    "quality": 58,
    "moat": 64,
@@ -20394,7 +20396,7 @@
    "bp": 28,
    "netcash": 91,
    "kiyohara": 60,
-   "payout": 54,
+   "payout": 55,
    "quality": 63,
    "moat": 33,
    "growth": 89,
@@ -20406,7 +20408,7 @@
    "ep": 59,
    "bp": 10,
    "netcash": 55,
-   "kiyohara": 57,
+   "kiyohara": 58,
    "payout": 10,
    "quality": 69,
    "moat": 70,
@@ -20450,7 +20452,7 @@
    "payout": 66,
    "quality": 53,
    "moat": 74,
-   "growth": 47,
+   "growth": 46,
    "ky_grow": 44,
    "opprof": 38
   },
@@ -20513,7 +20515,7 @@
    "value": 6,
    "ep": 8,
    "bp": 4,
-   "netcash": 84,
+   "netcash": 85,
    "kiyohara": 33,
    "payout": 36,
    "quality": 88,
@@ -20609,10 +20611,10 @@
    "bp": 78,
    "netcash": 14,
    "kiyohara": 40,
-   "payout": 46,
+   "payout": 47,
    "quality": 23,
    "moat": 58,
-   "revision": 3,
+   "revision": 2,
    "growth": 39,
    "ky_grow": 36,
    "opprof": 39
@@ -20638,9 +20640,9 @@
    "kiyohara": 24,
    "payout": 35,
    "quality": 34,
-   "moat": 56,
-   "growth": 62,
-   "ky_grow": 48,
+   "moat": 55,
+   "growth": 57,
+   "ky_grow": 46,
    "opprof": 53
   },
   "9869": {
@@ -20665,7 +20667,7 @@
    "kiyohara": 76,
    "payout": 72,
    "quality": 65,
-   "moat": 46,
+   "moat": 45,
    "growth": 78,
    "ky_grow": 74,
    "opprof": 65
@@ -20690,7 +20692,7 @@
    "kiyohara": 16,
    "payout": 39,
    "quality": 23,
-   "moat": 54,
+   "moat": 53,
    "growth": 13,
    "ky_grow": 14,
    "opprof": 26
@@ -20804,7 +20806,7 @@
    "value": 22,
    "ep": 22,
    "bp": 21,
-   "netcash": 82,
+   "netcash": 83,
    "kiyohara": 42,
    "payout": 60,
    "quality": 75,
@@ -20820,7 +20822,7 @@
    "netcash": 34,
    "kiyohara": 65,
    "payout": 44,
-   "quality": 40,
+   "quality": 39,
    "moat": 54,
    "growth": 47,
    "ky_grow": 52,
@@ -20835,7 +20837,7 @@
    "payout": 42,
    "quality": 77,
    "moat": 70,
-   "revision": 79,
+   "revision": 80,
    "growth": 76,
    "ky_grow": 59,
    "opprof": 83
@@ -20858,8 +20860,8 @@
    "ep": 51,
    "bp": 43,
    "netcash": 55,
-   "kiyohara": 52,
-   "payout": 50,
+   "kiyohara": 53,
+   "payout": 51,
    "quality": 51,
    "moat": 65,
    "growth": 42,
